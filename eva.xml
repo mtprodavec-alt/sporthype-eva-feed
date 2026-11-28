@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-11-28 10:10">
+<yml_catalog date="2026-11-28 10:22">
 <shop>
 <name>Sporthype</name>
 <company>Sporthype</company>
@@ -134,6 +134,7 @@
 <param name="Комплектація">3 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Синій</param>
 <param name="Матеріал" paramid="100041">Поліестер</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863077" available="true">
@@ -163,6 +164,7 @@
 <param name="Комплектація">3 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Фіолетовий</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863078" available="true">
@@ -193,6 +195,7 @@
 <param name="Комплектація">3 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Чорно-білий</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863081" available="true" group_id="70000000801">
@@ -222,6 +225,7 @@
 <param name="Комплектація">2 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Білий</param>
 <param name="Матеріал" paramid="100041">Поліестер</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863083" available="true" group_id="70000000301">
@@ -250,6 +254,7 @@
 <param name="Комплектація">3 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Білий</param>
 <param name="Матеріал" paramid="100041">Поліестер</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863085" available="true">
@@ -343,6 +348,7 @@
 <param name="Комплектація">2 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Червоний</param>
 <param name="Матеріал" paramid="100041">Поліестер</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863088" available="true" group_id="730000001">
@@ -372,6 +378,7 @@
 <param name="Комплектація">4 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Червоний</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863091" available="true" group_id="700000014">
@@ -401,6 +408,7 @@
 <param name="Комплектація">2 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Червоний</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863094" available="true">
@@ -463,6 +471,7 @@
 <param name="Матеріал" paramid="100041">Силікон</param>
 <param name="Розміp" paramid="103705">M</param>
 <param name="Розмір" paramid="100038">M</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863099" available="true">
@@ -556,6 +565,7 @@
 <param name="Довжина">5 м</param>
 <param name="Колір" paramid="100074">Синій</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863106" available="true">
@@ -862,6 +872,7 @@
 <param name="Матеріал корпусу" paramid="102662">Алюміній</param>
 <param name="Вид" paramid="100039">Лампа</param>
 <param name="Призначення" paramid="100047">Для рослин</param>
+<param name="Тип" paramid="100087">Фітопанель</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863121" available="true">
@@ -1031,6 +1042,7 @@
 <param name="Розмір">XL</param>
 <param name="Колір" paramid="100074">Чорний</param>
 <param name="Матеріал" paramid="100041">Неопрен</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863126" available="true">
@@ -1137,6 +1149,7 @@
 <param name="Комплектація">2 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Синій</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863129" available="true">
@@ -1243,6 +1256,7 @@
 <param name="Комплектація">2 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Синій</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863138" available="true">
@@ -1267,6 +1281,7 @@
 <param name="Матеріал корпусу" paramid="102662">Алюміній</param>
 <param name="Вид" paramid="100039">Лампа</param>
 <param name="Призначення" paramid="100047">Для рослин</param>
+<param name="Тип" paramid="100087">Фітопанель</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863140" available="true" group_id="700000037">
@@ -1296,6 +1311,7 @@
 <param name="Комплектація">2 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Чорний</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863141" available="true" group_id="700000023">
@@ -1325,6 +1341,7 @@
 <param name="Довжина">5 м</param>
 <param name="Колір" paramid="100074">Червоний</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863142" available="true">
@@ -1640,6 +1657,7 @@ LED-фітосвітильник 720 Вт;
 <param name="Матеріал корпусу" paramid="102662">Алюміній</param>
 <param name="Вид" paramid="100039">Лампа</param>
 <param name="Призначення" paramid="100047">Для рослин</param>
+<param name="Тип" paramid="100087">LED (світлодіодна)</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863147" available="true">
@@ -1835,6 +1853,7 @@ LED-фітосвітильник 720 Вт;
 <param name="Комплектація">3 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Білий</param>
 <param name="Матеріал" paramid="100041">Поліестер</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863158" available="true">
@@ -1895,6 +1914,7 @@ LED-фітосвітильник 720 Вт;
 <param name="Колір" paramid="100074">Чорний</param>
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Матеріал" paramid="100041">Пластик</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863161" available="true">
@@ -2051,6 +2071,7 @@ LED-фітосвітильник 720 Вт;
 <param name="Комплектація">3 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Чорний</param>
 <param name="Матеріал" paramid="100041">Поліестер</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863406" available="true">
@@ -2448,6 +2469,7 @@ LED-фітосвітильник 720 Вт;
 <param name="Колір" paramid="100074">Чорний</param>
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Матеріал" paramid="100041">Пластик</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863428" available="true" group_id="75000001001">
@@ -2473,6 +2495,7 @@ LED-фітосвітильник 720 Вт;
 <param name="Розмір">L</param>
 <param name="Колір" paramid="100074">Малиново-чорний</param>
 <param name="Матеріал" paramid="100041">Неопрен</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863431" available="true">
@@ -2610,6 +2633,7 @@ LED-фітосвітильник 720 Вт;
 <param name="Колір" paramid="100074">Біло-блакитний</param>
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Матеріал" paramid="100041">Пластик</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863435" available="true" group_id="73000000201">
@@ -2640,6 +2664,7 @@ LED-фітосвітильник 720 Вт;
 <param name="Довжина">1.05 м</param>
 <param name="Колір" paramid="100074">Сірий</param>
 <param name="Матеріал" paramid="100041">Поліестер</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863440" available="true" group_id="78000000001">
@@ -2779,6 +2804,7 @@ LED-фітосвітильник 720 Вт;
 <param name="Розмір">M</param>
 <param name="Колір" paramid="100074">Чорний</param>
 <param name="Матеріал" paramid="100041">Поліестер</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863450" available="true">
@@ -2808,6 +2834,7 @@ LED-фітосвітильник 720 Вт;
 <param name="Довжина">1 м</param>
 <param name="Колір" paramid="100074">Синій</param>
 <param name="Матеріал" paramid="100041">Поліестер</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863454" available="true">
@@ -2973,6 +3000,7 @@ LED-фітосвітильник 720 Вт;
 <param name="Комплектація">4 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Чорний</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863456" available="true">
@@ -3066,6 +3094,7 @@ LED-фітосвітильник 720 Вт;
 <param name="Комплектація">2 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Чорний</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863464" available="true">
@@ -3090,6 +3119,7 @@ LED-фітосвітильник 720 Вт;
 <param name="Матеріал корпусу" paramid="102662">Алюміній</param>
 <param name="Вид" paramid="100039">Лампа</param>
 <param name="Призначення" paramid="100047">Для рослин</param>
+<param name="Тип" paramid="100087">Фітопанель</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863465" available="true" group_id="70000000303">
@@ -3118,6 +3148,7 @@ LED-фітосвітильник 720 Вт;
 <param name="Комплектація">3 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Синій</param>
 <param name="Матеріал" paramid="100041">Поліестер</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863466" available="true">
@@ -3373,6 +3404,7 @@ LED-фітосвітильник 720 Вт;
 <param name="Довжина">3 м</param>
 <param name="Комплектація">3 комплекти по 2 шт</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863482" available="true">
@@ -3466,6 +3498,7 @@ LED-фітосвітильник 720 Вт;
 <param name="Комплектація">2 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Червоний</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863487" available="true" group_id="78000000003">
@@ -3529,6 +3562,7 @@ LED-фітосвітильник 720 Вт;
 <param name="Довжина">1 м</param>
 <param name="Колір" paramid="100074">Чорно-синій</param>
 <param name="Матеріал" paramid="100041">Поліестер</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863491" available="true" group_id="78000000005">
@@ -3623,6 +3657,7 @@ LED-фітосвітильник 720 Вт;
 <param name="Колір" paramid="100074">Червоно-чорний</param>
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Матеріал" paramid="100041">Пластик</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863755" available="true" group_id="70000000802">
@@ -3652,6 +3687,7 @@ LED-фітосвітильник 720 Вт;
 <param name="Комплектація">2 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Чорний</param>
 <param name="Матеріал" paramid="100041">Поліестер</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863758" available="true" group_id="700000036">
@@ -3681,6 +3717,7 @@ LED-фітосвітильник 720 Вт;
 <param name="Комплектація">2 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Червоний</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863760" available="true">
@@ -3741,6 +3778,7 @@ LED-фітосвітильник 720 Вт;
 <param name="Колір" paramid="100074">Біло-синій</param>
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Матеріал" paramid="100041">Пластик</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863761" available="true">
@@ -3848,6 +3886,7 @@ LED-фітосвітильник 720 Вт;
 <param name="Комплектація">2 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Синій</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863766" available="true" group_id="70000000803">
@@ -3877,6 +3916,7 @@ LED-фітосвітильник 720 Вт;
 <param name="Комплектація">2 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Білий</param>
 <param name="Матеріал" paramid="100041">Поліестер</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863767" available="true" group_id="75000001001">
@@ -3902,6 +3942,7 @@ LED-фітосвітильник 720 Вт;
 <param name="Розмір">L</param>
 <param name="Колір" paramid="100074">Чорно-салатовий</param>
 <param name="Матеріал" paramid="100041">Неопрен</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863768" available="true" group_id="78000000007">
@@ -3965,6 +4006,7 @@ LED-фітосвітильник 720 Вт;
 <param name="Комплектація">3 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Фіолетовий</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863781" available="true" group_id="70000007101">
@@ -3993,6 +4035,7 @@ LED-фітосвітильник 720 Вт;
 <param name="Розмір">XL</param>
 <param name="Колір" paramid="100074">Синій</param>
 <param name="Матеріал" paramid="100041">Поліестер</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863789" available="true" group_id="700000032">
@@ -4022,6 +4065,7 @@ LED-фітосвітильник 720 Вт;
 <param name="Комплектація">2 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Жовтогарячий</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863790" available="true" group_id="70000007102">
@@ -4050,6 +4094,7 @@ LED-фітосвітильник 720 Вт;
 <param name="Розмір">M</param>
 <param name="Колір" paramid="100074">Синій</param>
 <param name="Матеріал" paramid="100041">Поліестер</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863795" available="true" group_id="70000000304">
@@ -4078,6 +4123,7 @@ LED-фітосвітильник 720 Вт;
 <param name="Комплектація">3 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Синій</param>
 <param name="Матеріал" paramid="100041">Поліестер</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863796" available="true" group_id="70000000804">
@@ -4107,6 +4153,7 @@ LED-фітосвітильник 720 Вт;
 <param name="Комплектація">2 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Білий</param>
 <param name="Матеріал" paramid="100041">Поліестер</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863802" available="true">
@@ -4153,6 +4200,7 @@ LED-фітосвітильник 720 Вт;
 <param name="Матеріал" paramid="100041">Силікон</param>
 <param name="Розміp" paramid="103705">M</param>
 <param name="Розмір" paramid="100038">M</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863803" available="true" group_id="70000000805">
@@ -4182,6 +4230,7 @@ LED-фітосвітильник 720 Вт;
 <param name="Комплектація">2 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Червоний</param>
 <param name="Матеріал" paramid="100041">Поліестер</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863808" available="true" group_id="70000000802">
@@ -4211,6 +4260,7 @@ LED-фітосвітильник 720 Вт;
 <param name="Комплектація">2 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Синій</param>
 <param name="Матеріал" paramid="100041">Поліестер</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863809" available="true" group_id="70000000303">
@@ -4239,6 +4289,7 @@ LED-фітосвітильник 720 Вт;
 <param name="Комплектація">3 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Чорний</param>
 <param name="Матеріал" paramid="100041">Поліестер</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863825" available="true">
@@ -4345,6 +4396,7 @@ LED-фітосвітильник 720 Вт;
 <param name="Довжина">1 м</param>
 <param name="Колір" paramid="100074">Чорно-червоний</param>
 <param name="Матеріал" paramid="100041">Поліестер</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863827" available="true" group_id="70000000802">
@@ -4374,6 +4426,7 @@ LED-фітосвітильник 720 Вт;
 <param name="Комплектація">2 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Білий</param>
 <param name="Матеріал" paramid="100041">Поліестер</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863829" available="true" group_id="70000000801">
@@ -4403,6 +4456,7 @@ LED-фітосвітильник 720 Вт;
 <param name="Комплектація">2 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Чорний</param>
 <param name="Матеріал" paramid="100041">Поліестер</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863835" available="true" group_id="700000070">
@@ -4432,6 +4486,7 @@ LED-фітосвітильник 720 Вт;
 <param name="Комплектація">3 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Сірий</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863837" available="true">
@@ -4560,6 +4615,7 @@ LED-фітосвітильник 720 Вт;
 <param name="Комплектація">2 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Чорний</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863844" available="true">
@@ -4880,6 +4936,7 @@ LED-фітосвітильник 720 Вт;
 <param name="Довжина">1.05 м</param>
 <param name="Колір" paramid="100074">Сірий</param>
 <param name="Матеріал" paramid="100041">Поліестер</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232864051" available="true">
@@ -4925,6 +4982,7 @@ LED-фітосвітильник 720 Вт;
 <param name="Комплектація">2 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Фіолетовий</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232864055" available="true">
@@ -4942,6 +5000,7 @@ LED-фітосвітильник 720 Вт;
 <param name="Частина тіла" paramid="102958">Кисть</param>
 <param name="Довжина">3.5 м</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232864058" available="true" group_id="70000000803">
@@ -4971,6 +5030,7 @@ LED-фітосвітильник 720 Вт;
 <param name="Комплектація">2 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Чорний</param>
 <param name="Матеріал" paramid="100041">Поліестер</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232864059" available="false">
@@ -5030,6 +5090,7 @@ LED-фітосвітильник 720 Вт;
 <param name="Колір" paramid="100074">Чорно-синій</param>
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Матеріал" paramid="100041">Пластик</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232864060" available="true" group_id="700000080">
@@ -5145,6 +5206,8 @@ PC
 <param name="Матеріал ремінця" paramid="107268">Силікон</param>
 <param name="Вікова категорія" paramid="100065">5+</param>
 <param name="Вид" paramid="100039">Окуляри для плавання</param>
+<param name="Особливості" paramid="100090">Регульований ремінець</param>
+<param name="Тип" paramid="100087">Дитячий</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232864064" available="true" group_id="700000082">
@@ -5174,6 +5237,7 @@ PC
 <param name="Комплектація">4 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Синій</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232864066" available="true" group_id="700000080">
@@ -5289,6 +5353,8 @@ PC
 <param name="Матеріал ремінця" paramid="107268">Силікон</param>
 <param name="Вікова категорія" paramid="100065">5+</param>
 <param name="Вид" paramid="100039">Окуляри для плавання</param>
+<param name="Особливості" paramid="100090">Регульований ремінець</param>
+<param name="Тип" paramid="100087">Дитячий</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232864067" available="true">
@@ -5412,6 +5478,7 @@ PC
 <param name="Комплектація">4 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Чорний</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232864077" available="true">
@@ -5441,6 +5508,7 @@ PC
 <param name="Комплектація">2 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Синій</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232864079" available="true" group_id="70000000801">
@@ -5470,6 +5538,7 @@ PC
 <param name="Комплектація">2 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Червоний</param>
 <param name="Матеріал" paramid="100041">Поліестер</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232864080" available="true">
@@ -5657,6 +5726,7 @@ PC
 <param name="Матеріал" paramid="100041">Силікон</param>
 <param name="Розміp" paramid="103705">L</param>
 <param name="Розмір" paramid="100038">L</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232864088" available="true" group_id="720000001">
@@ -5718,6 +5788,7 @@ PC
 <param name="Комплектація">2 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Червоний</param>
 <param name="Матеріал" paramid="100041">Поліестер</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232864091" available="true" group_id="78000000012">
@@ -5780,6 +5851,7 @@ PC
 <param name="Розмір">L</param>
 <param name="Колір" paramid="100074">Чорний</param>
 <param name="Матеріал" paramid="100041">Неопрен</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232864098" available="true">
@@ -5848,6 +5920,7 @@ PC
 <param name="Комплектація">3 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Червоний</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232864104" available="true" group_id="78000000002">
@@ -5975,6 +6048,7 @@ PC
 <param name="Комплектація">2 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Чорний</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232864114" available="true" group_id="700000062">
@@ -6004,6 +6078,7 @@ PC
 <param name="Комплектація">2 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Жовтий</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232864117" available="true" group_id="700000066">
@@ -6033,6 +6108,7 @@ PC
 <param name="Комплектація">2 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Чорний</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232864122" available="true" group_id="70000000302">
@@ -6061,6 +6137,7 @@ PC
 <param name="Комплектація">3 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Чорний</param>
 <param name="Матеріал" paramid="100041">Поліестер</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232864124" available="true">
@@ -6240,6 +6317,8 @@ PC
 <param name="Матеріал ремінця" paramid="107268">Силікон</param>
 <param name="Вікова категорія" paramid="100065">5+</param>
 <param name="Вид" paramid="100039">Окуляри для плавання</param>
+<param name="Особливості" paramid="100090">Регульований ремінець</param>
+<param name="Тип" paramid="100087">Дитячий</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232864130" available="true" group_id="700000032">
@@ -6269,6 +6348,7 @@ PC
 <param name="Комплектація">2 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Коричневий</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232864135" available="true">
@@ -6348,6 +6428,7 @@ PC
 <param name="Матеріал" paramid="100041">Силікон</param>
 <param name="Розміp" paramid="103705">XL</param>
 <param name="Розмір" paramid="100038">XL</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232864137" available="true" group_id="700000088">
@@ -6377,6 +6458,7 @@ PC
 <param name="Комплектація">4 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Чорний</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232864139" available="true">
@@ -6627,6 +6709,8 @@ PC
 <param name="Матеріал ремінця" paramid="107268">Силікон</param>
 <param name="Вікова категорія" paramid="100065">5+</param>
 <param name="Вид" paramid="100039">Окуляри для плавання</param>
+<param name="Особливості" paramid="100090">Регульований ремінець</param>
+<param name="Тип" paramid="100087">Дитячий</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232864146" available="true" group_id="720000001">
@@ -6685,6 +6769,7 @@ PC
 <param name="Частина тіла" paramid="102958">Кисть</param>
 <param name="Довжина">4.5 м</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232864507" available="true" group_id="720000001">
@@ -6746,6 +6831,7 @@ PC
 <param name="Довжина">1 м</param>
 <param name="Колір" paramid="100074">Чорно-жовтий</param>
 <param name="Матеріал" paramid="100041">Поліестер</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232864510" available="true" group_id="70000000804">
@@ -6775,6 +6861,7 @@ PC
 <param name="Комплектація">2 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Чорний</param>
 <param name="Матеріал" paramid="100041">Поліестер</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232864513" available="true">
@@ -6881,6 +6968,7 @@ LED-фітосвітильник 480 Вт;
 <param name="Матеріал корпусу" paramid="102662">Алюміній</param>
 <param name="Вид" paramid="100039">Лампа</param>
 <param name="Призначення" paramid="100047">Для рослин</param>
+<param name="Тип" paramid="100087">LED (світлодіодна)</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232864514" available="true" group_id="78000000008">
@@ -6943,6 +7031,7 @@ LED-фітосвітильник 480 Вт;
 <param name="Комплектація">3 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Червоний</param>
 <param name="Матеріал" paramid="100041">Поліестер</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232864526" available="true" group_id="720000001">
@@ -7004,6 +7093,7 @@ LED-фітосвітильник 480 Вт;
 <param name="Комплектація">2 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Салатовий</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232864529" available="true">
@@ -7161,6 +7251,7 @@ LED-фітосвітильник 480 Вт;
 <param name="Комплектація">3 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Синій</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232864538" available="true">
@@ -7185,6 +7276,7 @@ LED-фітосвітильник 480 Вт;
 <param name="Матеріал корпусу" paramid="102662">Алюміній</param>
 <param name="Вид" paramid="100039">Лампа</param>
 <param name="Призначення" paramid="100047">Для рослин</param>
+<param name="Тип" paramid="100087">Фітопанель</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232864539" available="true">
@@ -7277,6 +7369,7 @@ LED-фітосвітильник 480 Вт;
 <param name="Довжина">3 м</param>
 <param name="Колір" paramid="100074">Білий</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232864551" available="true">
@@ -7370,6 +7463,7 @@ LED-фітосвітильник 480 Вт;
 <param name="Комплектація">2 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Синій</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232864557" available="true">
@@ -7462,6 +7556,7 @@ LED-фітосвітильник 480 Вт;
 <param name="Комплектація">3 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Чорний</param>
 <param name="Матеріал" paramid="100041">Поліестер</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232864577" available="true">
@@ -7522,6 +7617,7 @@ LED-фітосвітильник 480 Вт;
 <param name="Колір" paramid="100074">Білий</param>
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Матеріал" paramid="100041">Пластик</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232864579" available="true" group_id="70000000302">
@@ -7550,6 +7646,7 @@ LED-фітосвітильник 480 Вт;
 <param name="Комплектація">3 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Червоний</param>
 <param name="Матеріал" paramid="100041">Поліестер</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232864580" available="true">
@@ -7755,6 +7852,7 @@ LED-фітосвітильник 480 Вт;
 <param name="Колір" paramid="100074">Чорно-помаранчевий</param>
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Матеріал" paramid="100041">Пластик</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232864596" available="true" group_id="70000003003">
@@ -7783,6 +7881,7 @@ LED-фітосвітильник 480 Вт;
 <param name="Розмір">M</param>
 <param name="Колір" paramid="100074">Чорний</param>
 <param name="Матеріал" paramid="100041">Неопрен</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232864599" available="true">
@@ -7889,6 +7988,7 @@ LED-фітосвітильник 480 Вт;
 <param name="Комплектація">3 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Синій</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232864605" available="true">
@@ -8131,6 +8231,7 @@ LED-фітосвітильник 480 Вт;
 <param name="Матеріал" paramid="100041">Силікон</param>
 <param name="Розміp" paramid="103705">XL</param>
 <param name="Розмір" paramid="100038">XL</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232864732" available="true">
@@ -8366,6 +8467,7 @@ LED-фітосвітильник 480 Вт;
 <param name="Колір" paramid="100074">Сіро-чорний</param>
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Матеріал" paramid="100041">Пластик</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232864741" available="true">
@@ -8428,6 +8530,7 @@ LED-фітосвітильник 480 Вт;
 <param name="Матеріал" paramid="100041">Силікон</param>
 <param name="Розміp" paramid="103705">S</param>
 <param name="Розмір" paramid="100038">S</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232864745" available="true" group_id="700000087">
@@ -8543,6 +8646,8 @@ PC
 <param name="Матеріал ремінця" paramid="107268">Силікон</param>
 <param name="Вікова категорія" paramid="100065">5+</param>
 <param name="Вид" paramid="100039">Окуляри для плавання</param>
+<param name="Особливості" paramid="100090">Регульований ремінець</param>
+<param name="Тип" paramid="100087">Дитячий</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232864747" available="true">
@@ -8630,6 +8735,7 @@ PC
 <param name="Комплектація">4 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Синій</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232864754" available="true">
@@ -8756,6 +8862,7 @@ PC
 <param name="Матеріал" paramid="100041">Силікон</param>
 <param name="Розміp" paramid="103705">L</param>
 <param name="Розмір" paramid="100038">L</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232864756" available="true">
@@ -8862,6 +8969,7 @@ PC
 <param name="Комплектація">3 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Салатовий</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232864759" available="true" group_id="73000000203">
@@ -8892,6 +9000,7 @@ PC
 <param name="Довжина">1.05 м</param>
 <param name="Колір" paramid="100074">Сірий</param>
 <param name="Матеріал" paramid="100041">Поліестер</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232864760" available="true">
@@ -9071,6 +9180,8 @@ PC
 <param name="Матеріал ремінця" paramid="107268">Силікон</param>
 <param name="Вікова категорія" paramid="100065">5+</param>
 <param name="Вид" paramid="100039">Окуляри для плавання</param>
+<param name="Особливості" paramid="100090">Регульований ремінець</param>
+<param name="Тип" paramid="100087">Дитячий</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232864770" available="false">
@@ -9130,6 +9241,7 @@ PC
 <param name="Колір" paramid="100074">Бордовий</param>
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Матеріал" paramid="100041">Пластик</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232864771" available="true">
@@ -9313,6 +9425,7 @@ PC
 <param name="Комплектація">2 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Червоний</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232864784" available="true">
@@ -9373,6 +9486,7 @@ PC
 <param name="Колір" paramid="100074">Рожевий</param>
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Матеріал" paramid="100041">Пластик</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232864785" available="true" group_id="700000087">
@@ -9488,6 +9602,8 @@ PC
 <param name="Матеріал ремінця" paramid="107268">Силікон</param>
 <param name="Вікова категорія" paramid="100065">5+</param>
 <param name="Вид" paramid="100039">Окуляри для плавання</param>
+<param name="Особливості" paramid="100090">Регульований ремінець</param>
+<param name="Тип" paramid="100087">Дитячий</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232864788" available="true" group_id="78000000014">
@@ -9627,6 +9743,7 @@ PC
 <param name="Розмір">L</param>
 <param name="Колір" paramid="100074">Синій</param>
 <param name="Матеріал" paramid="100041">Поліестер</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232864797" available="true">
@@ -9818,6 +9935,7 @@ PC
 <param name="Довжина">5 м</param>
 <param name="Колір" paramid="100074">Чорний</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232864819" available="true" group_id="700000032">
@@ -9847,6 +9965,7 @@ PC
 <param name="Комплектація">2 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Сірий</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232865157" available="true">
@@ -9888,6 +10007,8 @@ PC
 Фотосесії та соцмережі
 Косплей та тематичні образи📦 Комплектація1 пара (2 шт)Тату-рукави — це простий спосіб змінити свій стиль, виділитися та привернути увагу без зайвих витрат.]]></description_ua>
 <param name="Кількість в упаковці" paramid="100089">2</param>
+<param name="Колір" paramid="100074">Різнобарвний</param>
+<param name="Колір" paramid="104903">Різнобарвний</param>
 <param name="Стать" paramid="100079">Унісекс</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
@@ -9917,6 +10038,7 @@ PC
 <param name="Комплектація">3 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Синій</param>
 <param name="Матеріал" paramid="100041">Поліестер</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232865164" available="true" group_id="700000032">
@@ -9946,6 +10068,7 @@ PC
 <param name="Комплектація">2 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Чорний</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232865174" available="true">
@@ -10048,6 +10171,7 @@ PC
 <param name="Розмір">S</param>
 <param name="Колір" paramid="100074">Чорно-салатовий</param>
 <param name="Матеріал" paramid="100041">Неопрен</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232865181" available="true" group_id="700000087">
@@ -10163,6 +10287,8 @@ PC
 <param name="Матеріал ремінця" paramid="107268">Силікон</param>
 <param name="Вікова категорія" paramid="100065">5+</param>
 <param name="Вид" paramid="100039">Окуляри для плавання</param>
+<param name="Особливості" paramid="100090">Регульований ремінець</param>
+<param name="Тип" paramid="100087">Дитячий</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232865184" available="true">
@@ -10546,6 +10672,7 @@ PC
 <param name="Довжина">1 м</param>
 <param name="Колір" paramid="100074">Чорно-жовтогарячий</param>
 <param name="Матеріал" paramid="100041">Поліестер</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232865222" available="true">
@@ -10639,6 +10766,7 @@ PC
 <param name="Комплектація">3 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Синій</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232865224" available="true">
@@ -10732,6 +10860,7 @@ PC
 <param name="Комплектація">2 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Чорний</param>
 <param name="Матеріал" paramid="100041">Поліестер</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232865230" available="true">
@@ -10840,6 +10969,7 @@ PC
 <param name="Довжина">1.05 м</param>
 <param name="Колір" paramid="100074">Синій</param>
 <param name="Матеріал" paramid="100041">Поліестер</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232865234" available="true">
@@ -11010,6 +11140,7 @@ PC
 <param name="Комплектація">2 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Червоний</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232865252" available="true">
@@ -11117,6 +11248,7 @@ PC
 <param name="Довжина">1.05 м</param>
 <param name="Колір" paramid="100074">Синій</param>
 <param name="Матеріал" paramid="100041">Поліестер</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232865501" available="true" group_id="700000037">
@@ -11146,6 +11278,7 @@ PC
 <param name="Комплектація">2 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Синій</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232865504" available="true">
@@ -11172,6 +11305,7 @@ PC
 <param name="Частина тіла" paramid="102958">Кисть</param>
 <param name="Довжина">4.5 м</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232865506" available="true" group_id="70000000805">
@@ -11201,6 +11335,7 @@ PC
 <param name="Комплектація">2 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Синій</param>
 <param name="Матеріал" paramid="100041">Поліестер</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232865507" available="true">
@@ -11358,6 +11493,7 @@ PC
 <param name="Комплектація">4 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Синій</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232865511" available="true">
@@ -11708,6 +11844,7 @@ PC
 <param name="Довжина">1.05 м</param>
 <param name="Колір" paramid="100074">Синій</param>
 <param name="Матеріал" paramid="100041">Поліестер</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232865527" available="true">
@@ -11891,6 +12028,7 @@ PC
 <param name="Комплектація">3 комплекти по 2 шт</param>
 <param name="Колір" paramid="100074">Коричневий</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232865544" available="true" group_id="730000003">
@@ -11920,6 +12058,7 @@ PC
 <param name="Довжина">1 м</param>
 <param name="Колір" paramid="100074">Чорно-рожевий</param>
 <param name="Матеріал" paramid="100041">Поліестер</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232865548" available="true">
@@ -11980,6 +12119,7 @@ PC
 <param name="Колір" paramid="100074">Фіолетовий</param>
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Матеріал" paramid="100041">Пластик</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232865549" available="true" group_id="720000001">
@@ -12199,6 +12339,7 @@ PC
 <param name="Матеріал" paramid="100041">Силікон</param>
 <param name="Розміp" paramid="103705">S</param>
 <param name="Розмір" paramid="100038">S</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232865561" available="true">
@@ -12448,6 +12589,7 @@ PC
 <param name="Колір" paramid="100074">Темно-сірий</param>
 <param name="Кількість в упаковці" paramid="100089">1</param>
 <param name="Матеріал">Мікрофібра</param>
+<param name="Особливості" paramid="100090">У чохлі</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257872313" available="true" group_id="77000000001">
@@ -12468,6 +12610,7 @@ PC
 <param name="Колір" paramid="100074">Темно-сірий</param>
 <param name="Кількість в упаковці" paramid="100089">1</param>
 <param name="Матеріал">Мікрофібра</param>
+<param name="Особливості" paramid="100090">У чохлі</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257872314" available="true" group_id="76000003201">
@@ -12488,6 +12631,7 @@ PC
 <param name="Колір" paramid="100074">Темно-сірий</param>
 <param name="Кількість в упаковці" paramid="100089">1</param>
 <param name="Матеріал">Мікрофібра</param>
+<param name="Особливості" paramid="100090">У чохлі</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257872315" available="true" group_id="76000003102">
@@ -12509,6 +12653,7 @@ PC
 <param name="Колір" paramid="100074">Оливковий</param>
 <param name="Кількість в упаковці" paramid="100089">1</param>
 <param name="Матеріал">Мікрофібра</param>
+<param name="Особливості" paramid="100090">У чохлі</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257872316" available="true" group_id="77000000002">
@@ -12530,6 +12675,7 @@ PC
 <param name="Колір" paramid="100074">Оливковий</param>
 <param name="Кількість в упаковці" paramid="100089">1</param>
 <param name="Матеріал">Мікрофібра</param>
+<param name="Особливості" paramid="100090">У чохлі</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257872317" available="true" group_id="76000003202">
@@ -12551,6 +12697,7 @@ PC
 <param name="Колір" paramid="100074">Оливковий</param>
 <param name="Кількість в упаковці" paramid="100089">1</param>
 <param name="Матеріал">Мікрофібра</param>
+<param name="Особливості" paramid="100090">У чохлі</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257872318" available="true" group_id="76000003103">
@@ -12572,6 +12719,7 @@ PC
 <param name="Колір" paramid="100074">Бузковий</param>
 <param name="Кількість в упаковці" paramid="100089">1</param>
 <param name="Матеріал">Мікрофібра</param>
+<param name="Особливості" paramid="100090">У чохлі</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257872319" available="true" group_id="77000000003">
@@ -12593,6 +12741,7 @@ PC
 <param name="Колір" paramid="100074">Бузковий</param>
 <param name="Кількість в упаковці" paramid="100089">1</param>
 <param name="Матеріал">Мікрофібра</param>
+<param name="Особливості" paramid="100090">У чохлі</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257872320" available="true" group_id="76000003203">
@@ -12614,6 +12763,7 @@ PC
 <param name="Колір" paramid="100074">Бузковий</param>
 <param name="Кількість в упаковці" paramid="100089">1</param>
 <param name="Матеріал">Мікрофібра</param>
+<param name="Особливості" paramid="100090">У чохлі</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257872321" available="true" group_id="76000003104">
@@ -12635,6 +12785,7 @@ PC
 <param name="Колір" paramid="100074">Рожевий</param>
 <param name="Кількість в упаковці" paramid="100089">1</param>
 <param name="Матеріал">Мікрофібра</param>
+<param name="Особливості" paramid="100090">У чохлі</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257872322" available="true" group_id="77000000004">
@@ -12656,6 +12807,7 @@ PC
 <param name="Колір" paramid="100074">Рожевий</param>
 <param name="Кількість в упаковці" paramid="100089">1</param>
 <param name="Матеріал">Мікрофібра</param>
+<param name="Особливості" paramid="100090">У чохлі</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257872323" available="true" group_id="76000003204">
@@ -12677,6 +12829,7 @@ PC
 <param name="Колір" paramid="100074">Рожевий</param>
 <param name="Кількість в упаковці" paramid="100089">1</param>
 <param name="Матеріал">Мікрофібра</param>
+<param name="Особливості" paramid="100090">У чохлі</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257872324" available="true" group_id="76000003105">
@@ -12698,6 +12851,7 @@ PC
 <param name="Колір" paramid="100074">Темно-синій</param>
 <param name="Кількість в упаковці" paramid="100089">1</param>
 <param name="Матеріал">Мікрофібра</param>
+<param name="Особливості" paramid="100090">У чохлі</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257872325" available="true" group_id="77000000005">
@@ -12719,6 +12873,7 @@ PC
 <param name="Колір" paramid="100074">Темно-синій</param>
 <param name="Кількість в упаковці" paramid="100089">1</param>
 <param name="Матеріал">Мікрофібра</param>
+<param name="Особливості" paramid="100090">У чохлі</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257872326" available="true" group_id="76000003205">
@@ -12740,6 +12895,7 @@ PC
 <param name="Колір" paramid="100074">Темно-синій</param>
 <param name="Кількість в упаковці" paramid="100089">1</param>
 <param name="Матеріал">Мікрофібра</param>
+<param name="Особливості" paramid="100090">У чохлі</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257872327" available="true" group_id="76000003106">
@@ -12761,6 +12917,7 @@ PC
 <param name="Колір" paramid="100074">Чорний</param>
 <param name="Кількість в упаковці" paramid="100089">1</param>
 <param name="Матеріал">Мікрофібра</param>
+<param name="Особливості" paramid="100090">У чохлі</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257872328" available="true" group_id="77000000006">
@@ -12782,6 +12939,7 @@ PC
 <param name="Колір" paramid="100074">Чорний</param>
 <param name="Кількість в упаковці" paramid="100089">1</param>
 <param name="Матеріал">Мікрофібра</param>
+<param name="Особливості" paramid="100090">У чохлі</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257872329" available="true" group_id="76000003206">
@@ -12803,6 +12961,7 @@ PC
 <param name="Колір" paramid="100074">Чорний</param>
 <param name="Кількість в упаковці" paramid="100089">1</param>
 <param name="Матеріал">Мікрофібра</param>
+<param name="Особливості" paramid="100090">У чохлі</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257872330" available="true" group_id="77000000101">
@@ -15239,6 +15398,7 @@ PC
 <param name="Вікова категорія" paramid="100065">5+</param>
 <param name="Матеріал" paramid="100041">EVA</param>
 <param name="Розмір" paramid="100038">13.5*8.2 см</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257872949" available="true">
@@ -15265,6 +15425,7 @@ PC
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Матеріал" paramid="100041">EVA</param>
 <param name="Розмір" paramid="100038">16.2*10.5 см</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257872950" available="true">
@@ -15294,6 +15455,7 @@ PC
 <param name="Матеріал" paramid="100041">Поліпропілен</param>
 <param name="Розміp" paramid="103705">S</param>
 <param name="Розмір" paramid="100038">S</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257872951" available="true">
@@ -15321,6 +15483,7 @@ PC
 <param name="Матеріал" paramid="100041">EVA</param>
 <param name="Розміp" paramid="103705">M</param>
 <param name="Розмір" paramid="100038">M</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257872952" available="true">
@@ -15348,6 +15511,7 @@ PC
 <param name="Матеріал" paramid="100041">EVA</param>
 <param name="Розміp" paramid="103705">M</param>
 <param name="Розмір" paramid="100038">M</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257872953" available="true">
@@ -15375,6 +15539,7 @@ PC
 <param name="Матеріал" paramid="100041">EVA</param>
 <param name="Розміp" paramid="103705">S</param>
 <param name="Розмір" paramid="100038">S</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257872954" available="true">
@@ -15402,6 +15567,7 @@ PC
 <param name="Матеріал" paramid="100041">EVA</param>
 <param name="Розміp" paramid="103705">M</param>
 <param name="Розмір" paramid="100038">M</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257872955" available="true">
@@ -15429,6 +15595,7 @@ PC
 <param name="Матеріал" paramid="100041">EVA</param>
 <param name="Розміp" paramid="103705">S</param>
 <param name="Розмір" paramid="100038">S</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257872956" available="true">
@@ -15456,6 +15623,7 @@ PC
 <param name="Матеріал" paramid="100041">EVA</param>
 <param name="Розміp" paramid="103705">M</param>
 <param name="Розмір" paramid="100038">M</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257872957" available="true">
@@ -15483,6 +15651,7 @@ PC
 <param name="Матеріал" paramid="100041">EVA</param>
 <param name="Розміp" paramid="103705">S</param>
 <param name="Розмір" paramid="100038">S</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257872958" available="true">
@@ -15510,6 +15679,7 @@ PC
 <param name="Матеріал" paramid="100041">EVA</param>
 <param name="Розміp" paramid="103705">S</param>
 <param name="Розмір" paramid="100038">S</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257872959" available="true">
@@ -15537,6 +15707,7 @@ PC
 <param name="Матеріал" paramid="100041">EVA</param>
 <param name="Розміp" paramid="103705">M</param>
 <param name="Розмір" paramid="100038">M</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257872960" available="true">
@@ -15564,6 +15735,7 @@ PC
 <param name="Матеріал" paramid="100041">EVA</param>
 <param name="Розміp" paramid="103705">M</param>
 <param name="Розмір" paramid="100038">M</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257872961" available="true">
@@ -15591,6 +15763,7 @@ PC
 <param name="Матеріал" paramid="100041">EVA</param>
 <param name="Розміp" paramid="103705">S</param>
 <param name="Розмір" paramid="100038">S</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257872962" available="true">
@@ -15618,6 +15791,7 @@ PC
 <param name="Матеріал" paramid="100041">EVA</param>
 <param name="Розміp" paramid="103705">M</param>
 <param name="Розмір" paramid="100038">M</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257872963" available="true">
@@ -15645,6 +15819,7 @@ PC
 <param name="Матеріал" paramid="100041">EVA</param>
 <param name="Розміp" paramid="103705">M</param>
 <param name="Розмір" paramid="100038">M</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257872964" available="true">
@@ -15672,6 +15847,7 @@ PC
 <param name="Матеріал" paramid="100041">EVA</param>
 <param name="Розміp" paramid="103705">S</param>
 <param name="Розмір" paramid="100038">S</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257873472" available="true">
@@ -15699,6 +15875,7 @@ PC
 <param name="Матеріал" paramid="100041">Поліпропілен</param>
 <param name="Розміp" paramid="103705">M</param>
 <param name="Розмір" paramid="100038">M</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257873473" available="true">
@@ -15726,6 +15903,7 @@ PC
 <param name="Матеріал" paramid="100041">EVA</param>
 <param name="Розміp" paramid="103705">S</param>
 <param name="Розмір" paramid="100038">S</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257873474" available="true">
@@ -15753,6 +15931,7 @@ PC
 <param name="Матеріал" paramid="100041">Поліпропілен</param>
 <param name="Розміp" paramid="103705">S</param>
 <param name="Розмір" paramid="100038">S</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257873475" available="true">
@@ -15780,6 +15959,7 @@ PC
 <param name="Матеріал" paramid="100041">EVA</param>
 <param name="Розміp" paramid="103705">S</param>
 <param name="Розмір" paramid="100038">S</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257873476" available="true">
@@ -15809,6 +15989,7 @@ PC
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Розміp" paramid="103705">M</param>
 <param name="Розмір" paramid="100038">M</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257873477" available="true">
@@ -15838,6 +16019,7 @@ PC
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Розміp" paramid="103705">XS</param>
 <param name="Розмір" paramid="100038">XS</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257873478" available="true">
@@ -15867,6 +16049,7 @@ PC
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Розміp" paramid="103705">S</param>
 <param name="Розмір" paramid="100038">S</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257873479" available="true">
@@ -15896,6 +16079,7 @@ PC
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Розміp" paramid="103705">L</param>
 <param name="Розмір" paramid="100038">L</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257873480" available="true">
@@ -15925,6 +16109,7 @@ PC
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Розміp" paramid="103705">XL</param>
 <param name="Розмір" paramid="100038">XL</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257873481" available="true">
@@ -15955,6 +16140,7 @@ PC
 <param name="Матеріал" paramid="100041">EVA</param>
 <param name="Розміp" paramid="103705">S</param>
 <param name="Розмір" paramid="100038">S</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257873482" available="true">
@@ -15985,6 +16171,7 @@ PC
 <param name="Матеріал" paramid="100041">EVA</param>
 <param name="Розміp" paramid="103705">M</param>
 <param name="Розмір" paramid="100038">M</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257873483" available="true">
@@ -16015,6 +16202,7 @@ PC
 <param name="Матеріал" paramid="100041">EVA</param>
 <param name="Розміp" paramid="103705">L</param>
 <param name="Розмір" paramid="100038">L</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257873484" available="true">
@@ -16045,6 +16233,7 @@ PC
 <param name="Матеріал" paramid="100041">EVA</param>
 <param name="Розміp" paramid="103705">XL</param>
 <param name="Розмір" paramid="100038">XL</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257873485" available="true">
@@ -16077,6 +16266,7 @@ PC
 <param name="Розміp" paramid="103705">S</param>
 <param name="Розмір" paramid="100038">S</param>
 <param name="Вид" paramid="100039">Налокітники</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257873486" available="true">
@@ -16109,6 +16299,7 @@ PC
 <param name="Розміp" paramid="103705">M</param>
 <param name="Розмір" paramid="100038">M</param>
 <param name="Вид" paramid="100039">Налокітники</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257873487" available="true">
@@ -16141,6 +16332,7 @@ PC
 <param name="Розміp" paramid="103705">L</param>
 <param name="Розмір" paramid="100038">L</param>
 <param name="Вид" paramid="100039">Налокітники</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257873488" available="true">
@@ -16173,6 +16365,7 @@ PC
 <param name="Розміp" paramid="103705">XL</param>
 <param name="Розмір" paramid="100038">XL</param>
 <param name="Вид" paramid="100039">Налокітники</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257873489" available="false" group_id="700000109">
@@ -16246,6 +16439,7 @@ ZTTY (Китай)
 <param name="Частина тіла" paramid="102958">Кисть</param>
 <param name="Колір" paramid="100074">Синій</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257873490" available="false" group_id="700000109">
@@ -16319,6 +16513,7 @@ ZTTY (Китай)
 <param name="Частина тіла" paramid="102958">Кисть</param>
 <param name="Колір" paramid="100074">Жовтогарячий</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257873491" available="false" group_id="700000110">
@@ -16383,6 +16578,7 @@ ZTTY (Китай)
 <param name="Частина тіла" paramid="102958">Кисть</param>
 <param name="Колір" paramid="100074">Білий</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257873492" available="false" group_id="700000110">
@@ -16448,6 +16644,7 @@ ZTTY (Китай)
 <param name="Частина тіла" paramid="102958">Кисть</param>
 <param name="Колір" paramid="100074">Чорний</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257873493" available="false" group_id="700000110">
@@ -16513,6 +16710,7 @@ ZTTY (Китай)
 <param name="Частина тіла" paramid="102958">Кисть</param>
 <param name="Колір" paramid="100074">Жовтогарячий</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257873494" available="false" group_id="700000111">
@@ -16586,6 +16784,7 @@ ZTTY (Китай)
 <param name="Частина тіла" paramid="102958">Кисть</param>
 <param name="Колір" paramid="100074">Червоний</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257873495" available="false" group_id="700000110">
@@ -16650,6 +16849,7 @@ ZTTY (Китай)
 <param name="Частина тіла" paramid="102958">Кисть</param>
 <param name="Колір" paramid="100074">Сірий</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257873496" available="false" group_id="700000111">
@@ -16722,6 +16922,7 @@ ZTTY (Китай)
 <param name="Частина тіла" paramid="102958">Кисть</param>
 <param name="Колір" paramid="100074">Жовтогарячий</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257873497" available="false" group_id="700000111">
@@ -16794,6 +16995,7 @@ ZTTY (Китай)
 <param name="Частина тіла" paramid="102958">Кисть</param>
 <param name="Колір" paramid="100074">Сірий</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257873498" available="true" group_id="700000112">
@@ -16877,6 +17079,7 @@ ZTTY (Китай)
 <param name="Частина тіла" paramid="102958">Кисть</param>
 <param name="Колір" paramid="100074">Синій</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">Еластичні</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257873499" available="true" group_id="700000112">
@@ -16960,6 +17163,7 @@ ZTTY (Китай)
 <param name="Частина тіла" paramid="102958">Кисть</param>
 <param name="Колір" paramid="100074">Жовтогарячий</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">Еластичні</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257873500" available="true" group_id="810010300">
@@ -17043,6 +17247,7 @@ ZTTY (Китай)
 <param name="Частина тіла" paramid="102958">Кисть</param>
 <param name="Колір" paramid="100074">Білий</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">Еластичні</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257873501" available="true" group_id="810010300">
@@ -17126,6 +17331,7 @@ ZTTY (Китай)
 <param name="Частина тіла" paramid="102958">Кисть</param>
 <param name="Колір" paramid="100074">Червоний</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">Еластичні</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257873502" available="true" group_id="700000113">
@@ -17209,6 +17415,7 @@ ZTTY (Китай)
 <param name="Частина тіла" paramid="102958">Кисть</param>
 <param name="Колір" paramid="100074">Жовтогарячий</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">Еластичні</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257873503" available="true" group_id="700000113">
@@ -17292,6 +17499,7 @@ ZTTY (Китай)
 <param name="Частина тіла" paramid="102958">Кисть</param>
 <param name="Колір" paramid="100074">Сірий</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">Еластичні</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257873504" available="true" group_id="810010300">
@@ -17375,6 +17583,7 @@ ZTTY (Китай)
 <param name="Частина тіла" paramid="102958">Кисть</param>
 <param name="Колір" paramid="100074">Темний</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">Еластичні</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257873505" available="true" group_id="700000112">
@@ -17458,6 +17667,7 @@ ZTTY (Китай)
 <param name="Частина тіла" paramid="102958">Кисть</param>
 <param name="Колір" paramid="100074">Білий</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">Еластичні</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257873506" available="false" group_id="700000114">
@@ -17531,6 +17741,7 @@ Everlast
 <param name="Частина тіла" paramid="102958">Кисть</param>
 <param name="Колір" paramid="100074">Чорний</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">Еластичні</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257873507" available="false" group_id="700000114">
@@ -17604,6 +17815,7 @@ Everlast
 <param name="Частина тіла" paramid="102958">Кисть</param>
 <param name="Колір" paramid="100074">Білий</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">Еластичні</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257873508" available="true" group_id="700000114">
@@ -17678,6 +17890,7 @@ Everlast
 <param name="Частина тіла" paramid="102958">Кисть</param>
 <param name="Колір" paramid="100074">Жовтогарячий</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">Еластичні</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3257875396" available="true" group_id="720000004">
@@ -33762,6 +33975,7 @@ M1915 поєднує просту, зручну конструкцію, дитя
 <param name="Колір" paramid="103453">Бежевий</param>
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Вид" paramid="100039">Надувний матрац</param>
+<param name="Розмір" paramid="105268">190*100*25 см</param>
 <param name="Кількість місць" paramid="107111">Одномісні</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
@@ -33853,6 +34067,7 @@ M1915 поєднує просту, зручну конструкцію, дитя
 <param name="Колір" paramid="103453">Бежевий</param>
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Вид" paramid="100039">Надувний матрац</param>
+<param name="Розмір" paramid="105268">200*150*25 см</param>
 <param name="Кількість місць" paramid="107111">Двомісні</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
@@ -33930,10 +34145,11 @@ M1915 поєднує просту, зручну конструкцію, дитя
 <param name="Колір" paramid="103453">Бежевий</param>
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Вид" paramid="100039">Надувний матрац</param>
+<param name="Розмір" paramid="105268">200*180*25 см</param>
 <param name="Кількість місць" paramid="107111">Двомісні</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3277384692" available="false">
+<offer id="3277384692" available="false" group_id="810000025">
 <price>220</price>
 <stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
@@ -34062,9 +34278,10 @@ M1915 поєднує просту, зручну конструкцію, дитя
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Матеріал" paramid="100041">PVC (Полівінілхлорид)</param>
 <param name="Вид" paramid="100039">Надувне коло</param>
+<param name="Розмір" paramid="105268">50 см</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3277384693" available="false">
+<offer id="3277384693" available="false" group_id="810000025">
 <price>220</price>
 <stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
@@ -34193,9 +34410,10 @@ M1915 поєднує просту, зручну конструкцію, дитя
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Матеріал" paramid="100041">PVC (Полівінілхлорид)</param>
 <param name="Вид" paramid="100039">Надувне коло</param>
+<param name="Розмір" paramid="105268">60 см</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3277384694" available="false">
+<offer id="3277384694" available="false" group_id="810000025">
 <price>220</price>
 <stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
@@ -34324,9 +34542,10 @@ M1915 поєднує просту, зручну конструкцію, дитя
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Матеріал" paramid="100041">PVC (Полівінілхлорид)</param>
 <param name="Вид" paramid="100039">Надувне коло</param>
+<param name="Розмір" paramid="105268">70 см</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3277384695" available="false">
+<offer id="3277384695" available="false" group_id="810000025">
 <price>220</price>
 <stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
@@ -34455,9 +34674,10 @@ M1915 поєднує просту, зручну конструкцію, дитя
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Матеріал" paramid="100041">PVC (Полівінілхлорид)</param>
 <param name="Вид" paramid="100039">Надувне коло</param>
+<param name="Розмір" paramid="105268">80 см</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3277384696" available="false">
+<offer id="3277384696" available="false" group_id="810000025">
 <price>220</price>
 <stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
@@ -34586,9 +34806,10 @@ M1915 поєднує просту, зручну конструкцію, дитя
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Матеріал" paramid="100041">PVC (Полівінілхлорид)</param>
 <param name="Вид" paramid="100039">Надувне коло</param>
+<param name="Розмір" paramid="105268">90 см</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3277384697" available="false">
+<offer id="3277384697" available="false" group_id="810000026">
 <price>220</price>
 <stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
@@ -34665,9 +34886,10 @@ M1915 поєднує просту, зручну конструкцію, дитя
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Матеріал" paramid="100041">PVC (Полівінілхлорид)</param>
 <param name="Вид" paramid="100039">Надувне коло</param>
+<param name="Розмір" paramid="105268">50 см</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3277384698" available="false">
+<offer id="3277384698" available="false" group_id="810000026">
 <price>220</price>
 <stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
@@ -34744,9 +34966,10 @@ M1915 поєднує просту, зручну конструкцію, дитя
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Матеріал" paramid="100041">PVC (Полівінілхлорид)</param>
 <param name="Вид" paramid="100039">Надувне коло</param>
+<param name="Розмір" paramid="105268">60 см</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3277384699" available="false">
+<offer id="3277384699" available="false" group_id="810000026">
 <price>220</price>
 <stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
@@ -34823,9 +35046,10 @@ M1915 поєднує просту, зручну конструкцію, дитя
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Матеріал" paramid="100041">PVC (Полівінілхлорид)</param>
 <param name="Вид" paramid="100039">Надувне коло</param>
+<param name="Розмір" paramid="105268">70 см</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3277384700" available="false">
+<offer id="3277384700" available="false" group_id="810000026">
 <price>220</price>
 <stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
@@ -34902,9 +35126,10 @@ M1915 поєднує просту, зручну конструкцію, дитя
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Матеріал" paramid="100041">PVC (Полівінілхлорид)</param>
 <param name="Вид" paramid="100039">Надувне коло</param>
+<param name="Розмір" paramid="105268">80 см</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3277384701" available="false">
+<offer id="3277384701" available="false" group_id="810000026">
 <price>220</price>
 <stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
@@ -34981,6 +35206,7 @@ M1915 поєднує просту, зручну конструкцію, дитя
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Матеріал" paramid="100041">PVC (Полівінілхлорид)</param>
 <param name="Вид" paramid="100039">Надувне коло</param>
+<param name="Розмір" paramid="105268">90 см</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384702" available="false">
@@ -35180,6 +35406,7 @@ M1915 поєднує просту, зручну конструкцію, дитя
 <param name="Розмір" paramid="100038">167*109 см</param>
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Вид" paramid="100039">Надувний матрац</param>
+<param name="Розмір" paramid="105268">167*109 см</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384703" available="false">
@@ -35255,6 +35482,7 @@ DEFLATE — активне випускання повітря. Для підг�
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Матеріал" paramid="100041">PVC (Полівінілхлорид)</param>
 <param name="Вид" paramid="100039">Надувний матрац</param>
+<param name="Розмір" paramid="105268">190*100*30 см</param>
 <param name="Кількість місць" paramid="107111">Одномісні</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
@@ -35349,6 +35577,7 @@ DEFLATE — випускання повітря для швидкого скла
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Матеріал" paramid="100041">PVC (Полівінілхлорид)</param>
 <param name="Вид" paramid="100039">Надувний матрац</param>
+<param name="Розмір" paramid="105268">200*150*30 см</param>
 <param name="Кількість місць" paramid="107111">Двомісні</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
@@ -36041,6 +36270,7 @@ Coolmax® – відведення вологи
 <param name="Сезон" paramid="100082">Зима</param>
 <param name="Вид" paramid="100039">Термокомплект</param>
 <param name="Призначення" paramid="100047">Для спорту</param>
+<param name="Особливості" paramid="100090">Утеплені</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384713" available="false" group_id="81000002802">
@@ -36143,6 +36373,7 @@ Coolmax® – відведення вологи
 <param name="Сезон" paramid="100082">Зима</param>
 <param name="Вид" paramid="100039">Термокомплект</param>
 <param name="Призначення" paramid="100047">Для спорту</param>
+<param name="Особливості" paramid="100090">Утеплені</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384714" available="false" group_id="81000002805">
@@ -36245,6 +36476,7 @@ Coolmax® – відведення вологи
 <param name="Сезон" paramid="100082">Зима</param>
 <param name="Вид" paramid="100039">Термокомплект</param>
 <param name="Призначення" paramid="100047">Для спорту</param>
+<param name="Особливості" paramid="100090">Утеплені</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384715" available="false" group_id="81000002809">
@@ -36347,6 +36579,7 @@ Coolmax® – відведення вологи
 <param name="Сезон" paramid="100082">Зима</param>
 <param name="Вид" paramid="100039">Термокомплект</param>
 <param name="Призначення" paramid="100047">Для спорту</param>
+<param name="Особливості" paramid="100090">Утеплені</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384716" available="false" group_id="81000002815">
@@ -36449,6 +36682,7 @@ Coolmax® – відведення вологи
 <param name="Сезон" paramid="100082">Зима</param>
 <param name="Вид" paramid="100039">Термокомплект</param>
 <param name="Призначення" paramid="100047">Для спорту</param>
+<param name="Особливості" paramid="100090">Утеплені</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384717" available="false" group_id="81000002819">
@@ -36551,6 +36785,7 @@ Coolmax® – відведення вологи
 <param name="Сезон" paramid="100082">Зима</param>
 <param name="Вид" paramid="100039">Термокомплект</param>
 <param name="Призначення" paramid="100047">Для спорту</param>
+<param name="Особливості" paramid="100090">Утеплені</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384718" available="false" group_id="81000002821">
@@ -36653,6 +36888,7 @@ Coolmax® – відведення вологи
 <param name="Сезон" paramid="100082">Зима</param>
 <param name="Вид" paramid="100039">Термокомплект</param>
 <param name="Призначення" paramid="100047">Для спорту</param>
+<param name="Особливості" paramid="100090">Утеплені</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384719" available="false" group_id="81000002803">
@@ -36752,6 +36988,7 @@ Coolmax® – відведення вологи
 <param name="Сезон" paramid="100082">Зима</param>
 <param name="Вид" paramid="100039">Термокомплект</param>
 <param name="Призначення" paramid="100047">Для спорту</param>
+<param name="Особливості" paramid="100090">Утеплені</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384720" available="false" group_id="81000002806">
@@ -36851,6 +37088,7 @@ Coolmax® – відведення вологи
 <param name="Сезон" paramid="100082">Зима</param>
 <param name="Вид" paramid="100039">Термокомплект</param>
 <param name="Призначення" paramid="100047">Для спорту</param>
+<param name="Особливості" paramid="100090">Утеплені</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384721" available="false" group_id="81000002810">
@@ -36950,6 +37188,7 @@ Coolmax® – відведення вологи
 <param name="Сезон" paramid="100082">Зима</param>
 <param name="Вид" paramid="100039">Термокомплект</param>
 <param name="Призначення" paramid="100047">Для спорту</param>
+<param name="Особливості" paramid="100090">Утеплені</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384722" available="false" group_id="81000002816">
@@ -37049,6 +37288,7 @@ Coolmax® – відведення вологи
 <param name="Сезон" paramid="100082">Зима</param>
 <param name="Вид" paramid="100039">Термокомплект</param>
 <param name="Призначення" paramid="100047">Для спорту</param>
+<param name="Особливості" paramid="100090">Утеплені</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384723" available="false" group_id="81000002813">
@@ -37148,6 +37388,7 @@ Coolmax® – відведення вологи
 <param name="Сезон" paramid="100082">Зима</param>
 <param name="Вид" paramid="100039">Термокомплект</param>
 <param name="Призначення" paramid="100047">Для спорту</param>
+<param name="Особливості" paramid="100090">Утеплені</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384724" available="false" group_id="81000002822">
@@ -37247,6 +37488,7 @@ Coolmax® – відведення вологи
 <param name="Сезон" paramid="100082">Зима</param>
 <param name="Вид" paramid="100039">Термокомплект</param>
 <param name="Призначення" paramid="100047">Для спорту</param>
+<param name="Особливості" paramid="100090">Утеплені</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384725" available="false" group_id="81000002804">
@@ -37349,6 +37591,7 @@ Coolmax® – відведення вологи
 <param name="Сезон" paramid="100082">Зима</param>
 <param name="Вид" paramid="100039">Термокомплект</param>
 <param name="Призначення" paramid="100047">Для спорту</param>
+<param name="Особливості" paramid="100090">Утеплені</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384726" available="false" group_id="81000002807">
@@ -37451,6 +37694,7 @@ Coolmax® – відведення вологи
 <param name="Сезон" paramid="100082">Зима</param>
 <param name="Вид" paramid="100039">Термокомплект</param>
 <param name="Призначення" paramid="100047">Для спорту</param>
+<param name="Особливості" paramid="100090">Утеплені</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384727" available="false" group_id="81000002811">
@@ -37553,6 +37797,7 @@ Coolmax® – відведення вологи
 <param name="Сезон" paramid="100082">Зима</param>
 <param name="Вид" paramid="100039">Термокомплект</param>
 <param name="Призначення" paramid="100047">Для спорту</param>
+<param name="Особливості" paramid="100090">Утеплені</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384728" available="false" group_id="81000002817">
@@ -37655,6 +37900,7 @@ Coolmax® – відведення вологи
 <param name="Сезон" paramid="100082">Зима</param>
 <param name="Вид" paramid="100039">Термокомплект</param>
 <param name="Призначення" paramid="100047">Для спорту</param>
+<param name="Особливості" paramid="100090">Утеплені</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384729" available="false" group_id="81000002814">
@@ -37757,6 +38003,7 @@ Coolmax® – відведення вологи
 <param name="Сезон" paramid="100082">Зима</param>
 <param name="Вид" paramid="100039">Термокомплект</param>
 <param name="Призначення" paramid="100047">Для спорту</param>
+<param name="Особливості" paramid="100090">Утеплені</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384730" available="false" group_id="81000002823">
@@ -37859,6 +38106,7 @@ Coolmax® – відведення вологи
 <param name="Сезон" paramid="100082">Зима</param>
 <param name="Вид" paramid="100039">Термокомплект</param>
 <param name="Призначення" paramid="100047">Для спорту</param>
+<param name="Особливості" paramid="100090">Утеплені</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384732" available="false" group_id="81000002808">
@@ -37959,6 +38207,7 @@ Coolmax® – відведення вологи
 <param name="Сезон" paramid="100082">Зима</param>
 <param name="Вид" paramid="100039">Термокомплект</param>
 <param name="Призначення" paramid="100047">Для спорту</param>
+<param name="Особливості" paramid="100090">Утеплені</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384733" available="false" group_id="81000002812">
@@ -38059,6 +38308,7 @@ Coolmax® – відведення вологи
 <param name="Сезон" paramid="100082">Зима</param>
 <param name="Вид" paramid="100039">Термокомплект</param>
 <param name="Призначення" paramid="100047">Для спорту</param>
+<param name="Особливості" paramid="100090">Утеплені</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384734" available="false" group_id="81000002818">
@@ -38159,6 +38409,7 @@ Coolmax® – відведення вологи
 <param name="Сезон" paramid="100082">Зима</param>
 <param name="Вид" paramid="100039">Термокомплект</param>
 <param name="Призначення" paramid="100047">Для спорту</param>
+<param name="Особливості" paramid="100090">Утеплені</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384735" available="false" group_id="81000002820">
@@ -38259,6 +38510,7 @@ Coolmax® – відведення вологи
 <param name="Сезон" paramid="100082">Зима</param>
 <param name="Вид" paramid="100039">Термокомплект</param>
 <param name="Призначення" paramid="100047">Для спорту</param>
+<param name="Особливості" paramid="100090">Утеплені</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384736" available="false" group_id="81000002824">
@@ -38359,6 +38611,7 @@ Coolmax® – відведення вологи
 <param name="Сезон" paramid="100082">Зима</param>
 <param name="Вид" paramid="100039">Термокомплект</param>
 <param name="Призначення" paramid="100047">Для спорту</param>
+<param name="Особливості" paramid="100090">Утеплені</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384737" available="false" group_id="810000029">
@@ -38727,6 +38980,7 @@ Coolmax® – відведення вологи
 <param name="Сезон" paramid="100082">Зима</param>
 <param name="Вид" paramid="100039">Термолегінси</param>
 <param name="Призначення" paramid="100047">Для спорту</param>
+<param name="Особливості" paramid="100090">Утеплені</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384745" available="false" group_id="810000030">
@@ -38773,6 +39027,7 @@ Coolmax® – відведення вологи
 <param name="Сезон" paramid="100082">Зима</param>
 <param name="Вид" paramid="100039">Термолегінси</param>
 <param name="Призначення" paramid="100047">Для спорту</param>
+<param name="Особливості" paramid="100090">Утеплені</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384746" available="false" group_id="810000030">
@@ -38819,6 +39074,7 @@ Coolmax® – відведення вологи
 <param name="Сезон" paramid="100082">Зима</param>
 <param name="Вид" paramid="100039">Термолегінси</param>
 <param name="Призначення" paramid="100047">Для спорту</param>
+<param name="Особливості" paramid="100090">Утеплені</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384747" available="false" group_id="810000030">
@@ -38865,6 +39121,7 @@ Coolmax® – відведення вологи
 <param name="Сезон" paramid="100082">Зима</param>
 <param name="Вид" paramid="100039">Термолегінси</param>
 <param name="Призначення" paramid="100047">Для спорту</param>
+<param name="Особливості" paramid="100090">Утеплені</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384748" available="false" group_id="810000030">
@@ -38911,6 +39168,7 @@ Coolmax® – відведення вологи
 <param name="Сезон" paramid="100082">Зима</param>
 <param name="Вид" paramid="100039">Термолегінси</param>
 <param name="Призначення" paramid="100047">Для спорту</param>
+<param name="Особливості" paramid="100090">Утеплені</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384749" available="false" group_id="810000030">
@@ -38957,6 +39215,7 @@ Coolmax® – відведення вологи
 <param name="Сезон" paramid="100082">Зима</param>
 <param name="Вид" paramid="100039">Термолегінси</param>
 <param name="Призначення" paramid="100047">Для спорту</param>
+<param name="Особливості" paramid="100090">Утеплені</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384750" available="false" group_id="810000030">
@@ -39003,6 +39262,7 @@ Coolmax® – відведення вологи
 <param name="Сезон" paramid="100082">Зима</param>
 <param name="Вид" paramid="100039">Термолегінси</param>
 <param name="Призначення" paramid="100047">Для спорту</param>
+<param name="Особливості" paramid="100090">Утеплені</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384751" available="false" group_id="810000031">
@@ -39038,6 +39298,7 @@ Coolmax® – відведення вологи
 <param name="Сезон" paramid="100082">Зима</param>
 <param name="Вид" paramid="100039">Термокомплект</param>
 <param name="Призначення" paramid="100047">Для спорту</param>
+<param name="Особливості" paramid="100090">Утеплені</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384752" available="false" group_id="810000031">
@@ -39073,6 +39334,7 @@ Coolmax® – відведення вологи
 <param name="Сезон" paramid="100082">Зима</param>
 <param name="Вид" paramid="100039">Термокомплект</param>
 <param name="Призначення" paramid="100047">Для спорту</param>
+<param name="Особливості" paramid="100090">Утеплені</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384753" available="false" group_id="810000031">
@@ -39108,6 +39370,7 @@ Coolmax® – відведення вологи
 <param name="Сезон" paramid="100082">Зима</param>
 <param name="Вид" paramid="100039">Термокомплект</param>
 <param name="Призначення" paramid="100047">Для спорту</param>
+<param name="Особливості" paramid="100090">Утеплені</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384754" available="false" group_id="810000031">
@@ -39143,6 +39406,7 @@ Coolmax® – відведення вологи
 <param name="Сезон" paramid="100082">Зима</param>
 <param name="Вид" paramid="100039">Термокомплект</param>
 <param name="Призначення" paramid="100047">Для спорту</param>
+<param name="Особливості" paramid="100090">Утеплені</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384755" available="false" group_id="810000031">
@@ -39178,6 +39442,7 @@ Coolmax® – відведення вологи
 <param name="Сезон" paramid="100082">Зима</param>
 <param name="Вид" paramid="100039">Термокомплект</param>
 <param name="Призначення" paramid="100047">Для спорту</param>
+<param name="Особливості" paramid="100090">Утеплені</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384756" available="false" group_id="810000031">
@@ -39213,6 +39478,7 @@ Coolmax® – відведення вологи
 <param name="Сезон" paramid="100082">Зима</param>
 <param name="Вид" paramid="100039">Термокомплект</param>
 <param name="Призначення" paramid="100047">Для спорту</param>
+<param name="Особливості" paramid="100090">Утеплені</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384757" available="false" group_id="810000031">
@@ -39248,6 +39514,7 @@ Coolmax® – відведення вологи
 <param name="Сезон" paramid="100082">Зима</param>
 <param name="Вид" paramid="100039">Термокомплект</param>
 <param name="Призначення" paramid="100047">Для спорту</param>
+<param name="Особливості" paramid="100090">Утеплені</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384758" available="false" group_id="81000003201">
@@ -39503,7 +39770,7 @@ Thermolite®, Поліамід, Lycra®
 <param name="Розмір" paramid="100038">39-44</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3277384763" available="false">
+<offer id="3277384763" available="false" group_id="81000015401">
 <price>200</price>
 <stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
@@ -39540,10 +39807,12 @@ Thermolite®, Поліамід, Lycra®
 Фотосесії та соцмережі
 Косплей та тематичні образи📦 Комплектація1 пара (2 шт)Тату-рукави — це простий спосіб змінити свій стиль, виділитися та привернути увагу без зайвих витрат.]]></description_ua>
 <param name="Кількість в упаковці" paramid="100089">2</param>
+<param name="Колір" paramid="100074">Різнобарвний</param>
+<param name="Колір" paramid="104903">Різнобарвний</param>
 <param name="Стать" paramid="100079">Унісекс</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3277384764" available="false">
+<offer id="3277384764" available="false" group_id="81000015402">
 <price>200</price>
 <stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
@@ -39580,10 +39849,12 @@ Thermolite®, Поліамід, Lycra®
 Фотосесії та соцмережі
 Косплей та тематичні образи📦 Комплектація1 пара (2 шт)Тату-рукави — це простий спосіб змінити свій стиль, виділитися та привернути увагу без зайвих витрат.]]></description_ua>
 <param name="Кількість в упаковці" paramid="100089">2</param>
+<param name="Колір" paramid="100074">Різнобарвний</param>
+<param name="Колір" paramid="104903">Різнобарвний</param>
 <param name="Стать" paramid="100079">Унісекс</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3277384845" available="false">
+<offer id="3277384845" available="false" group_id="81000015403">
 <price>200</price>
 <stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
@@ -39620,10 +39891,12 @@ Thermolite®, Поліамід, Lycra®
 Фотосесії та соцмережі
 Косплей та тематичні образи📦 Комплектація1 пара (2 шт)Тату-рукави — це простий спосіб змінити свій стиль, виділитися та привернути увагу без зайвих витрат.]]></description_ua>
 <param name="Кількість в упаковці" paramid="100089">2</param>
+<param name="Колір" paramid="100074">Різнобарвний</param>
+<param name="Колір" paramid="104903">Різнобарвний</param>
 <param name="Стать" paramid="100079">Унісекс</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3277384846" available="false">
+<offer id="3277384846" available="false" group_id="81000015404">
 <price>200</price>
 <stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
@@ -39660,10 +39933,12 @@ Thermolite®, Поліамід, Lycra®
 Фотосесії та соцмережі
 Косплей та тематичні образи📦 Комплектація1 пара (2 шт)Тату-рукави — це простий спосіб змінити свій стиль, виділитися та привернути увагу без зайвих витрат.]]></description_ua>
 <param name="Кількість в упаковці" paramid="100089">2</param>
+<param name="Колір" paramid="100074">Різнобарвний</param>
+<param name="Колір" paramid="104903">Різнобарвний</param>
 <param name="Стать" paramid="100079">Унісекс</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3277384847" available="false">
+<offer id="3277384847" available="false" group_id="81000015405">
 <price>200</price>
 <stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
@@ -39700,10 +39975,12 @@ Thermolite®, Поліамід, Lycra®
 Фотосесії та соцмережі
 Косплей та тематичні образи📦 Комплектація1 пара (2 шт)Тату-рукави — це простий спосіб змінити свій стиль, виділитися та привернути увагу без зайвих витрат.]]></description_ua>
 <param name="Кількість в упаковці" paramid="100089">2</param>
+<param name="Колір" paramid="100074">Різнобарвний</param>
+<param name="Колір" paramid="104903">Різнобарвний</param>
 <param name="Стать" paramid="100079">Унісекс</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3277384848" available="false">
+<offer id="3277384848" available="false" group_id="81000015406">
 <price>200</price>
 <stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
@@ -39740,10 +40017,12 @@ Thermolite®, Поліамід, Lycra®
 Фотосесії та соцмережі
 Косплей та тематичні образи📦 Комплектація1 пара (2 шт)Тату-рукави — це простий спосіб змінити свій стиль, виділитися та привернути увагу без зайвих витрат.]]></description_ua>
 <param name="Кількість в упаковці" paramid="100089">2</param>
+<param name="Колір" paramid="100074">Різнобарвний</param>
+<param name="Колір" paramid="104903">Різнобарвний</param>
 <param name="Стать" paramid="100079">Унісекс</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3277384849" available="false">
+<offer id="3277384849" available="false" group_id="81000015407">
 <price>200</price>
 <stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
@@ -39780,10 +40059,12 @@ Thermolite®, Поліамід, Lycra®
 Фотосесії та соцмережі
 Косплей та тематичні образи📦 Комплектація1 пара (2 шт)Тату-рукави — це простий спосіб змінити свій стиль, виділитися та привернути увагу без зайвих витрат.]]></description_ua>
 <param name="Кількість в упаковці" paramid="100089">2</param>
+<param name="Колір" paramid="100074">Різнобарвний</param>
+<param name="Колір" paramid="104903">Різнобарвний</param>
 <param name="Стать" paramid="100079">Унісекс</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3277384850" available="false">
+<offer id="3277384850" available="false" group_id="81000015408">
 <price>200</price>
 <stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
@@ -39820,10 +40101,12 @@ Thermolite®, Поліамід, Lycra®
 Фотосесії та соцмережі
 Косплей та тематичні образи📦 Комплектація1 пара (2 шт)Тату-рукави — це простий спосіб змінити свій стиль, виділитися та привернути увагу без зайвих витрат.]]></description_ua>
 <param name="Кількість в упаковці" paramid="100089">2</param>
+<param name="Колір" paramid="100074">Різнобарвний</param>
+<param name="Колір" paramid="104903">Різнобарвний</param>
 <param name="Стать" paramid="100079">Унісекс</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3277384851" available="false">
+<offer id="3277384851" available="false" group_id="81000015409">
 <price>200</price>
 <stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
@@ -39860,10 +40143,12 @@ Thermolite®, Поліамід, Lycra®
 Фотосесії та соцмережі
 Косплей та тематичні образи📦 Комплектація1 пара (2 шт)Тату-рукави — це простий спосіб змінити свій стиль, виділитися та привернути увагу без зайвих витрат.]]></description_ua>
 <param name="Кількість в упаковці" paramid="100089">2</param>
+<param name="Колір" paramid="100074">Різнобарвний</param>
+<param name="Колір" paramid="104903">Різнобарвний</param>
 <param name="Стать" paramid="100079">Унісекс</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3277384852" available="false">
+<offer id="3277384852" available="false" group_id="81000015410">
 <price>200</price>
 <stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
@@ -39900,10 +40185,12 @@ Thermolite®, Поліамід, Lycra®
 Фотосесії та соцмережі
 Косплей та тематичні образи📦 Комплектація1 пара (2 шт)Тату-рукави — це простий спосіб змінити свій стиль, виділитися та привернути увагу без зайвих витрат.]]></description_ua>
 <param name="Кількість в упаковці" paramid="100089">2</param>
+<param name="Колір" paramid="100074">Різнобарвний</param>
+<param name="Колір" paramid="104903">Різнобарвний</param>
 <param name="Стать" paramid="100079">Унісекс</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3277384853" available="false">
+<offer id="3277384853" available="false" group_id="81000015411">
 <price>200</price>
 <stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
@@ -39940,10 +40227,12 @@ Thermolite®, Поліамід, Lycra®
 Фотосесії та соцмережі
 Косплей та тематичні образи📦 Комплектація1 пара (2 шт)Тату-рукави — це простий спосіб змінити свій стиль, виділитися та привернути увагу без зайвих витрат.]]></description_ua>
 <param name="Кількість в упаковці" paramid="100089">2</param>
+<param name="Колір" paramid="100074">Різнобарвний</param>
+<param name="Колір" paramid="104903">Різнобарвний</param>
 <param name="Стать" paramid="100079">Унісекс</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3277384854" available="false">
+<offer id="3277384854" available="false" group_id="81000015412">
 <price>200</price>
 <stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
@@ -39980,10 +40269,12 @@ Thermolite®, Поліамід, Lycra®
 Фотосесії та соцмережі
 Косплей та тематичні образи📦 Комплектація1 пара (2 шт)Тату-рукави — це простий спосіб змінити свій стиль, виділитися та привернути увагу без зайвих витрат.]]></description_ua>
 <param name="Кількість в упаковці" paramid="100089">2</param>
+<param name="Колір" paramid="100074">Різнобарвний</param>
+<param name="Колір" paramid="104903">Різнобарвний</param>
 <param name="Стать" paramid="100079">Унісекс</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3277384855" available="false">
+<offer id="3277384855" available="false" group_id="81000015413">
 <price>200</price>
 <stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
@@ -40020,10 +40311,12 @@ Thermolite®, Поліамід, Lycra®
 Фотосесії та соцмережі
 Косплей та тематичні образи📦 Комплектація1 пара (2 шт)Тату-рукави — це простий спосіб змінити свій стиль, виділитися та привернути увагу без зайвих витрат.]]></description_ua>
 <param name="Кількість в упаковці" paramid="100089">2</param>
+<param name="Колір" paramid="100074">Різнобарвний</param>
+<param name="Колір" paramid="104903">Різнобарвний</param>
 <param name="Стать" paramid="100079">Унісекс</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3277384856" available="false">
+<offer id="3277384856" available="false" group_id="81000015414">
 <price>200</price>
 <stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
@@ -40060,10 +40353,12 @@ Thermolite®, Поліамід, Lycra®
 Фотосесії та соцмережі
 Косплей та тематичні образи📦 Комплектація1 пара (2 шт)Тату-рукави — це простий спосіб змінити свій стиль, виділитися та привернути увагу без зайвих витрат.]]></description_ua>
 <param name="Кількість в упаковці" paramid="100089">2</param>
+<param name="Колір" paramid="100074">Різнобарвний</param>
+<param name="Колір" paramid="104903">Різнобарвний</param>
 <param name="Стать" paramid="100079">Унісекс</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3277384857" available="false">
+<offer id="3277384857" available="false" group_id="81000015415">
 <price>200</price>
 <stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
@@ -40100,10 +40395,12 @@ Thermolite®, Поліамід, Lycra®
 Фотосесії та соцмережі
 Косплей та тематичні образи📦 Комплектація1 пара (2 шт)Тату-рукави — це простий спосіб змінити свій стиль, виділитися та привернути увагу без зайвих витрат.]]></description_ua>
 <param name="Кількість в упаковці" paramid="100089">2</param>
+<param name="Колір" paramid="100074">Різнобарвний</param>
+<param name="Колір" paramid="104903">Різнобарвний</param>
 <param name="Стать" paramid="100079">Унісекс</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3277384858" available="false">
+<offer id="3277384858" available="false" group_id="81000015416">
 <price>200</price>
 <stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
@@ -40140,10 +40437,12 @@ Thermolite®, Поліамід, Lycra®
 Фотосесії та соцмережі
 Косплей та тематичні образи📦 Комплектація1 пара (2 шт)Тату-рукави — це простий спосіб змінити свій стиль, виділитися та привернути увагу без зайвих витрат.]]></description_ua>
 <param name="Кількість в упаковці" paramid="100089">2</param>
+<param name="Колір" paramid="100074">Різнобарвний</param>
+<param name="Колір" paramid="104903">Різнобарвний</param>
 <param name="Стать" paramid="100079">Унісекс</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3277384859" available="false">
+<offer id="3277384859" available="false" group_id="81000015417">
 <price>200</price>
 <stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
@@ -40180,10 +40479,12 @@ Thermolite®, Поліамід, Lycra®
 Фотосесії та соцмережі
 Косплей та тематичні образи📦 Комплектація1 пара (2 шт)Тату-рукави — це простий спосіб змінити свій стиль, виділитися та привернути увагу без зайвих витрат.]]></description_ua>
 <param name="Кількість в упаковці" paramid="100089">2</param>
+<param name="Колір" paramid="100074">Різнобарвний</param>
+<param name="Колір" paramid="104903">Різнобарвний</param>
 <param name="Стать" paramid="100079">Унісекс</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3277384860" available="false">
+<offer id="3277384860" available="false" group_id="81000015418">
 <price>200</price>
 <stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
@@ -40220,10 +40521,12 @@ Thermolite®, Поліамід, Lycra®
 Фотосесії та соцмережі
 Косплей та тематичні образи📦 Комплектація1 пара (2 шт)Тату-рукави — це простий спосіб змінити свій стиль, виділитися та привернути увагу без зайвих витрат.]]></description_ua>
 <param name="Кількість в упаковці" paramid="100089">2</param>
+<param name="Колір" paramid="100074">Різнобарвний</param>
+<param name="Колір" paramid="104903">Різнобарвний</param>
 <param name="Стать" paramid="100079">Унісекс</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3277384861" available="false">
+<offer id="3277384861" available="false" group_id="81000015419">
 <price>200</price>
 <stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
@@ -40260,10 +40563,12 @@ Thermolite®, Поліамід, Lycra®
 Фотосесії та соцмережі
 Косплей та тематичні образи📦 Комплектація1 пара (2 шт)Тату-рукави — це простий спосіб змінити свій стиль, виділитися та привернути увагу без зайвих витрат.]]></description_ua>
 <param name="Кількість в упаковці" paramid="100089">2</param>
+<param name="Колір" paramid="100074">Різнобарвний</param>
+<param name="Колір" paramid="104903">Різнобарвний</param>
 <param name="Стать" paramid="100079">Унісекс</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3277384862" available="false">
+<offer id="3277384862" available="false" group_id="81000015420">
 <price>200</price>
 <stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
@@ -40300,10 +40605,12 @@ Thermolite®, Поліамід, Lycra®
 Фотосесії та соцмережі
 Косплей та тематичні образи📦 Комплектація1 пара (2 шт)Тату-рукави — це простий спосіб змінити свій стиль, виділитися та привернути увагу без зайвих витрат.]]></description_ua>
 <param name="Кількість в упаковці" paramid="100089">2</param>
+<param name="Колір" paramid="100074">Різнобарвний</param>
+<param name="Колір" paramid="104903">Різнобарвний</param>
 <param name="Стать" paramid="100079">Унісекс</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3277384863" available="false">
+<offer id="3277384863" available="false" group_id="81000015421">
 <price>200</price>
 <stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
@@ -40340,10 +40647,12 @@ Thermolite®, Поліамід, Lycra®
 Фотосесії та соцмережі
 Косплей та тематичні образи📦 Комплектація1 пара (2 шт)Тату-рукави — це простий спосіб змінити свій стиль, виділитися та привернути увагу без зайвих витрат.]]></description_ua>
 <param name="Кількість в упаковці" paramid="100089">2</param>
+<param name="Колір" paramid="100074">Різнобарвний</param>
+<param name="Колір" paramid="104903">Різнобарвний</param>
 <param name="Стать" paramid="100079">Унісекс</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3277384864" available="false">
+<offer id="3277384864" available="false" group_id="81000015422">
 <price>200</price>
 <stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
@@ -40380,10 +40689,12 @@ Thermolite®, Поліамід, Lycra®
 Фотосесії та соцмережі
 Косплей та тематичні образи📦 Комплектація1 пара (2 шт)Тату-рукави — це простий спосіб змінити свій стиль, виділитися та привернути увагу без зайвих витрат.]]></description_ua>
 <param name="Кількість в упаковці" paramid="100089">2</param>
+<param name="Колір" paramid="100074">Різнобарвний</param>
+<param name="Колір" paramid="104903">Різнобарвний</param>
 <param name="Стать" paramid="100079">Унісекс</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3277384865" available="false">
+<offer id="3277384865" available="false" group_id="81000015423">
 <price>200</price>
 <stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
@@ -40420,10 +40731,12 @@ Thermolite®, Поліамід, Lycra®
 Фотосесії та соцмережі
 Косплей та тематичні образи📦 Комплектація1 пара (2 шт)Тату-рукави — це простий спосіб змінити свій стиль, виділитися та привернути увагу без зайвих витрат.]]></description_ua>
 <param name="Кількість в упаковці" paramid="100089">2</param>
+<param name="Колір" paramid="100074">Різнобарвний</param>
+<param name="Колір" paramid="104903">Різнобарвний</param>
 <param name="Стать" paramid="100079">Унісекс</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3277384866" available="false">
+<offer id="3277384866" available="false" group_id="81000015424">
 <price>200</price>
 <stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
@@ -40460,10 +40773,12 @@ Thermolite®, Поліамід, Lycra®
 Фотосесії та соцмережі
 Косплей та тематичні образи📦 Комплектація1 пара (2 шт)Тату-рукави — це простий спосіб змінити свій стиль, виділитися та привернути увагу без зайвих витрат.]]></description_ua>
 <param name="Кількість в упаковці" paramid="100089">2</param>
+<param name="Колір" paramid="100074">Різнобарвний</param>
+<param name="Колір" paramid="104903">Різнобарвний</param>
 <param name="Стать" paramid="100079">Унісекс</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3277384867" available="false">
+<offer id="3277384867" available="false" group_id="81000015425">
 <price>200</price>
 <stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
@@ -40500,10 +40815,12 @@ Thermolite®, Поліамід, Lycra®
 Фотосесії та соцмережі
 Косплей та тематичні образи📦 Комплектація1 пара (2 шт)Тату-рукави — це простий спосіб змінити свій стиль, виділитися та привернути увагу без зайвих витрат.]]></description_ua>
 <param name="Кількість в упаковці" paramid="100089">2</param>
+<param name="Колір" paramid="100074">Різнобарвний</param>
+<param name="Колір" paramid="104903">Різнобарвний</param>
 <param name="Стать" paramid="100079">Унісекс</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3277384868" available="false">
+<offer id="3277384868" available="false" group_id="81000015426">
 <price>200</price>
 <stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
@@ -40540,10 +40857,12 @@ Thermolite®, Поліамід, Lycra®
 Фотосесії та соцмережі
 Косплей та тематичні образи📦 Комплектація1 пара (2 шт)Тату-рукави — це простий спосіб змінити свій стиль, виділитися та привернути увагу без зайвих витрат.]]></description_ua>
 <param name="Кількість в упаковці" paramid="100089">2</param>
+<param name="Колір" paramid="100074">Різнобарвний</param>
+<param name="Колір" paramid="104903">Різнобарвний</param>
 <param name="Стать" paramid="100079">Унісекс</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3277384869" available="false">
+<offer id="3277384869" available="false" group_id="81000015427">
 <price>200</price>
 <stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
@@ -40580,10 +40899,12 @@ Thermolite®, Поліамід, Lycra®
 Фотосесії та соцмережі
 Косплей та тематичні образи📦 Комплектація1 пара (2 шт)Тату-рукави — це простий спосіб змінити свій стиль, виділитися та привернути увагу без зайвих витрат.]]></description_ua>
 <param name="Кількість в упаковці" paramid="100089">2</param>
+<param name="Колір" paramid="100074">Різнобарвний</param>
+<param name="Колір" paramid="104903">Різнобарвний</param>
 <param name="Стать" paramid="100079">Унісекс</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3277384870" available="false">
+<offer id="3277384870" available="false" group_id="81000015428">
 <price>200</price>
 <stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
@@ -40620,10 +40941,12 @@ Thermolite®, Поліамід, Lycra®
 Фотосесії та соцмережі
 Косплей та тематичні образи📦 Комплектація1 пара (2 шт)Тату-рукави — це простий спосіб змінити свій стиль, виділитися та привернути увагу без зайвих витрат.]]></description_ua>
 <param name="Кількість в упаковці" paramid="100089">2</param>
+<param name="Колір" paramid="100074">Різнобарвний</param>
+<param name="Колір" paramid="104903">Різнобарвний</param>
 <param name="Стать" paramid="100079">Унісекс</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3277384871" available="false">
+<offer id="3277384871" available="false" group_id="81000015429">
 <price>200</price>
 <stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
@@ -40660,10 +40983,12 @@ Thermolite®, Поліамід, Lycra®
 Фотосесії та соцмережі
 Косплей та тематичні образи📦 Комплектація1 пара (2 шт)Тату-рукави — це простий спосіб змінити свій стиль, виділитися та привернути увагу без зайвих витрат.]]></description_ua>
 <param name="Кількість в упаковці" paramid="100089">2</param>
+<param name="Колір" paramid="100074">Різнобарвний</param>
+<param name="Колір" paramid="104903">Різнобарвний</param>
 <param name="Стать" paramid="100079">Унісекс</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3277384872" available="false">
+<offer id="3277384872" available="false" group_id="81000015430">
 <price>200</price>
 <stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
@@ -40700,10 +41025,12 @@ Thermolite®, Поліамід, Lycra®
 Фотосесії та соцмережі
 Косплей та тематичні образи📦 Комплектація1 пара (2 шт)Тату-рукави — це простий спосіб змінити свій стиль, виділитися та привернути увагу без зайвих витрат.]]></description_ua>
 <param name="Кількість в упаковці" paramid="100089">2</param>
+<param name="Колір" paramid="100074">Різнобарвний</param>
+<param name="Колір" paramid="104903">Різнобарвний</param>
 <param name="Стать" paramid="100079">Унісекс</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3277384873" available="false">
+<offer id="3277384873" available="false" group_id="81000015431">
 <price>200</price>
 <stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
@@ -40740,10 +41067,12 @@ Thermolite®, Поліамід, Lycra®
 Фотосесії та соцмережі
 Косплей та тематичні образи📦 Комплектація1 пара (2 шт)Тату-рукави — це простий спосіб змінити свій стиль, виділитися та привернути увагу без зайвих витрат.]]></description_ua>
 <param name="Кількість в упаковці" paramid="100089">2</param>
+<param name="Колір" paramid="100074">Різнобарвний</param>
+<param name="Колір" paramid="104903">Різнобарвний</param>
 <param name="Стать" paramid="100079">Унісекс</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3277384874" available="false">
+<offer id="3277384874" available="false" group_id="81000015432">
 <price>200</price>
 <stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
@@ -40780,10 +41109,12 @@ Thermolite®, Поліамід, Lycra®
 Фотосесії та соцмережі
 Косплей та тематичні образи📦 Комплектація1 пара (2 шт)Тату-рукави — це простий спосіб змінити свій стиль, виділитися та привернути увагу без зайвих витрат.]]></description_ua>
 <param name="Кількість в упаковці" paramid="100089">2</param>
+<param name="Колір" paramid="100074">Різнобарвний</param>
+<param name="Колір" paramid="104903">Різнобарвний</param>
 <param name="Стать" paramid="100079">Унісекс</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3277384875" available="false">
+<offer id="3277384875" available="false" group_id="81000015433">
 <price>200</price>
 <stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
@@ -40820,10 +41151,12 @@ Thermolite®, Поліамід, Lycra®
 Фотосесії та соцмережі
 Косплей та тематичні образи📦 Комплектація1 пара (2 шт)Тату-рукави — це простий спосіб змінити свій стиль, виділитися та привернути увагу без зайвих витрат.]]></description_ua>
 <param name="Кількість в упаковці" paramid="100089">2</param>
+<param name="Колір" paramid="100074">Різнобарвний</param>
+<param name="Колір" paramid="104903">Різнобарвний</param>
 <param name="Стать" paramid="100079">Унісекс</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3277384876" available="false">
+<offer id="3277384876" available="false" group_id="81000015434">
 <price>200</price>
 <stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
@@ -40860,10 +41193,12 @@ Thermolite®, Поліамід, Lycra®
 Фотосесії та соцмережі
 Косплей та тематичні образи📦 Комплектація1 пара (2 шт)Тату-рукави — це простий спосіб змінити свій стиль, виділитися та привернути увагу без зайвих витрат.]]></description_ua>
 <param name="Кількість в упаковці" paramid="100089">2</param>
+<param name="Колір" paramid="100074">Різнобарвний</param>
+<param name="Колір" paramid="104903">Різнобарвний</param>
 <param name="Стать" paramid="100079">Унісекс</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3277384877" available="false">
+<offer id="3277384877" available="false" group_id="81000015435">
 <price>200</price>
 <stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
@@ -40900,10 +41235,12 @@ Thermolite®, Поліамід, Lycra®
 Фотосесії та соцмережі
 Косплей та тематичні образи📦 Комплектація1 пара (2 шт)Тату-рукави — це простий спосіб змінити свій стиль, виділитися та привернути увагу без зайвих витрат.]]></description_ua>
 <param name="Кількість в упаковці" paramid="100089">2</param>
+<param name="Колір" paramid="100074">Різнобарвний</param>
+<param name="Колір" paramid="104903">Різнобарвний</param>
 <param name="Стать" paramid="100079">Унісекс</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3277384878" available="false">
+<offer id="3277384878" available="false" group_id="81000015436">
 <price>200</price>
 <stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
@@ -40940,6 +41277,8 @@ Thermolite®, Поліамід, Lycra®
 Фотосесії та соцмережі
 Косплей та тематичні образи📦 Комплектація1 пара (2 шт)Тату-рукави — це простий спосіб змінити свій стиль, виділитися та привернути увагу без зайвих витрат.]]></description_ua>
 <param name="Кількість в упаковці" paramid="100089">2</param>
+<param name="Колір" paramid="100074">Різнобарвний</param>
+<param name="Колір" paramid="104903">Різнобарвний</param>
 <param name="Стать" paramid="100079">Унісекс</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
@@ -41157,6 +41496,7 @@ PEAK AERO SMASH PRO — легкий комплект із двох ракето
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Кількість в упаковці" paramid="100089">1</param>
 <param name="Вид" paramid="100039">Набір</param>
+<param name="Тип" paramid="100087">Набір</param>
 <param name="Вага ракетки, г" paramid="107134">До 80</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
@@ -41317,6 +41657,7 @@ PEAK AERO SMASH PRO — легкий комплект із двох ракето
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Кількість в упаковці" paramid="100089">1</param>
 <param name="Вид" paramid="100039">Набір</param>
+<param name="Тип" paramid="100087">Набір</param>
 <param name="Вага ракетки, г" paramid="107134">До 80</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
@@ -41477,6 +41818,7 @@ PEAK AERO SMASH PRO — легкий комплект із двох ракето
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Кількість в упаковці" paramid="100089">1</param>
 <param name="Вид" paramid="100039">Набір</param>
+<param name="Тип" paramid="100087">Набір</param>
 <param name="Вага ракетки, г" paramid="107134">До 80</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
@@ -41660,6 +42002,7 @@ G5
 <param name="Матеріал" paramid="100041">Карбон</param>
 <param name="Кількість в упаковці" paramid="100089">1</param>
 <param name="Вид" paramid="100039">Воланчик</param>
+<param name="Тип" paramid="100087">Набір</param>
 <param name="Вага ракетки, г" paramid="107134">80 - 85</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
@@ -41843,6 +42186,7 @@ G5
 <param name="Матеріал" paramid="100041">Карбон</param>
 <param name="Кількість в упаковці" paramid="100089">1</param>
 <param name="Вид" paramid="100039">Воланчик</param>
+<param name="Тип" paramid="100087">Набір</param>
 <param name="Вага ракетки, г" paramid="107134">80 - 85</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
@@ -42031,6 +42375,7 @@ G5
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Кількість в упаковці" paramid="100089">1</param>
 <param name="Вид" paramid="100039">Воланчик</param>
+<param name="Тип" paramid="100087">Набір</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384887" available="false">
@@ -42118,6 +42463,7 @@ G5
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Кількість в упаковці" paramid="100089">1</param>
 <param name="Вид" paramid="100039">Воланчик</param>
+<param name="Тип" paramid="100087">Набір</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384888" available="false">
@@ -42205,6 +42551,7 @@ G5
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Кількість в упаковці" paramid="100089">1</param>
 <param name="Вид" paramid="100039">Воланчик</param>
+<param name="Тип" paramid="100087">Набір</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384890" available="false">
@@ -42292,6 +42639,7 @@ G5
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Кількість в упаковці" paramid="100089">1</param>
 <param name="Вид" paramid="100039">Воланчик</param>
+<param name="Тип" paramid="100087">Набір</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384891" available="false">
@@ -42427,6 +42775,7 @@ PEAK PK-G08 — оригінальний набір нейлонових вол�
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Матеріал" paramid="100041">Нейлон</param>
 <param name="Вид" paramid="100039">Воланчик</param>
+<param name="Тип" paramid="100087">Набір</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384892" available="false">
@@ -42562,6 +42911,7 @@ PEAK PK-G08 — оригінальний набір нейлонових вол�
 <param name="Кількість в упаковці" paramid="100089">3</param>
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Вид" paramid="100039">Воланчик</param>
+<param name="Тип" paramid="100087">Набір</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384893" available="false">
@@ -42675,6 +43025,7 @@ A01
 <param name="Кількість в упаковці" paramid="100089">6</param>
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Вид" paramid="100039">Воланчик</param>
+<param name="Тип" paramid="100087">Набір</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384894" available="false">
@@ -42824,6 +43175,7 @@ A01
 <param name="Кількість в упаковці" paramid="100089">12</param>
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Вид" paramid="100039">Воланчик</param>
+<param name="Тип" paramid="100087">Набір</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384897" available="false">
@@ -43039,6 +43391,7 @@ BK-300 — зручний набір для тих, хто шукає компл
 <param name="Матеріал" paramid="100041">Нейлон</param>
 <param name="Кількість в упаковці" paramid="100089">1</param>
 <param name="Вид" paramid="100039">Воланчик</param>
+<param name="Тип" paramid="100087">Набір</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384895" available="false">
@@ -43254,6 +43607,7 @@ BK-300 — зручний набір для тих, хто шукає компл
 <param name="Матеріал" paramid="100041">Нейлон</param>
 <param name="Кількість в упаковці" paramid="100089">1</param>
 <param name="Вид" paramid="100039">Воланчик</param>
+<param name="Тип" paramid="100087">Набір</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384896" available="false">
@@ -43469,6 +43823,7 @@ BK-300 — зручний набір для тих, хто шукає компл
 <param name="Матеріал" paramid="100041">Нейлон</param>
 <param name="Кількість в упаковці" paramid="100089">1</param>
 <param name="Вид" paramid="100039">Воланчик</param>
+<param name="Тип" paramid="100087">Набір</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384899" available="false">
@@ -43509,6 +43864,7 @@ BK-300 — зручний набір для тих, хто шукає компл
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Кількість в упаковці" paramid="100089">1</param>
 <param name="Вид" paramid="100039">Набір</param>
+<param name="Тип" paramid="100087">Набір</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384898" available="false">
@@ -43549,6 +43905,7 @@ BK-300 — зручний набір для тих, хто шукає компл
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Кількість в упаковці" paramid="100089">1</param>
 <param name="Вид" paramid="100039">Набір</param>
+<param name="Тип" paramid="100087">Набір</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384900" available="false">
@@ -43589,6 +43946,7 @@ BK-300 — зручний набір для тих, хто шукає компл
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Кількість в упаковці" paramid="100089">1</param>
 <param name="Вид" paramid="100039">Набір</param>
+<param name="Тип" paramid="100087">Набір</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384903" available="false">
@@ -43771,6 +44129,7 @@ AERO START DUO
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Кількість в упаковці" paramid="100089">1</param>
 <param name="Вид" paramid="100039">Воланчик</param>
+<param name="Тип" paramid="100087">Набір</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384901" available="false">
@@ -43953,6 +44312,7 @@ AERO START DUO
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Кількість в упаковці" paramid="100089">1</param>
 <param name="Вид" paramid="100039">Воланчик</param>
+<param name="Тип" paramid="100087">Набір</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384902" available="false">
@@ -44135,6 +44495,7 @@ AERO START DUO
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Кількість в упаковці" paramid="100089">1</param>
 <param name="Вид" paramid="100039">Воланчик</param>
+<param name="Тип" paramid="100087">Набір</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384906" available="false">
@@ -44213,6 +44574,7 @@ AERO START DUO
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Кількість в упаковці" paramid="100089">1</param>
 <param name="Вид" paramid="100039">Воланчик</param>
+<param name="Тип" paramid="100087">Набір</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384904" available="false">
@@ -44291,6 +44653,7 @@ AERO START DUO
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Кількість в упаковці" paramid="100089">1</param>
 <param name="Вид" paramid="100039">Воланчик</param>
+<param name="Тип" paramid="100087">Набір</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384905" available="false">
@@ -44369,6 +44732,7 @@ AERO START DUO
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Кількість в упаковці" paramid="100089">1</param>
 <param name="Вид" paramid="100039">Воланчик</param>
+<param name="Тип" paramid="100087">Набір</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384907" available="true">
@@ -44416,6 +44780,7 @@ AERO START DUO
 <param name="Діаметр" paramid="100070">45 см</param>
 <param name="Кількість в упаковці" paramid="100089">1</param>
 <param name="Призначення" paramid="100047">Для спорту</param>
+<param name="Тип" paramid="100087">Класичний</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384908" available="false" group_id="810000038">
@@ -44489,6 +44854,8 @@ AERO START DUO
 <param name="Матеріал оправи" paramid="104305">TRP пластик</param>
 <param name="Вікова категорія" paramid="100065">5+</param>
 <param name="Вид" paramid="100039">Окуляри для плавання</param>
+<param name="Особливості" paramid="100090">Регульований ремінець</param>
+<param name="Тип" paramid="100087">Дитячий</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384909" available="false" group_id="810000038">
@@ -44562,6 +44929,8 @@ AERO START DUO
 <param name="Матеріал оправи" paramid="104305">TRP пластик</param>
 <param name="Вікова категорія" paramid="100065">5+</param>
 <param name="Вид" paramid="100039">Окуляри для плавання</param>
+<param name="Особливості" paramid="100090">Регульований ремінець</param>
+<param name="Тип" paramid="100087">Дитячий</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384910" available="false" group_id="810000038">
@@ -44635,6 +45004,8 @@ AERO START DUO
 <param name="Матеріал оправи" paramid="104305">TRP пластик</param>
 <param name="Вікова категорія" paramid="100065">5+</param>
 <param name="Вид" paramid="100039">Окуляри для плавання</param>
+<param name="Особливості" paramid="100090">Регульований ремінець</param>
+<param name="Тип" paramid="100087">Дитячий</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384911" available="false" group_id="810000038">
@@ -44708,6 +45079,8 @@ AERO START DUO
 <param name="Матеріал оправи" paramid="104305">TRP пластик</param>
 <param name="Вікова категорія" paramid="100065">5+</param>
 <param name="Вид" paramid="100039">Окуляри для плавання</param>
+<param name="Особливості" paramid="100090">Регульований ремінець</param>
+<param name="Тип" paramid="100087">Дитячий</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384912" available="false" group_id="810000038">
@@ -44781,6 +45154,8 @@ AERO START DUO
 <param name="Матеріал оправи" paramid="104305">TRP пластик</param>
 <param name="Вікова категорія" paramid="100065">5+</param>
 <param name="Вид" paramid="100039">Окуляри для плавання</param>
+<param name="Особливості" paramid="100090">Регульований ремінець</param>
+<param name="Тип" paramid="100087">Дитячий</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277384913" available="false">
@@ -53718,6 +54093,7 @@ U-SHAPED — це вибір професіоналів, які цінують �
 <param name="Матеріал" paramid="100041">EVA</param>
 <param name="Розміp" paramid="103705">S</param>
 <param name="Розмір" paramid="100038">S</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277385093" available="false">
@@ -53745,6 +54121,7 @@ U-SHAPED — це вибір професіоналів, які цінують �
 <param name="Матеріал" paramid="100041">EVA</param>
 <param name="Розміp" paramid="103705">M</param>
 <param name="Розмір" paramid="100038">M</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277385124" available="false">
@@ -53772,6 +54149,7 @@ U-SHAPED — це вибір професіоналів, які цінують �
 <param name="Матеріал" paramid="100041">EVA</param>
 <param name="Розміp" paramid="103705">L</param>
 <param name="Розмір" paramid="100038">L</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277385125" available="false">
@@ -53799,6 +54177,7 @@ U-SHAPED — це вибір професіоналів, які цінують �
 <param name="Матеріал" paramid="100041">EVA</param>
 <param name="Розміp" paramid="103705">XL</param>
 <param name="Розмір" paramid="100038">XL</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277385126" available="false">
@@ -53830,6 +54209,7 @@ U-SHAPED — це вибір професіоналів, які цінують �
 <param name="Матеріал" paramid="100041">EVA</param>
 <param name="Розміp" paramid="103705">XS</param>
 <param name="Розмір" paramid="100038">L</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277385127" available="true" group_id="810000065">
@@ -57275,6 +57655,7 @@ U-SHAPED — це вибір професіоналів, які цінують �
 <param name="Частина тіла" paramid="102958">Кисть</param>
 <param name="Колір" paramid="100074">Білий</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277385285" available="false" group_id="810000093">
@@ -57404,6 +57785,7 @@ U-SHAPED — це вибір професіоналів, які цінують �
 <param name="Частина тіла" paramid="102958">Кисть</param>
 <param name="Колір" paramid="100074">Червоний</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277385286" available="false" group_id="810000093">
@@ -57533,6 +57915,7 @@ U-SHAPED — це вибір професіоналів, які цінують �
 <param name="Частина тіла" paramid="102958">Кисть</param>
 <param name="Колір" paramid="100074">Чорний</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277385288" available="false" group_id="810000093">
@@ -57662,6 +58045,7 @@ U-SHAPED — це вибір професіоналів, які цінують �
 <param name="Частина тіла" paramid="102958">Кисть</param>
 <param name="Колір" paramid="100074">Фіолетовий</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277385289" available="false" group_id="810000093">
@@ -57791,6 +58175,7 @@ U-SHAPED — це вибір професіоналів, які цінують �
 <param name="Частина тіла" paramid="102958">Кисть</param>
 <param name="Колір" paramid="100074">Рожевий</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277385290" available="false">
@@ -57856,6 +58241,7 @@ ZTTY (Китай)
 <param name="Частина тіла" paramid="102958">Кисть</param>
 <param name="Колір" paramid="100074">Синій</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277385291" available="false" group_id="810019401">
@@ -57921,6 +58307,7 @@ ZTTY (Китай)
 <param name="Частина тіла" paramid="102958">Кисть</param>
 <param name="Колір" paramid="100074">Червоний</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277385292" available="false" group_id="810019401">
@@ -57986,6 +58373,7 @@ ZTTY (Китай)
 <param name="Частина тіла" paramid="102958">Кисть</param>
 <param name="Колір" paramid="100074">Рожевий</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277385293" available="false" group_id="810019401">
@@ -58051,6 +58439,7 @@ ZTTY (Китай)
 <param name="Частина тіла" paramid="102958">Кисть</param>
 <param name="Колір" paramid="100074">Фіолетовий</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277385297" available="false">
@@ -58242,6 +58631,7 @@ ZTTY (Китай)
 <param name="Колір" paramid="100074">Зелено-білий</param>
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Матеріал" paramid="100041">Пластик</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277385301" available="false">
@@ -58289,6 +58679,7 @@ ZTTY (Китай)
 <param name="Колір" paramid="100074">Біло-прозорий</param>
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Матеріал" paramid="100041">Пластик</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277385302" available="false">
@@ -58336,6 +58727,7 @@ ZTTY (Китай)
 <param name="Колір" paramid="100074">Біло-червоний</param>
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Матеріал" paramid="100041">Пластик</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277385303" available="false">
@@ -58383,6 +58775,7 @@ ZTTY (Китай)
 <param name="Колір" paramid="100074">Біло-чорний</param>
 <param name="Вікова категорія" paramid="100065">Для дорослих</param>
 <param name="Матеріал" paramid="100041">Пластик</param>
+<param name="Сезон" paramid="100082">Мультисезон</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277385304" available="false">
@@ -58592,6 +58985,7 @@ ZTTY (Китай)
 <param name="Частина тіла" paramid="102958">Кисть</param>
 <param name="Колір" paramid="100074">Сірий</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277385311" available="false" group_id="810019401">
@@ -58656,6 +59050,7 @@ ZTTY (Китай)
 <param name="Частина тіла" paramid="102958">Кисть</param>
 <param name="Колір" paramid="100074">Салатовий</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277385312" available="false" group_id="810000093">
@@ -58784,6 +59179,7 @@ ZTTY (Китай)
 <param name="Частина тіла" paramid="102958">Кисть</param>
 <param name="Колір" paramid="100074">Салатовий</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277385313" available="false" group_id="81001030101">
@@ -58866,6 +59262,7 @@ ZTTY (Китай)
 <param name="Частина тіла" paramid="102958">Кисть</param>
 <param name="Колір" paramid="100074">Чорний</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">Еластичні</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277385314" available="false" group_id="81001030101">
@@ -58948,6 +59345,7 @@ ZTTY (Китай)
 <param name="Частина тіла" paramid="102958">Кисть</param>
 <param name="Колір" paramid="100074">Червоний</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">Еластичні</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277385315" available="false" group_id="81001030101">
@@ -59030,6 +59428,7 @@ ZTTY (Китай)
 <param name="Частина тіла" paramid="102958">Кисть</param>
 <param name="Колір" paramid="100074">Сірий</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">Еластичні</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277385316" available="false" group_id="81001030101">
@@ -59112,6 +59511,7 @@ ZTTY (Китай)
 <param name="Частина тіла" paramid="102958">Кисть</param>
 <param name="Колір" paramid="100074">Темний</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">Еластичні</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277385317" available="false" group_id="81001030102">
@@ -59194,6 +59594,7 @@ ZTTY (Китай)
 <param name="Частина тіла" paramid="102958">Кисть</param>
 <param name="Колір" paramid="100074">Червоний</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">Еластичні</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277385318" available="false" group_id="81001030101">
@@ -59276,6 +59677,7 @@ ZTTY (Китай)
 <param name="Частина тіла" paramid="102958">Кисть</param>
 <param name="Колір" paramid="100074">Білий</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">Еластичні</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277385319" available="false" group_id="81001030101">
@@ -59358,6 +59760,7 @@ ZTTY (Китай)
 <param name="Частина тіла" paramid="102958">Кисть</param>
 <param name="Колір" paramid="100074">Синій</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">Еластичні</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277385320" available="false" group_id="81001030102">
@@ -59440,6 +59843,7 @@ ZTTY (Китай)
 <param name="Частина тіла" paramid="102958">Кисть</param>
 <param name="Колір" paramid="100074">Білий</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">Еластичні</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277385321" available="false" group_id="81001030103">
@@ -59522,6 +59926,7 @@ ZTTY (Китай)
 <param name="Частина тіла" paramid="102958">Кисть</param>
 <param name="Колір" paramid="100074">Червоний</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">Еластичні</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277385322" available="false" group_id="81001030102">
@@ -59604,6 +60009,7 @@ ZTTY (Китай)
 <param name="Частина тіла" paramid="102958">Кисть</param>
 <param name="Колір" paramid="100074">Синій</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">Еластичні</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277385323" available="false" group_id="81001030103">
@@ -59686,6 +60092,7 @@ ZTTY (Китай)
 <param name="Частина тіла" paramid="102958">Кисть</param>
 <param name="Колір" paramid="100074">Синій</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">Еластичні</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277385324" available="false" group_id="81001030102">
@@ -59768,6 +60175,7 @@ ZTTY (Китай)
 <param name="Частина тіла" paramid="102958">Кисть</param>
 <param name="Колір" paramid="100074">Чорний</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">Еластичні</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277385325" available="false" group_id="810000095">
@@ -59840,6 +60248,7 @@ ZTTY (Китай)
 <param name="Частина тіла" paramid="102958">Кисть</param>
 <param name="Колір" paramid="100074">Білий</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277385294" available="false" group_id="810000095">
@@ -59913,6 +60322,7 @@ ZTTY (Китай)
 <param name="Частина тіла" paramid="102958">Кисть</param>
 <param name="Колір" paramid="100074">Чорний</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277385295" available="false" group_id="810000095">
@@ -59986,6 +60396,7 @@ ZTTY (Китай)
 <param name="Частина тіла" paramid="102958">Кисть</param>
 <param name="Колір" paramid="100074">Синій</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277385308" available="false" group_id="810000095">
@@ -60058,6 +60469,7 @@ ZTTY (Китай)
 <param name="Частина тіла" paramid="102958">Кисть</param>
 <param name="Колір" paramid="100074">Рожевий</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277385309" available="false" group_id="810000095">
@@ -60130,6 +60542,7 @@ ZTTY (Китай)
 <param name="Частина тіла" paramid="102958">Кисть</param>
 <param name="Колір" paramid="100074">Фіолетовий</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277385310" available="false" group_id="810000095">
@@ -60202,6 +60615,7 @@ ZTTY (Китай)
 <param name="Частина тіла" paramid="102958">Кисть</param>
 <param name="Колір" paramid="100074">Салатовий</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">На липучці</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277385327" available="false" group_id="810000099">
@@ -60275,6 +60689,7 @@ Everlast
 <param name="Частина тіла" paramid="102958">Кисть</param>
 <param name="Колір" paramid="100074">Синій</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">Еластичні</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277385326" available="false" group_id="810000099">
@@ -60348,6 +60763,7 @@ Everlast
 <param name="Частина тіла" paramid="102958">Кисть</param>
 <param name="Колір" paramid="100074">Червоний</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">Еластичні</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277385328" available="false" group_id="810000099">
@@ -60421,6 +60837,7 @@ Everlast
 <param name="Частина тіла" paramid="102958">Кисть</param>
 <param name="Колір" paramid="100074">Сірий</param>
 <param name="Матеріал" paramid="100041">Бавовна</param>
+<param name="Особливості" paramid="100090">Еластичні</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277385335" available="false">
@@ -69256,6 +69673,7 @@ LED-фітолампа 100 Вт;
 <param name="Потужність, Вт" paramid="107626">51 - 100</param>
 <param name="Вид" paramid="100039">Лампа</param>
 <param name="Призначення" paramid="100047">Для рослин</param>
+<param name="Тип" paramid="100087">LED (світлодіодна)</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277385808" available="false">
@@ -69334,6 +69752,7 @@ LED-фітолампа 400 Вт;
 <param name="Потужність, Вт" paramid="107626">Понад 100</param>
 <param name="Вид" paramid="100039">Лампа</param>
 <param name="Призначення" paramid="100047">Для рослин</param>
+<param name="Тип" paramid="100087">LED (світлодіодна)</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277385809" available="false">
@@ -69507,6 +69926,7 @@ PHYTOGLOW PRO 100W
 <param name="Потужність, Вт" paramid="107626">51 - 100</param>
 <param name="Вид" paramid="100039">Лампа</param>
 <param name="Призначення" paramid="100047">Для рослин</param>
+<param name="Тип" paramid="100087">LED (світлодіодна)</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277385810" available="false">
@@ -69676,6 +70096,7 @@ PHYTOGLOW PRO 50W
 <param name="Потужність, Вт" paramid="107626">21 - 50</param>
 <param name="Вид" paramid="100039">Лампа</param>
 <param name="Призначення" paramid="100047">Для рослин</param>
+<param name="Тип" paramid="100087">LED (світлодіодна)</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3277385831" available="false" group_id="810000142">
@@ -69768,6 +70189,7 @@ PHYTOGLOW PRO 50W
 <param name="Колір" paramid="104903">Зелений</param>
 <param name="Колір" paramid="100074">Зелений</param>
 <param name="Матеріал" paramid="100041">Сталь</param>
+<param name="Особливості" paramid="100090">Кулькові підшипники</param>
 <param name="Тип" paramid="100087">Швидкісна</param>
 <param name="Довжина" paramid="105029">2.5 - 3</param>
 <param name="Країна виробництва">Китай</param>
@@ -69862,6 +70284,7 @@ PHYTOGLOW PRO 50W
 <param name="Колір" paramid="104903">Чорний</param>
 <param name="Колір" paramid="100074">Чорний</param>
 <param name="Матеріал" paramid="100041">Сталь</param>
+<param name="Особливості" paramid="100090">Кулькові підшипники</param>
 <param name="Тип" paramid="100087">Швидкісна</param>
 <param name="Довжина" paramid="105029">2.5 - 3</param>
 <param name="Країна виробництва">Китай</param>
@@ -69956,6 +70379,7 @@ PHYTOGLOW PRO 50W
 <param name="Колір" paramid="104903">Червоний</param>
 <param name="Колір" paramid="100074">Червоний</param>
 <param name="Матеріал" paramid="100041">Сталь</param>
+<param name="Особливості" paramid="100090">Кулькові підшипники</param>
 <param name="Тип" paramid="100087">Швидкісна</param>
 <param name="Довжина" paramid="105029">2.5 - 3</param>
 <param name="Країна виробництва">Китай</param>
@@ -70050,6 +70474,7 @@ PHYTOGLOW PRO 50W
 <param name="Колір" paramid="104903">Срібний</param>
 <param name="Колір" paramid="100074">Срібний</param>
 <param name="Матеріал" paramid="100041">Сталь</param>
+<param name="Особливості" paramid="100090">Кулькові підшипники</param>
 <param name="Тип" paramid="100087">Швидкісна</param>
 <param name="Довжина" paramid="105029">2.5 - 3</param>
 <param name="Країна виробництва">Китай</param>
@@ -70144,6 +70569,7 @@ PHYTOGLOW PRO 50W
 <param name="Колір" paramid="104903">Золотий</param>
 <param name="Колір" paramid="100074">Золотий</param>
 <param name="Матеріал" paramid="100041">Сталь</param>
+<param name="Особливості" paramid="100090">Кулькові підшипники</param>
 <param name="Тип" paramid="100087">Швидкісна</param>
 <param name="Довжина" paramid="105029">2.5 - 3</param>
 <param name="Країна виробництва">Китай</param>
@@ -70238,6 +70664,7 @@ PHYTOGLOW PRO 50W
 <param name="Колір" paramid="104903">Синій</param>
 <param name="Колір" paramid="100074">Синій</param>
 <param name="Матеріал" paramid="100041">Сталь</param>
+<param name="Особливості" paramid="100090">Кулькові підшипники</param>
 <param name="Тип" paramid="100087">Швидкісна</param>
 <param name="Довжина" paramid="105029">2.5 - 3</param>
 <param name="Країна виробництва">Китай</param>
@@ -77991,6 +78418,7 @@ XXL122109.5
 <param name="Конструкція" paramid="103206">Розсувна</param>
 <param name="Матеріал" paramid="100041">Гума</param>
 <param name="Вид" paramid="100039">Сітка</param>
+<param name="Особливості" paramid="100090">Регульовані</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3284852327" available="true" group_id="820000001">
@@ -78017,6 +78445,7 @@ XXL122109.5
 <param name="Конструкція" paramid="103206">Розсувна</param>
 <param name="Матеріал" paramid="100041">Гума</param>
 <param name="Вид" paramid="100039">Сітка</param>
+<param name="Особливості" paramid="100090">Регульовані</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3284852329" available="true" group_id="820000001">
@@ -78043,6 +78472,7 @@ XXL122109.5
 <param name="Конструкція" paramid="103206">Розсувна</param>
 <param name="Матеріал" paramid="100041">Гума</param>
 <param name="Вид" paramid="100039">Сітка</param>
+<param name="Особливості" paramid="100090">Регульовані</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3284852330" available="true" group_id="820000001">
@@ -78069,6 +78499,7 @@ XXL122109.5
 <param name="Конструкція" paramid="103206">Розсувна</param>
 <param name="Матеріал" paramid="100041">Гума</param>
 <param name="Вид" paramid="100039">Сітка</param>
+<param name="Особливості" paramid="100090">Регульовані</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3284852331" available="true" group_id="820000001">
@@ -78095,6 +78526,7 @@ XXL122109.5
 <param name="Конструкція" paramid="103206">Розсувна</param>
 <param name="Матеріал" paramid="100041">Гума</param>
 <param name="Вид" paramid="100039">Сітка</param>
+<param name="Особливості" paramid="100090">Регульовані</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3284852332" available="true">
@@ -83416,6 +83848,7 @@ XXL122109.5
 <param name="Потужність, Вт" paramid="107626">Понад 100</param>
 <param name="Вид" paramid="100039">Лампа</param>
 <param name="Призначення" paramid="100047">Для рослин</param>
+<param name="Тип" paramid="100087">LED (світлодіодна)</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3291995095" available="true">
@@ -83443,6 +83876,7 @@ XXL122109.5
 <param name="Потужність, Вт" paramid="107626">Понад 100</param>
 <param name="Вид" paramid="100039">Лампа</param>
 <param name="Призначення" paramid="100047">Для рослин</param>
+<param name="Тип" paramid="100087">LED (світлодіодна)</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3291995096" available="true">
@@ -83470,6 +83904,7 @@ XXL122109.5
 <param name="Матеріал мішені" paramid="107242">Сизаль</param>
 <param name="Кількість в упаковці" paramid="100089">1</param>
 <param name="Призначення" paramid="100047">Для спорту</param>
+<param name="Тип" paramid="100087">Класичний</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3291995097" available="true">
