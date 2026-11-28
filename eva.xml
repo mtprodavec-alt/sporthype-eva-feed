@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-11-27 20:54">
+<yml_catalog date="2026-11-28 10:10">
 <shop>
 <name>Sporthype</name>
 <company>Sporthype</company>
@@ -841,7 +841,7 @@
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863120" available="true">
-<price>3999</price>
+<price>4500</price>
 <stock_quantity>5</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>122478</categoryId>
@@ -1246,7 +1246,7 @@
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863138" available="true">
-<price>2999</price>
+<price>3800</price>
 <stock_quantity>5</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>122478</categoryId>
@@ -3069,7 +3069,7 @@ LED-фітосвітильник 720 Вт;
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232863464" available="true">
-<price>2499</price>
+<price>2350</price>
 <stock_quantity>9</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>122478</categoryId>
@@ -7164,7 +7164,7 @@ LED-фітосвітильник 480 Вт;
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3232864538" available="true">
-<price>2199</price>
+<price>1800</price>
 <stock_quantity>9</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>122478</categoryId>
@@ -83389,6 +83389,187 @@ XXL122109.5
 <param name="Матеріал" paramid="100041">Оксфорд</param>
 <param name="Кількість в упаковці" paramid="100089">1</param>
 <param name="Вид" paramid="100039">Футбольні ворота</param>
+<param name="Країна виробництва">Китай</param>
+</offer>
+<offer id="3291995094" available="true">
+<price>12500</price>
+<stock_quantity>10</stock_quantity>
+<currencyId>UAH</currencyId>
+<categoryId>122478</categoryId>
+<picture>https://images.prom.ua/7927127189_skladnoj-led-fitosvetilnik-es4800.jpg</picture>
+<picture>https://images.prom.ua/7927127190_skladnoj-led-fitosvetilnik-es4800.jpg</picture>
+<picture>https://images.prom.ua/7927127191_skladnoj-led-fitosvetilnik-es4800.jpg</picture>
+<picture>https://images.prom.ua/7927127192_skladnoj-led-fitosvetilnik-es4800.jpg</picture>
+<picture>https://images.prom.ua/7927127193_skladnoj-led-fitosvetilnik-es4800.jpg</picture>
+<picture>https://images.prom.ua/7927127194_skladnoj-led-fitosvetilnik-es4800.jpg</picture>
+<picture>https://images.prom.ua/7927127195_skladnoj-led-fitosvetilnik-es4800.jpg</picture>
+<picture>https://images.prom.ua/7927127196_skladnoj-led-fitosvetilnik-es4800.jpg</picture>
+<vendor>No Brand</vendor>
+<article>ES4800-480W</article>
+<name>Складной LED-фитосветильник ES4800 480 Вт 8 балок полный спектр LM281B+ IP66 диммер 0-10 В</name>
+<name_ua>Складаний LED-фітосвітильник ES4800 480 Вт 8 балок повний спектр LM281B+ IP66 димер 0-10 В</name_ua>
+<description><![CDATA[Складной фитосветильник ES4800 мощностью 480 Вт для досветки растений в теплицах, гроутентах и зимних садах. Диоды LM281B+ обеспечивают полный спектр для вегетации и цветения.
+Восемь балок и алюминиевый корпус, 780 × 585 × 35 мм.Диммер 0–10 В и порт RJ11 для последовательного управления светильниками.Рекомендуемая площадь 90 × 90 – 100 × 100 см, до 120 × 120 см в зависимости от высоты подвеса.]]></description>
+<description_ua><![CDATA[Складаний фітосвітильник ES4800 на 480 Вт для досвічування рослин у теплицях, гроутентах і зимових садах. Повний спектр діодів LM281B+ підходить для вегетації та цвітіння.
+Вісім балок та алюмінієвий корпус, 780 × 585 × 35 мм.Димер 0–10 В і порт RJ11 для послідовного керування світильниками.Рекомендована площа 90 × 90 – 100 × 100 см, до 120 × 120 см залежно від підвісу.]]></description_ua>
+<param name="Потужність" paramid="100560">480 Вт</param>
+<param name="Потужність, Вт" paramid="107626">Понад 100</param>
+<param name="Вид" paramid="100039">Лампа</param>
+<param name="Призначення" paramid="100047">Для рослин</param>
+<param name="Країна виробництва">Китай</param>
+</offer>
+<offer id="3291995095" available="true">
+<price>17600</price>
+<stock_quantity>10</stock_quantity>
+<currencyId>UAH</currencyId>
+<categoryId>122478</categoryId>
+<picture>https://images.prom.ua/7927127198_skladnoj-led-fitosvetilnik-es7200.jpg</picture>
+<picture>https://images.prom.ua/7927127199_skladnoj-led-fitosvetilnik-es7200.jpg</picture>
+<picture>https://images.prom.ua/7927127200_skladnoj-led-fitosvetilnik-es7200.jpg</picture>
+<picture>https://images.prom.ua/7927127201_skladnoj-led-fitosvetilnik-es7200.jpg</picture>
+<picture>https://images.prom.ua/7927127202_skladnoj-led-fitosvetilnik-es7200.jpg</picture>
+<picture>https://images.prom.ua/7927127203_skladnoj-led-fitosvetilnik-es7200.jpg</picture>
+<picture>https://images.prom.ua/7927127204_skladnoj-led-fitosvetilnik-es7200.jpg</picture>
+<picture>https://images.prom.ua/7927127205_skladnoj-led-fitosvetilnik-es7200.jpg</picture>
+<vendor>No Brand</vendor>
+<article>ES7200-720W</article>
+<name>Складной LED-фитосветильник ES7200 720 Вт 6 балок полный спектр LM281B+ IP66 диммер 0-10 В</name>
+<name_ua>Складаний LED-фітосвітильник ES7200 720 Вт 6 балок повний спектр LM281B+ IP66 димер 0-10 В</name_ua>
+<description><![CDATA[ES7200 — складной светодиодный фитосветильник 720 Вт для теплиц, гроутентов и зимних садов. Шесть балок с диодами LM281B+ дают полный спектр для вегетации и цветения.
+Диммер 0–10 В и порт RJ11 для синхронизации.Размеры в разложенном виде 1085 × 1008 × 35 мм.Оптимальная площадь 120 × 120 см, максимальная до 150 × 150 см в зависимости от условий.]]></description>
+<description_ua><![CDATA[ES7200 — складаний світлодіодний фітосвітильник 720 Вт для теплиць, гроутентів і зимових садів. Шість балок із діодами LM281B+ забезпечують повний спектр для вегетації та цвітіння.
+Димер 0–10 В та порт RJ11 для синхронізації.Розміри в розкладеному вигляді 1085 × 1008 × 35 мм.Оптимальна площа 120 × 120 см, максимальна до 150 × 150 см залежно від умов.]]></description_ua>
+<param name="Потужність" paramid="100560">720 Вт</param>
+<param name="Потужність, Вт" paramid="107626">Понад 100</param>
+<param name="Вид" paramid="100039">Лампа</param>
+<param name="Призначення" paramid="100047">Для рослин</param>
+<param name="Країна виробництва">Китай</param>
+</offer>
+<offer id="3291995096" available="true">
+<price>2500</price>
+<stock_quantity>10</stock_quantity>
+<currencyId>UAH</currencyId>
+<categoryId>122071</categoryId>
+<picture>https://images.prom.ua/7927127206_darts-double-fish.jpg</picture>
+<picture>https://images.prom.ua/7927127207_darts-double-fish.jpg</picture>
+<picture>https://images.prom.ua/7927127208_darts-double-fish.jpg</picture>
+<picture>https://images.prom.ua/7927127209_darts-double-fish.jpg</picture>
+<picture>https://images.prom.ua/7927127210_darts-double-fish.jpg</picture>
+<picture>https://images.prom.ua/7927127211_darts-double-fish.jpg</picture>
+<picture>https://images.prom.ua/7927127212_darts-double-fish.jpg</picture>
+<picture>https://images.prom.ua/7927127213_darts-double-fish.jpg</picture>
+<vendor>Double Fish</vendor>
+<article>DF-DART-45</article>
+<name>Дартс Double Fish сизалевая мишень 45 см и 6 дротиков</name>
+<name_ua>Дартс Double Fish сизалева мішень 45 см і 6 дротиків</name_ua>
+<description><![CDATA[Сизалевая мишень Double Fish диаметром 45 см для классического дартса дома, в офисе или игровой зоне. Волокна прессованного сизаля смыкаются после извлечения дротика, а стальная проволока разделяет секторы.
+Шесть дротиков со стальными наконечниками.Съёмное металлическое кольцо с номерами секторов.Петля и три резиновых упора сзади для установки.]]></description>
+<description_ua><![CDATA[Сизалева мішень Double Fish діаметром 45 см для класичного дартсу вдома, в офісі чи ігровій зоні. Пресоване волокно сизалю змикається після виймання дротика, а сталевий дріт розділяє сектори.
+Шість дротиків зі сталевими наконечниками.Знімне металеве кільце з номерами секторів.Петля та три гумові упори на звороті для монтажу.]]></description_ua>
+<param name="Вид" paramid="100039">Дартс</param>
+<param name="Матеріал мішені" paramid="107242">Сизаль</param>
+<param name="Кількість в упаковці" paramid="100089">1</param>
+<param name="Призначення" paramid="100047">Для спорту</param>
+<param name="Країна виробництва">Китай</param>
+</offer>
+<offer id="3291995097" available="true">
+<price>389</price>
+<stock_quantity>10</stock_quantity>
+<currencyId>UAH</currencyId>
+<categoryId>121880</categoryId>
+<picture>https://images.prom.ua/7927127214_setka-dlya-nastolnogo.jpg</picture>
+<picture>https://images.prom.ua/7927127215_setka-dlya-nastolnogo.jpg</picture>
+<picture>https://images.prom.ua/7927127216_setka-dlya-nastolnogo.jpg</picture>
+<picture>https://images.prom.ua/7927127217_setka-dlya-nastolnogo.jpg</picture>
+<picture>https://images.prom.ua/7927127218_setka-dlya-nastolnogo.jpg</picture>
+<picture>https://images.prom.ua/7927127219_setka-dlya-nastolnogo.jpg</picture>
+<picture>https://images.prom.ua/7927127220_setka-dlya-nastolnogo.jpg</picture>
+<picture>https://images.prom.ua/7927127221_setka-dlya-nastolnogo.jpg</picture>
+<picture>https://images.prom.ua/7927127222_setka-dlya-nastolnogo.jpg</picture>
+<vendor>Yasaka</vendor>
+<article>YASAKA-301</article>
+<name>Сетка для настольного тенниса Yasaka NO.301 со складными винтовыми креплениями синяя</name>
+<name_ua>Сітка для настільного тенісу Yasaka NO.301 зі складними гвинтовими кріпленнями синя</name_ua>
+<description><![CDATA[Сетка YASAKA NO.301 для настольного тенниса. Складные стальные стойки крепятся к столешнице винтовыми зажимами. Резиновые накладки защищают поверхность стола в местах крепления.Синяя сетка с белой окантовкой. Боковые шнуры позволяют регулировать натяжение. В комплекте сетка и две стойки с креплениями.]]></description>
+<description_ua><![CDATA[Сітка YASAKA NO.301 для настільного тенісу. Складані сталеві стійки фіксуються на стільниці гвинтовими затискачами. Гумові накладки захищають поверхню столу в місцях кріплення.Синя сітка з білою окантовкою. Бічні шнури дають змогу регулювати натяг. У комплекті сітка та дві стійки з кріпленнями.]]></description_ua>
+<param name="Колір" paramid="104903">Синій</param>
+<param name="Колір" paramid="100074">Синій</param>
+<param name="Вид" paramid="100039">Сітка</param>
+<param name="Країна виробництва">Китай</param>
+</offer>
+<offer id="3291995098" available="true">
+<price>990</price>
+<stock_quantity>10</stock_quantity>
+<currencyId>UAH</currencyId>
+<categoryId>104564</categoryId>
+<picture>https://images.prom.ua/7927127223_zaschitnyj-chehol-dlya.jpg</picture>
+<picture>https://images.prom.ua/7927127224_zaschitnyj-chehol-dlya.jpg</picture>
+<picture>https://images.prom.ua/7927127225_zaschitnyj-chehol-dlya.jpg</picture>
+<picture>https://images.prom.ua/7927127226_zaschitnyj-chehol-dlya.jpg</picture>
+<picture>https://images.prom.ua/7927127227_zaschitnyj-chehol-dlya.jpg</picture>
+<picture>https://images.prom.ua/7927127228_zaschitnyj-chehol-dlya.jpg</picture>
+<picture>https://images.prom.ua/7927127229_zaschitnyj-chehol-dlya.jpg</picture>
+<vendor>No Brand</vendor>
+<article>0060-BLACK-280</article>
+<name>Защитный чехол для разложенного теннисного стола 280 × 150 × 20 см Oxford 210D чёрный</name>
+<name_ua>Захисний чохол для розкладеного тенісного столу 280 × 150 × 20 см Oxford 210D чорний</name_ua>
+<description><![CDATA[Защитный чехол из ткани Oxford 210D для разложенного стола для настольного тенниса. Размеры 280 × 150 × 20 см, цвет чёрный. Помогает защитить стол от осадков, пыли и грязи на улице и в помещении.Борт высотой 20 см прикрывает края столешницы. Перед заказом сверьте размеры стола в нужном положении.]]></description>
+<description_ua><![CDATA[Захисний чохол із тканини Oxford 210D для розкладеного столу для настільного тенісу. Розміри 280 × 150 × 20 см, колір чорний. Допомагає захистити стіл від опадів, пилу та бруду на вулиці й у приміщенні.Борт висотою 20 см прикриває краї стільниці. Перед замовленням звірте розміри столу в потрібному положенні.]]></description_ua>
+<param name="Колір" paramid="104903">Чорний</param>
+<param name="Колір" paramid="100074">Чорний</param>
+<param name="Вид спорту" paramid="104856">Для настільного тенісу</param>
+<param name="Розмір">280*150*20 см</param>
+<param name="Матеріал" paramid="100041">Оксфорд</param>
+<param name="Країна виробництва">Китай</param>
+</offer>
+<offer id="3291995099" available="true">
+<price>1100</price>
+<stock_quantity>10</stock_quantity>
+<currencyId>UAH</currencyId>
+<categoryId>104564</categoryId>
+<picture>https://images.prom.ua/7927127391_zaschitnyj-chehol-dlya.jpg</picture>
+<picture>https://images.prom.ua/7927127392_zaschitnyj-chehol-dlya.jpg</picture>
+<picture>https://images.prom.ua/7927127393_zaschitnyj-chehol-dlya.jpg</picture>
+<picture>https://images.prom.ua/7927127394_zaschitnyj-chehol-dlya.jpg</picture>
+<picture>https://images.prom.ua/7927127395_zaschitnyj-chehol-dlya.jpg</picture>
+<picture>https://images.prom.ua/7927127396_zaschitnyj-chehol-dlya.jpg</picture>
+<picture>https://images.prom.ua/7927127397_zaschitnyj-chehol-dlya.jpg</picture>
+<vendor>No Brand</vendor>
+<article>00601-GREY</article>
+<name>Защитный чехол для складного теннисного стола 165 × 70 × 185 см Oxford 210D серый</name>
+<name_ua>Захисний чохол для складного тенісного столу 165 × 70 × 185 см Oxford 210D сірий</name_ua>
+<description><![CDATA[Защитный чехол из ткани Oxford 210D для складного стола для настольного тенниса. Размеры 165 × 70 × 185 см, цвет серый. Помогает защитить стол от осадков, пыли и грязи на улице и в помещении.Боковая молния упрощает установку и снятие чехла. Перед заказом сверьте размеры стола в нужном положении.]]></description>
+<description_ua><![CDATA[Захисний чохол із тканини Oxford 210D для складного столу для настільного тенісу. Розміри 165 × 70 × 185 см, колір сірий. Допомагає захистити стіл від опадів, пилу та бруду на вулиці й у приміщенні.Бічна блискавка полегшує встановлення та зняття чохла. Перед замовленням звірте розміри столу в потрібному положенні.]]></description_ua>
+<param name="Колір" paramid="104903">Сірий</param>
+<param name="Колір" paramid="100074">Сірий</param>
+<param name="Вид спорту" paramid="104856">Для настільного тенісу</param>
+<param name="Розмір">165*70*185 см</param>
+<param name="Матеріал" paramid="100041">Оксфорд</param>
+<param name="Країна виробництва">Китай</param>
+</offer>
+<offer id="3291995100" available="true">
+<price>1100</price>
+<stock_quantity>10</stock_quantity>
+<currencyId>UAH</currencyId>
+<categoryId>104564</categoryId>
+<picture>https://images.prom.ua/7927127398_zaschitnyj-chehol-dlya.jpg</picture>
+<picture>https://images.prom.ua/7927127399_zaschitnyj-chehol-dlya.jpg</picture>
+<picture>https://images.prom.ua/7927127400_zaschitnyj-chehol-dlya.jpg</picture>
+<picture>https://images.prom.ua/7927127401_zaschitnyj-chehol-dlya.jpg</picture>
+<picture>https://images.prom.ua/7927127402_zaschitnyj-chehol-dlya.jpg</picture>
+<picture>https://images.prom.ua/7927127403_zaschitnyj-chehol-dlya.jpg</picture>
+<picture>https://images.prom.ua/7927127404_zaschitnyj-chehol-dlya.jpg</picture>
+<vendor>No Brand</vendor>
+<article>00601-BLACK</article>
+<name>Защитный чехол для складного теннисного стола 165 × 70 × 185 см Oxford 210D чёрный</name>
+<name_ua>Захисний чохол для складного тенісного столу 165 × 70 × 185 см Oxford 210D чорний</name_ua>
+<description><![CDATA[Защитный чехол из ткани Oxford 210D для складного стола для настольного тенниса. Размеры 165 × 70 × 185 см, цвет чёрный. Помогает защитить стол от осадков, пыли и грязи на улице и в помещении.Боковая молния упрощает установку и снятие чехла. Перед заказом сверьте размеры стола в нужном положении.]]></description>
+<description_ua><![CDATA[Захисний чохол із тканини Oxford 210D для складного столу для настільного тенісу. Розміри 165 × 70 × 185 см, колір чорний. Допомагає захистити стіл від опадів, пилу та бруду на вулиці й у приміщенні.Бічна блискавка полегшує встановлення та зняття чохла. Перед замовленням звірте розміри столу в потрібному положенні.]]></description_ua>
+<param name="Колір" paramid="104903">Чорний</param>
+<param name="Колір" paramid="100074">Чорний</param>
+<param name="Вид спорту" paramid="104856">Для настільного тенісу</param>
+<param name="Розмір">165*70*185 см</param>
+<param name="Матеріал" paramid="100041">Оксфорд</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
 </offers>
