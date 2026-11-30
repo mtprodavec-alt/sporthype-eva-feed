@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-11-28 20:01">
+<yml_catalog date="2026-11-30 23:36">
 <shop>
 <name>Sporthype</name>
 <company>Sporthype</company>
@@ -7562,7 +7562,7 @@ LED-фітосвітильник 480 Вт;
 <offer id="3232864577" available="true">
 <price>290</price>
 <price_old>540</price_old>
-<stock_quantity>10</stock_quantity>
+<stock_quantity>9</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>122072</categoryId>
 <picture>https://images.prom.ua/7788717205_kapa-dlya-boksa.jpg</picture>
@@ -8652,7 +8652,6 @@ PC
 </offer>
 <offer id="3232864747" available="true">
 <price>582</price>
-<price_old>999</price_old>
 <stock_quantity>1</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>100349</categoryId>
@@ -9970,7 +9969,6 @@ PC
 </offer>
 <offer id="3232865157" available="true">
 <price>200</price>
-<price_old>300</price_old>
 <stock_quantity>1</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>115813</categoryId>
@@ -13029,10 +13027,9 @@ PC
 <param name="Матеріал">Мікрофібра</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3257872335" available="true" group_id="76000003301">
-<price>890</price>
-<price_old>1700</price_old>
-<stock_quantity>5</stock_quantity>
+<offer id="3257872335" available="false" group_id="76000003301">
+<price>1700</price>
+<stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>115811</categoryId>
 <picture>https://images.prom.ua/7850473061_girskolizhna-maska-f-and-r.jpg</picture>
@@ -13183,10 +13180,9 @@ PC
 <param name="Колір лінз" paramid="104303">Різнобарвний</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3257872342" available="true" group_id="80000000101">
-<price>790</price>
-<price_old>2000</price_old>
-<stock_quantity>15</stock_quantity>
+<offer id="3257872342" available="false" group_id="80000000101">
+<price>2000</price>
+<stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>115811</categoryId>
 <picture>https://images.prom.ua/7850473107_gornolyzhnaya-maska-f-and-r.jpg</picture>
@@ -13275,10 +13271,9 @@ PC
 <param name="Колір лінз" paramid="104303">Різнобарвний</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3257872346" available="true" group_id="80000000105">
-<price>790</price>
-<price_old>2000</price_old>
-<stock_quantity>15</stock_quantity>
+<offer id="3257872346" available="false" group_id="80000000105">
+<price>2000</price>
+<stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>115811</categoryId>
 <picture>https://images.prom.ua/7850475055_gornolyzhnaya-maska-f-and-r.jpg</picture>
@@ -14744,10 +14739,9 @@ PC
 <param name="Колір оправи" paramid="104306">Чорний</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3257872405" available="true" group_id="80000001601">
-<price>990</price>
-<price_old>2200</price_old>
-<stock_quantity>15</stock_quantity>
+<offer id="3257872405" available="false" group_id="80000001601">
+<price>2200</price>
+<stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>115811</categoryId>
 <picture>https://images.prom.ua/7850485099_gornolyzhnaya-maska-f-and-r.jpg</picture>
@@ -14848,10 +14842,9 @@ PC
 <param name="Колір лінз" paramid="104303">Різнобарвний</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3257872409" available="true" group_id="80000001605">
-<price>990</price>
-<price_old>2200</price_old>
-<stock_quantity>15</stock_quantity>
+<offer id="3257872409" available="false" group_id="80000001605">
+<price>2200</price>
+<stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>115811</categoryId>
 <picture>https://images.prom.ua/7850485121_gornolyzhnaya-maska-f-and-r.jpg</picture>
@@ -15204,10 +15197,9 @@ PC
 <param name="Колір лінз" paramid="104303">Хамелеон (фотохромний)</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3257872422" available="true" group_id="76000003302">
-<price>1090</price>
-<price_old>1900</price_old>
-<stock_quantity>5</stock_quantity>
+<offer id="3257872422" available="false" group_id="76000003302">
+<price>1900</price>
+<stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>115811</categoryId>
 <picture>https://images.prom.ua/7850486723_girskolizhna-maska-f-and-r.jpg</picture>
@@ -78602,10 +78594,10 @@ XXL122109.5
 <param name="Матеріал основи" paramid="105043">Дерево</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3284852335" available="true">
+<offer id="3284852335" available="false">
 <price>790</price>
 <price_old>2000</price_old>
-<stock_quantity>1</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>121874</categoryId>
 <picture>https://images.prom.ua/7910778881_raketka-dlya-nastolnogo.jpg</picture>
@@ -79178,10 +79170,9 @@ XXL122109.5
 <param name="Розмір" paramid="100038">26</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3284853509" available="true" group_id="820000005">
-<price>350</price>
-<price_old>700</price_old>
-<stock_quantity>10</stock_quantity>
+<offer id="3284853509" available="false" group_id="820000005">
+<price>700</price>
+<stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>122072</categoryId>
 <picture>https://images.prom.ua/7910780312_detskaya-futbolnaya-forma.jpg</picture>
@@ -82926,10 +82917,9 @@ XXL122109.5
 <param name="Розмір" paramid="100038">20</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3284853534" available="true" group_id="820000012">
-<price>650</price>
-<price_old>1000</price_old>
-<stock_quantity>10</stock_quantity>
+<offer id="3284853534" available="false" group_id="820000012">
+<price>1000</price>
+<stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>122072</categoryId>
 <picture>https://images.prom.ua/7910783013_detskaya-futbolnaya-forma.jpg</picture>
@@ -82997,7 +82987,7 @@ XXL122109.5
 <offer id="3284853543" available="true" group_id="820000012">
 <price>650</price>
 <price_old>1000</price_old>
-<stock_quantity>10</stock_quantity>
+<stock_quantity>9</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>122072</categoryId>
 <picture>https://images.prom.ua/7910783013_detskaya-futbolnaya-forma.jpg</picture>
@@ -83133,7 +83123,7 @@ XXL122109.5
 <offer id="3284853554" available="true" group_id="820000012">
 <price>650</price>
 <price_old>1000</price_old>
-<stock_quantity>10</stock_quantity>
+<stock_quantity>9</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>122072</categoryId>
 <picture>https://images.prom.ua/7910783013_detskaya-futbolnaya-forma.jpg</picture>
@@ -83742,10 +83732,10 @@ XXL122109.5
 <param name="Розмір" paramid="100038">24</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3284853579" available="true">
+<offer id="3284853579" available="false">
 <price>210</price>
 <price_old>450</price_old>
-<stock_quantity>1</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>104564</categoryId>
 <picture>https://images.prom.ua/7910785834_chehol-dlya-raketki.jpg</picture>
