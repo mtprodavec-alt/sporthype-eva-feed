@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-01 07:29">
+<yml_catalog date="2026-12-01 11:26">
 <shop>
 <name>Sporthype</name>
 <company>Sporthype</company>
@@ -20938,7 +20938,7 @@ Everlast
 </offer>
 <offer id="3258447942" available="true" group_id="77000000104">
 <price>329</price>
-<stock_quantity>10</stock_quantity>
+<stock_quantity>9</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>109405</categoryId>
 <picture>https://images.prom.ua/7851744653_polotentse-sportivnoe-dlya.jpg</picture>
