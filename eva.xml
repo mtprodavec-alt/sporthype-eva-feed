@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-11-30 23:50">
+<yml_catalog date="2026-12-01 06:36">
 <shop>
 <name>Sporthype</name>
 <company>Sporthype</company>
@@ -7562,7 +7562,7 @@ LED-фітосвітильник 480 Вт;
 <offer id="3232864577" available="true">
 <price>290</price>
 <price_old>540</price_old>
-<stock_quantity>9</stock_quantity>
+<stock_quantity>10</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>122072</categoryId>
 <picture>https://images.prom.ua/7788717205_kapa-dlya-boksa.jpg</picture>
@@ -78412,10 +78412,10 @@ XXL122109.5
 <param name="Матеріал основи" paramid="105043">Дерево</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3284852335" available="false">
+<offer id="3284852335" available="true">
 <price>790</price>
 <price_old>2000</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>121874</categoryId>
 <picture>https://images.prom.ua/7910778881_raketka-dlya-nastolnogo.jpg</picture>
@@ -78460,10 +78460,10 @@ XXL122109.5
 <param name="Вид" paramid="100039">Ракетки</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3284852337" available="false">
+<offer id="3284852337" available="true">
 <price>380</price>
 <price_old>700</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>121874</categoryId>
 <picture>https://images.prom.ua/7910780274_raketka-dlya-nastolnogo.jpg</picture>
@@ -82805,7 +82805,7 @@ XXL122109.5
 <offer id="3284853543" available="true" group_id="820000012">
 <price>650</price>
 <price_old>1000</price_old>
-<stock_quantity>9</stock_quantity>
+<stock_quantity>10</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>122072</categoryId>
 <picture>https://images.prom.ua/7910783013_detskaya-futbolnaya-forma.jpg</picture>
@@ -82941,7 +82941,7 @@ XXL122109.5
 <offer id="3284853554" available="true" group_id="820000012">
 <price>650</price>
 <price_old>1000</price_old>
-<stock_quantity>9</stock_quantity>
+<stock_quantity>10</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>122072</categoryId>
 <picture>https://images.prom.ua/7910783013_detskaya-futbolnaya-forma.jpg</picture>
@@ -83550,10 +83550,10 @@ XXL122109.5
 <param name="Розмір" paramid="100038">24</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3284853579" available="false">
+<offer id="3284853579" available="true">
 <price>210</price>
 <price_old>450</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>104564</categoryId>
 <picture>https://images.prom.ua/7910785834_chehol-dlya-raketki.jpg</picture>
