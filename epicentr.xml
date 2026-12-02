@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-02 14:26">
+<yml_catalog date="2026-12-02 14:45">
   <shop>
     <name>SportHub</name>
     <company>SportHub</company>
@@ -11842,7 +11842,7 @@
     <name_ua>Льодоступи для взуття з 8 металевими шипами L (41–46), чорні, 1 пара</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SH-ICE-8-L-BK</vendorCode>
-    <quantity_in_stock>200</quantity_in_stock>
+    <quantity_in_stock>198</quantity_in_stock>
   </offer>
 <offer id="150297301" available="true" group_id="750000008">
     <url>https://fandr.prom.ua/p3232864588-ledostupy-dlya-obuvi.html</url>
@@ -11855,7 +11855,7 @@
     <name_ua>Льодоступи для взуття з 8 металевими шипами L (41–46), чорні, 1 пара</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SH-ICE-8-L-BK</vendorCode>
-    <quantity_in_stock>200</quantity_in_stock>
+    <quantity_in_stock>198</quantity_in_stock>
   </offer>
 <offer id="3232864589" available="true" group_id="760000028">
     <url>https://fandr.prom.ua/p3232864589-povyazka-golovu-zimnyaya.html</url>
@@ -29289,7 +29289,7 @@
     <name>Гетри футбольні у стилі Барселона Barcelona, гостьові, чорні із золотим, розмір 34–38, арт. 2701</name>
     <name_ua>Гетри футбольні у стилі Барселона Barcelona, гостьові, чорні із золотим, розмір 34–38, арт. 2701</name_ua>
     <vendorCode>SH-CLUB-2701-AWAY-M</vendorCode>
-    <quantity_in_stock>36</quantity_in_stock>
+    <quantity_in_stock>35</quantity_in_stock>
   </offer>
 <offer id="152760788" available="true" group_id="720000011">
     <url>https://fandr.prom.ua/p3257875490-getri-futbolni-stili.html</url>
@@ -29301,7 +29301,7 @@
     <name>Гетри футбольні у стилі Барселона Barcelona, гостьові, чорні із золотим, розмір 34–38, арт. 2701</name>
     <name_ua>Гетри футбольні у стилі Барселона Barcelona, гостьові, чорні із золотим, розмір 34–38, арт. 2701</name_ua>
     <vendorCode>SH-CLUB-2701-AWAY-M</vendorCode>
-    <quantity_in_stock>36</quantity_in_stock>
+    <quantity_in_stock>35</quantity_in_stock>
   </offer>
 <offer id="3257875491" available="true" group_id="720000011">
     <url>https://fandr.prom.ua/p3257875491-getri-futbolni-stili.html</url>
@@ -31617,7 +31617,7 @@
     <name>Волейбольный мяч Mikasa V300W официальный FIVB</name>
     <name_ua>Волейбольний м’яч Mikasa V300W офіційний FIVB</name_ua>
     <vendor>Mikasa</vendor>
-    <quantity_in_stock>8</quantity_in_stock>
+    <quantity_in_stock>9</quantity_in_stock>
   </offer>
 <offer id="114510479" available="true">
     <url>https://fandr.prom.ua/p3260306625-volejbolnyj-myach-mikasa.html</url>
@@ -31629,7 +31629,7 @@
     <name>Волейбольный мяч Mikasa V300W официальный FIVB</name>
     <name_ua>Волейбольний м’яч Mikasa V300W офіційний FIVB</name_ua>
     <vendor>Mikasa</vendor>
-    <quantity_in_stock>8</quantity_in_stock>
+    <quantity_in_stock>9</quantity_in_stock>
   </offer>
 <offer id="3260306626" available="true">
     <url>https://fandr.prom.ua/p3260306626-volejbolnyj-myach-mikasa.html</url>
@@ -42360,7 +42360,7 @@
     <name>Детская футбольная форма Барселона (FC Barcelona) Ламин Ямал №19 (Lamine Yamal 19), черная с красным и синим,</name>
     <name_ua>Дитяча форма Барселона Ламін Ямал №19, чорна з червоним і синім, 2 в 1, 26 (140-150 см)</name_ua>
     <vendor>FRE</vendor>
-    <quantity_in_stock>9</quantity_in_stock>
+    <quantity_in_stock>8</quantity_in_stock>
   </offer>
 <offer id="FCB-Y19-BLK-26" available="true" group_id="810000081">
     <url>https://fandr.prom.ua/p3277385179-detskaya-futbolnaya-forma.html</url>
@@ -42371,7 +42371,7 @@
     <name>Детская футбольная форма Барселона (FC Barcelona) Ламин Ямал №19 (Lamine Yamal 19), черная с красным и синим,</name>
     <name_ua>Дитяча форма Барселона Ламін Ямал №19, чорна з червоним і синім, 2 в 1, 26 (140-150 см)</name_ua>
     <vendor>FRE</vendor>
-    <quantity_in_stock>9</quantity_in_stock>
+    <quantity_in_stock>8</quantity_in_stock>
   </offer>
 <offer id="3277385180" available="true" group_id="810000082">
     <url>https://fandr.prom.ua/p3277385180-detskaya-futbolnaya-forma.html</url>
