@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-03 15:32">
+<yml_catalog date="2026-12-03 19:32">
   <shop>
     <name>SportHub</name>
     <company>SportHub</company>
@@ -1447,7 +1447,7 @@
     <vendorCode>GB1416100</vendorCode>
     <quantity_in_stock>20</quantity_in_stock>
   </offer>
-<offer id="3232863122" available="false" group_id="760000030">
+<offer id="3232863122" available="true" group_id="760000030">
     <url>https://fandr.prom.ua/p3232863122-shapka-bini-legkaya.html</url>
     <price>239</price>
     <currencyId>UAH</currencyId>
@@ -1456,9 +1456,9 @@
     <name>Шапка бини легкая 26028-BBM-B для бега и туризма унисекс, оранжевая</name>
     <name_ua>Шапка біні легка 26028-BBM-B для бігу та туризму унісекс, помаранчева</name_ua>
     <vendorCode>FR-26028-BBM-B-08</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>15</quantity_in_stock>
   </offer>
-<offer id="149460185" available="false" group_id="760000030">
+<offer id="149460185" available="true" group_id="760000030">
     <url>https://fandr.prom.ua/p3232863122-shapka-bini-legkaya.html</url>
     <price>239</price>
     <currencyId>UAH</currencyId>
@@ -1467,7 +1467,7 @@
     <name>Шапка бини легкая 26028-BBM-B для бега и туризма унисекс, оранжевая</name>
     <name_ua>Шапка біні легка 26028-BBM-B для бігу та туризму унісекс, помаранчева</name_ua>
     <vendorCode>FR-26028-BBM-B-08</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>15</quantity_in_stock>
   </offer>
 <offer id="3232863123" available="true" group_id="760000009">
     <url>https://fandr.prom.ua/p3232863123-meshok-dlya-vyraschivaniya.html</url>
@@ -2204,7 +2204,7 @@
     <name>Балаклава флисовая зимняя DM-AA для лыж и сноуборда One Size черная</name>
     <name_ua>Балаклава флісова зимова DM-AA для лиж і сноуборда One Size чорна</name_ua>
     <vendorCode>FR-DMAA-01</vendorCode>
-    <quantity_in_stock>149</quantity_in_stock>
+    <quantity_in_stock>150</quantity_in_stock>
   </offer>
 <offer id="149413599" available="true" group_id="750000002">
     <url>https://fandr.prom.ua/p3232863154-balaklava-flisovaya-zimnyaya.html</url>
@@ -2215,7 +2215,7 @@
     <name>Балаклава флисовая зимняя DM-AA для лыж и сноуборда One Size черная</name>
     <name_ua>Балаклава флісова зимова DM-AA для лиж і сноуборда One Size чорна</name_ua>
     <vendorCode>FR-DMAA-01</vendorCode>
-    <quantity_in_stock>149</quantity_in_stock>
+    <quantity_in_stock>150</quantity_in_stock>
   </offer>
 <offer id="3232863155" available="true" group_id="700000042">
     <url>https://fandr.prom.ua/p3232863155-sportivnyj-kostyum-dlya.html</url>
@@ -3743,7 +3743,7 @@
     <name>Разогревочные сапожки для танцев и балета Tiejian XS (32–35) утепленные акварельные</name>
     <name_ua>Розігрівальні чобітки для танців і балету Tiejian XS (32–35) утеплені акварельні</name_ua>
     <vendorCode>DB-TJ-WC-XS</vendorCode>
-    <quantity_in_stock>9</quantity_in_stock>
+    <quantity_in_stock>10</quantity_in_stock>
   </offer>
 <offer id="148675174" available="true" group_id="9900051">
     <url>https://fandr.prom.ua/p3232863449-razogrevochnye-sapozhki-dlya.html</url>
@@ -3755,7 +3755,7 @@
     <name>Разогревочные сапожки для танцев и балета Tiejian XS (32–35) утепленные акварельные</name>
     <name_ua>Розігрівальні чобітки для танців і балету Tiejian XS (32–35) утеплені акварельні</name_ua>
     <vendorCode>DB-TJ-WC-XS</vendorCode>
-    <quantity_in_stock>9</quantity_in_stock>
+    <quantity_in_stock>10</quantity_in_stock>
   </offer>
 <offer id="3232863450" available="true">
     <url>https://fandr.prom.ua/p3232863450-shvidki-bokserski-binti.html</url>
@@ -5896,7 +5896,7 @@
     <name_ua>Льодоступи для взуття з 8 металевими шипами M (34–40), чорні, 1 пара</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SH-ICE-8-M-BK</vendorCode>
-    <quantity_in_stock>99</quantity_in_stock>
+    <quantity_in_stock>100</quantity_in_stock>
   </offer>
 <offer id="150297273" available="true" group_id="750000008">
     <url>https://fandr.prom.ua/p3232863799-ledostupy-dlya-obuvi.html</url>
@@ -5909,7 +5909,7 @@
     <name_ua>Льодоступи для взуття з 8 металевими шипами M (34–40), чорні, 1 пара</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SH-ICE-8-M-BK</vendorCode>
-    <quantity_in_stock>99</quantity_in_stock>
+    <quantity_in_stock>100</quantity_in_stock>
   </offer>
 <offer id="3232863800" available="true" group_id="700000006">
     <url>https://fandr.prom.ua/p3232863800-uggi-dityachi-zimovi.html</url>
@@ -6288,7 +6288,7 @@
     <name>Шапка бини легкая 26028-BBM-B для бега и туризма унисекс, светло-серая</name>
     <name_ua>Шапка біні легка 26028-BBM-B для бігу та туризму унісекс, світло-сіра</name_ua>
     <vendorCode>FR-26028-BBM-B-05</vendorCode>
-    <quantity_in_stock>5</quantity_in_stock>
+    <quantity_in_stock>15</quantity_in_stock>
   </offer>
 <offer id="149460183" available="true" group_id="760000030">
     <url>https://fandr.prom.ua/p3232863816-shapka-bini-legkaya.html</url>
@@ -6299,7 +6299,7 @@
     <name>Шапка бини легкая 26028-BBM-B для бега и туризма унисекс, светло-серая</name>
     <name_ua>Шапка біні легка 26028-BBM-B для бігу та туризму унісекс, світло-сіра</name_ua>
     <vendorCode>FR-26028-BBM-B-05</vendorCode>
-    <quantity_in_stock>5</quantity_in_stock>
+    <quantity_in_stock>15</quantity_in_stock>
   </offer>
 <offer id="3232863817" available="true" group_id="700000069">
     <url>https://fandr.prom.ua/p3232863817-detskie-krossovki-dlya.html</url>
@@ -6703,7 +6703,7 @@
     <name>Разогревочные сапожки для танцев и балета Tiejian XS (32–35) утепленные черные</name>
     <name_ua>Розігрівальні чобітки для танців і балету Tiejian XS (32–35) утеплені чорні</name_ua>
     <vendorCode>DB-TJ-BK-XS</vendorCode>
-    <quantity_in_stock>8</quantity_in_stock>
+    <quantity_in_stock>10</quantity_in_stock>
   </offer>
 <offer id="148674848" available="true" group_id="9900051">
     <url>https://fandr.prom.ua/p3232863834-razogrevochnye-sapozhki-dlya.html</url>
@@ -6715,7 +6715,7 @@
     <name>Разогревочные сапожки для танцев и балета Tiejian XS (32–35) утепленные черные</name>
     <name_ua>Розігрівальні чобітки для танців і балету Tiejian XS (32–35) утеплені чорні</name_ua>
     <vendorCode>DB-TJ-BK-XS</vendorCode>
-    <quantity_in_stock>8</quantity_in_stock>
+    <quantity_in_stock>10</quantity_in_stock>
   </offer>
 <offer id="3232863835" available="true" group_id="700000070">
     <url>https://fandr.prom.ua/p3232863835-bokserski-binti-twn.html</url>
@@ -7642,7 +7642,7 @@
     <name>Разогревочные сапожки для танцев и балета Tiejian XS (32–35) утепленные розовые</name>
     <name_ua>Розігрівальні чобітки для танців і балету Tiejian XS (32–35) утеплені рожеві</name_ua>
     <vendorCode>DB-TJ-PK-XS</vendorCode>
-    <quantity_in_stock>9</quantity_in_stock>
+    <quantity_in_stock>10</quantity_in_stock>
   </offer>
 <offer id="148675134" available="true" group_id="9900051">
     <url>https://fandr.prom.ua/p3232864054-razogrevochnye-sapozhki-dlya.html</url>
@@ -7653,7 +7653,7 @@
     <name>Разогревочные сапожки для танцев и балета Tiejian XS (32–35) утепленные розовые</name>
     <name_ua>Розігрівальні чобітки для танців і балету Tiejian XS (32–35) утеплені рожеві</name_ua>
     <vendorCode>DB-TJ-PK-XS</vendorCode>
-    <quantity_in_stock>9</quantity_in_stock>
+    <quantity_in_stock>10</quantity_in_stock>
   </offer>
 <offer id="3232864055" available="true">
     <url>https://fandr.prom.ua/p3232864055-bokserski-binti-fistrage.html</url>
@@ -11581,7 +11581,7 @@
     <name>Капа для бокса и ММА Predator трёхслойная с гелевым слоем, усиленная защита челюсти, канал для дыхания, футляр в комплекте,</name>
     <name_ua>Капа для боксу та ММА Predator тришарова з гелевим шаром, посилений захист щелепи, канал для дихання, футляр у комплекті,</name_ua>
     <vendor>Venum</vendor>
-    <quantity_in_stock>9</quantity_in_stock>
+    <quantity_in_stock>10</quantity_in_stock>
   </offer>
 <offer id="141716570" available="true" group_id="770000043">
     <url>https://fandr.prom.ua/p3232864577-kapa-dlya-boksa.html</url>
@@ -11593,7 +11593,7 @@
     <name>Капа для бокса и ММА Predator трёхслойная с гелевым слоем, усиленная защита челюсти, канал для дыхания, футляр в комплекте,</name>
     <name_ua>Капа для боксу та ММА Predator тришарова з гелевим шаром, посилений захист щелепи, канал для дихання, футляр у комплекті,</name_ua>
     <vendor>Venum</vendor>
-    <quantity_in_stock>9</quantity_in_stock>
+    <quantity_in_stock>10</quantity_in_stock>
   </offer>
 <offer id="3232864578" available="true" group_id="700000005">
     <url>https://fandr.prom.ua/p3232864578-detskie-demisezonnye-krossovki.html</url>
@@ -59528,7 +59528,7 @@
 , розмір 26</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR2627-08-26</vendorCode>
-    <quantity_in_stock>9</quantity_in_stock>
+    <quantity_in_stock>10</quantity_in_stock>
   </offer>
 <offer id="FR2627-08-26" available="true" group_id="820000011">
     <url>https://fandr.prom.ua/p3284853524-detskaya-futbolnaya-forma.html</url>
@@ -59543,7 +59543,7 @@
 , розмір 26</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR2627-08-26</vendorCode>
-    <quantity_in_stock>9</quantity_in_stock>
+    <quantity_in_stock>10</quantity_in_stock>
   </offer>
 <offer id="3284853528" available="true" group_id="820000011">
     <url>https://fandr.prom.ua/p3284853528-detskaya-futbolnaya-forma.html</url>
@@ -60164,7 +60164,7 @@
 ,</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR2627-02-20</vendorCode>
-    <quantity_in_stock>9</quantity_in_stock>
+    <quantity_in_stock>10</quantity_in_stock>
   </offer>
 <offer id="FR2627-02-20" available="true" group_id="820000017">
     <url>https://fandr.prom.ua/p3284853548-detskaya-futbolnaya-forma.html</url>
@@ -60179,7 +60179,7 @@
 ,</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR2627-02-20</vendorCode>
-    <quantity_in_stock>9</quantity_in_stock>
+    <quantity_in_stock>10</quantity_in_stock>
   </offer>
 <offer id="3284853557" available="false" group_id="820000017">
     <url>https://fandr.prom.ua/p3284853557-detskaya-futbolnaya-forma.html</url>
@@ -60362,7 +60362,7 @@
 ,</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR2627-07-26</vendorCode>
-    <quantity_in_stock>9</quantity_in_stock>
+    <quantity_in_stock>10</quantity_in_stock>
   </offer>
 <offer id="FR2627-07-26" available="true" group_id="820000014">
     <url>https://fandr.prom.ua/p3284853527-detskaya-futbolnaya-forma.html</url>
@@ -60377,7 +60377,7 @@
 ,</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR2627-07-26</vendorCode>
-    <quantity_in_stock>9</quantity_in_stock>
+    <quantity_in_stock>10</quantity_in_stock>
   </offer>
 <offer id="3284853532" available="true" group_id="820000014">
     <url>https://fandr.prom.ua/p3284853532-detskaya-futbolnaya-forma.html</url>
@@ -60452,7 +60452,7 @@
 ,</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR2627-07-22</vendorCode>
-    <quantity_in_stock>8</quantity_in_stock>
+    <quantity_in_stock>9</quantity_in_stock>
   </offer>
 <offer id="FR2627-07-22" available="true" group_id="820000014">
     <url>https://fandr.prom.ua/p3284853568-detskaya-futbolnaya-forma.html</url>
@@ -60467,7 +60467,7 @@
 ,</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR2627-07-22</vendorCode>
-    <quantity_in_stock>8</quantity_in_stock>
+    <quantity_in_stock>9</quantity_in_stock>
   </offer>
 <offer id="3284853572" available="true" group_id="820000014">
     <url>https://fandr.prom.ua/p3284853572-detskaya-futbolnaya-forma.html</url>
@@ -60512,7 +60512,7 @@
 , розмір 30</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR2627-08-30</vendorCode>
-    <quantity_in_stock>9</quantity_in_stock>
+    <quantity_in_stock>10</quantity_in_stock>
   </offer>
 <offer id="FR2627-08-30" available="true" group_id="820000011">
     <url>https://fandr.prom.ua/p3284853573-detskaya-futbolnaya-forma.html</url>
@@ -60527,7 +60527,7 @@
 , розмір 30</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR2627-08-30</vendorCode>
-    <quantity_in_stock>9</quantity_in_stock>
+    <quantity_in_stock>10</quantity_in_stock>
   </offer>
 <offer id="3284853574" available="true" group_id="820000014">
     <url>https://fandr.prom.ua/p3284853574-detskaya-futbolnaya-forma.html</url>
@@ -60572,7 +60572,7 @@
 , розмір 22</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR2627-08-22</vendorCode>
-    <quantity_in_stock>9</quantity_in_stock>
+    <quantity_in_stock>10</quantity_in_stock>
   </offer>
 <offer id="FR2627-08-22" available="true" group_id="820000011">
     <url>https://fandr.prom.ua/p3284853575-detskaya-futbolnaya-forma.html</url>
@@ -60587,7 +60587,7 @@
 , розмір 22</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR2627-08-22</vendorCode>
-    <quantity_in_stock>9</quantity_in_stock>
+    <quantity_in_stock>10</quantity_in_stock>
   </offer>
 <offer id="3284853576" available="true" group_id="820000012">
     <url>https://fandr.prom.ua/p3284853576-detskaya-futbolnaya-forma.html</url>
@@ -60703,10 +60703,9 @@
     <vendorCode>FR2627-03-30</vendorCode>
     <quantity_in_stock></quantity_in_stock>
   </offer>
-<offer id="3284853546" available="true" group_id="820000012">
+<offer id="3284853546" available="false" group_id="820000012">
     <url>https://fandr.prom.ua/p3284853546-detskaya-futbolnaya-forma.html</url>
-    <oldprice>1000</oldprice>
-    <price>650</price>
+    <price>1000</price>
     <currencyId>UAH</currencyId>
     <categoryId>158819392</categoryId>
     <picture>https://images.prom.ua/7910783013_detskaya-futbolnaya-forma.jpg</picture>
@@ -60716,12 +60715,11 @@
 ,</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR2627-03-22</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="FR2627-03-22" available="true" group_id="820000012">
+<offer id="FR2627-03-22" available="false" group_id="820000012">
     <url>https://fandr.prom.ua/p3284853546-detskaya-futbolnaya-forma.html</url>
-    <oldprice>1000</oldprice>
-    <price>650</price>
+    <price>1000</price>
     <currencyId>UAH</currencyId>
     <categoryId>158819392</categoryId>
     <picture>https://images.prom.ua/7910783013_detskaya-futbolnaya-forma.jpg</picture>
@@ -60731,7 +60729,7 @@
 ,</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR2627-03-22</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3284853554" available="false" group_id="820000012">
     <url>https://fandr.prom.ua/p3284853554-detskaya-futbolnaya-forma.html</url>
