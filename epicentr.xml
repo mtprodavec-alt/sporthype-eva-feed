@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-04 17:09">
+<yml_catalog date="2026-12-04 17:38">
   <shop>
     <name>SportHub</name>
     <company>SportHub</company>
@@ -9629,7 +9629,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3232864141" available="false">
+<offer id="3232864141" available="true">
     <url>https://fandr.prom.ua/p3232864141-antifog-sprej-dlya.html</url>
     <oldprice>360</oldprice>
     <price>150</price>
@@ -9638,9 +9638,9 @@
     <picture>https://images.prom.ua/7850473058_antifog-sprej-dlya.jpg</picture>
     <name>Антифог спрей для плавательных очков и масок 2×2×8 см, средство от запотевания линз для бассейна, снорклинга и дайвинга</name>
     <name_ua>Антифог спрей для плавальних окулярів та масок 2×2×8 см, засіб від запотівання лінз для басейну, снорклінгу та дайвінгу</name_ua>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="140337181" available="false">
+<offer id="140337181" available="true">
     <url>https://fandr.prom.ua/p3232864141-antifog-sprej-dlya.html</url>
     <oldprice>360</oldprice>
     <price>150</price>
@@ -9649,7 +9649,7 @@
     <picture>https://images.prom.ua/7850473058_antifog-sprej-dlya.jpg</picture>
     <name>Антифог спрей для плавательных очков и масок 2×2×8 см, средство от запотевания линз для бассейна, снорклинга и дайвинга</name>
     <name_ua>Антифог спрей для плавальних окулярів та масок 2×2×8 см, засіб від запотівання лінз для басейну, снорклінгу та дайвінгу</name_ua>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="3232864142" available="true" group_id="700000017">
     <url>https://fandr.prom.ua/p3232864142-krossovki-detskie-demisezonnye.html</url>
