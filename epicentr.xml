@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-04 23:30">
+<yml_catalog date="2026-12-04 23:35">
   <shop>
     <name>SportHub</name>
     <company>SportHub</company>
@@ -37401,28 +37401,6 @@
     <name_ua>Шапочка для плавання текстильна AQUA FLEX PRO еластична м’яка для басейну чорна</name_ua>
     <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="3277384920" available="false" group_id="810014000">
-    <url>https://fandr.prom.ua/p3277384920-gornolyzhnyj-shlem-vizorom.html</url>
-    <price>1890</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158329775</categoryId>
-    <picture>https://images.prom.ua/7895933274_gornolyzhnyj-shlem-s.jpg</picture>
-    <name>Горнолыжный шлем с визором MOON MS-99 (встроенная лыжная маска) для сноуборда и лыж, защитная линза (черный, р</name>
-    <name_ua>Гірськолижний шолом із візором MOON MS-99 (вбудована лижна маска) для сноуборду та лиж, захисна лінза (чорний, р. S 53-56 см.)</name_ua>
-    <vendor>Moon</vendor>
-    <quantity_in_stock>0</quantity_in_stock>
-  </offer>
-<offer id="121883026" available="false" group_id="810014000">
-    <url>https://fandr.prom.ua/p3277384920-gornolyzhnyj-shlem-vizorom.html</url>
-    <price>1890</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158329775</categoryId>
-    <picture>https://images.prom.ua/7895933274_gornolyzhnyj-shlem-s.jpg</picture>
-    <name>Горнолыжный шлем с визором MOON MS-99 (встроенная лыжная маска) для сноуборда и лыж, защитная линза (черный, р</name>
-    <name_ua>Гірськолижний шолом із візором MOON MS-99 (вбудована лижна маска) для сноуборду та лиж, захисна лінза (чорний, р. S 53-56 см.)</name_ua>
-    <vendor>Moon</vendor>
-    <quantity_in_stock>0</quantity_in_stock>
-  </offer>
 <offer id="3277384921" available="false" group_id="810014001">
     <url>https://fandr.prom.ua/p3277384921-gornolyzhnyj-shlem-vizorom.html</url>
     <price>1890</price>
@@ -37442,6 +37420,28 @@
     <picture>https://images.prom.ua/7895933283_gornolyzhnyj-shlem-s.jpg</picture>
     <name>Горнолыжный шлем с визором MOON MS-99 (встроенная лыжная маска) для сноуборда и лыж, защитная линза (черный, р</name>
     <name_ua>Гірськолижний шолом із візором MOON MS-99 (вбудована лижна маска) для сноуборду та лиж, захисна лінза (чорний, р. M 55-58 см.)</name_ua>
+    <vendor>Moon</vendor>
+    <quantity_in_stock>0</quantity_in_stock>
+  </offer>
+<offer id="3277384920" available="false" group_id="810014001">
+    <url>https://fandr.prom.ua/p3277384920-gornolyzhnyj-shlem-vizorom.html</url>
+    <price>1890</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158329775</categoryId>
+    <picture>https://images.prom.ua/7895933274_gornolyzhnyj-shlem-s.jpg</picture>
+    <name>Горнолыжный шлем с визором MOON MS-99 (встроенная лыжная маска) для сноуборда и лыж, защитная линза (черный, р</name>
+    <name_ua>Гірськолижний шолом із візором MOON MS-99 (вбудована лижна маска) для сноуборду та лиж, захисна лінза (чорний, р. S 53-56 см.)</name_ua>
+    <vendor>Moon</vendor>
+    <quantity_in_stock>0</quantity_in_stock>
+  </offer>
+<offer id="121883026" available="false" group_id="810014001">
+    <url>https://fandr.prom.ua/p3277384920-gornolyzhnyj-shlem-vizorom.html</url>
+    <price>1890</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158329775</categoryId>
+    <picture>https://images.prom.ua/7895933274_gornolyzhnyj-shlem-s.jpg</picture>
+    <name>Горнолыжный шлем с визором MOON MS-99 (встроенная лыжная маска) для сноуборда и лыж, защитная линза (черный, р</name>
+    <name_ua>Гірськолижний шолом із візором MOON MS-99 (вбудована лижна маска) для сноуборду та лиж, захисна лінза (чорний, р. S 53-56 см.)</name_ua>
     <vendor>Moon</vendor>
     <quantity_in_stock>0</quantity_in_stock>
   </offer>
@@ -37486,50 +37486,6 @@
     <picture>https://images.prom.ua/7895933301_gornolyzhnyj-shlem-s.jpg</picture>
     <name>Горнолыжный шлем с визором MOON MS-99 (встроенная лыжная маска) для сноуборда и лыж, защитная линза (черный, р</name>
     <name_ua>Гірськолижний шолом із візором MOON MS-99 (вбудована лижна маска) для сноуборду та лиж, захисна лінза (чорний, р. XL 60-64 см.)</name_ua>
-    <vendor>Moon</vendor>
-    <quantity_in_stock>0</quantity_in_stock>
-  </offer>
-<offer id="3277384924" available="false" group_id="810014000">
-    <url>https://fandr.prom.ua/p3277384924-gornolyzhnyj-shlem-vizorom.html</url>
-    <price>1890</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158329775</categoryId>
-    <picture>https://images.prom.ua/7895933310_gornolyzhnyj-shlem-s.jpg</picture>
-    <name>Горнолыжный шлем с визором MOON MS-99 (встроенная лыжная маска) для сноуборда и лыж, защитная линза (Белый, р.</name>
-    <name_ua>Гірськолижний шолом із візором MOON MS-99 (вбудована лижна маска) для сноуборду та лиж, захисна лінза (Білий, р. S 53-56 см.)</name_ua>
-    <vendor>Moon</vendor>
-    <quantity_in_stock>0</quantity_in_stock>
-  </offer>
-<offer id="121953347" available="false" group_id="810014000">
-    <url>https://fandr.prom.ua/p3277384924-gornolyzhnyj-shlem-vizorom.html</url>
-    <price>1890</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158329775</categoryId>
-    <picture>https://images.prom.ua/7895933310_gornolyzhnyj-shlem-s.jpg</picture>
-    <name>Горнолыжный шлем с визором MOON MS-99 (встроенная лыжная маска) для сноуборда и лыж, защитная линза (Белый, р.</name>
-    <name_ua>Гірськолижний шолом із візором MOON MS-99 (вбудована лижна маска) для сноуборду та лиж, захисна лінза (Білий, р. S 53-56 см.)</name_ua>
-    <vendor>Moon</vendor>
-    <quantity_in_stock>0</quantity_in_stock>
-  </offer>
-<offer id="3277384925" available="false" group_id="810014000">
-    <url>https://fandr.prom.ua/p3277384925-gornolyzhnyj-shlem-vizorom.html</url>
-    <price>1890</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158329775</categoryId>
-    <picture>https://images.prom.ua/7895933310_gornolyzhnyj-shlem-s.jpg</picture>
-    <name>Горнолыжный шлем с визором MOON MS-99 (встроенная лыжная маска) для сноуборда и лыж, защитная линза (Белый, р.</name>
-    <name_ua>Гірськолижний шолом із візором MOON MS-99 (вбудована лижна маска) для сноуборду та лиж, захисна лінза (Білий, р. M 55-58 см.)</name_ua>
-    <vendor>Moon</vendor>
-    <quantity_in_stock>0</quantity_in_stock>
-  </offer>
-<offer id="121953351" available="false" group_id="810014000">
-    <url>https://fandr.prom.ua/p3277384925-gornolyzhnyj-shlem-vizorom.html</url>
-    <price>1890</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158329775</categoryId>
-    <picture>https://images.prom.ua/7895933310_gornolyzhnyj-shlem-s.jpg</picture>
-    <name>Горнолыжный шлем с визором MOON MS-99 (встроенная лыжная маска) для сноуборда и лыж, защитная линза (Белый, р.</name>
-    <name_ua>Гірськолижний шолом із візором MOON MS-99 (вбудована лижна маска) для сноуборду та лиж, захисна лінза (Білий, р. M 55-58 см.)</name_ua>
     <vendor>Moon</vendor>
     <quantity_in_stock>0</quantity_in_stock>
   </offer>
@@ -61117,7 +61073,7 @@
     <vendorCode>MS-97-WHITE-M</vendorCode>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="3291995091" available="true" group_id="836408085">
+<offer id="3291995091" available="true" group_id="833634147">
     <url>https://fandr.prom.ua/p3291995091-gornolyzhnyj-shlem-moon.html</url>
     <price>3500</price>
     <currencyId>UAH</currencyId>
@@ -61129,7 +61085,7 @@
     <vendorCode>MS-97-BLACK-L</vendorCode>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="156380552" available="true" group_id="836408085">
+<offer id="156380552" available="true" group_id="833634147">
     <url>https://fandr.prom.ua/p3291995091-gornolyzhnyj-shlem-moon.html</url>
     <price>3500</price>
     <currencyId>UAH</currencyId>
@@ -61141,7 +61097,7 @@
     <vendorCode>MS-97-BLACK-L</vendorCode>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="3291995092" available="true" group_id="836408085">
+<offer id="3291995092" available="true" group_id="833634147">
     <url>https://fandr.prom.ua/p3291995092-gornolyzhnyj-shlem-moon.html</url>
     <price>3500</price>
     <currencyId>UAH</currencyId>
@@ -61153,7 +61109,7 @@
     <vendorCode>MS-97-BLACK-M</vendorCode>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="156380551" available="true" group_id="836408085">
+<offer id="156380551" available="true" group_id="833634147">
     <url>https://fandr.prom.ua/p3291995092-gornolyzhnyj-shlem-moon.html</url>
     <price>3500</price>
     <currencyId>UAH</currencyId>
@@ -61165,7 +61121,7 @@
     <vendorCode>MS-97-BLACK-M</vendorCode>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="3291995093" available="true" group_id="836408085">
+<offer id="3291995093" available="true" group_id="833634147">
     <url>https://fandr.prom.ua/p3291995093-gornolyzhnyj-shlem-moon.html</url>
     <price>3500</price>
     <currencyId>UAH</currencyId>
@@ -61177,7 +61133,7 @@
     <vendorCode>MS-97-BLACK-XL</vendorCode>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="156380553" available="true" group_id="836408085">
+<offer id="156380553" available="true" group_id="833634147">
     <url>https://fandr.prom.ua/p3291995093-gornolyzhnyj-shlem-moon.html</url>
     <price>3500</price>
     <currencyId>UAH</currencyId>
@@ -61356,6 +61312,46 @@
     <vendor>Без бренда</vendor>
     <vendorCode>00601-BLACK</vendorCode>
     <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="3277384924" available="false" group_id="810014000">
+    <url>https://fandr.prom.ua/p3277384924-gornolyzhnyj-shlem-vizorom.html</url>
+    <price>1890</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158329775</categoryId>
+    <picture>https://images.prom.ua/7895933310_gornolyzhnyj-shlem-s.jpg</picture>
+    <name>Горнолыжный шлем с визором MOON MS-99 (встроенная лыжная маска) для сноуборда и лыж, защитная линза (Белый, р.</name>
+    <vendor>Moon</vendor>
+    <quantity_in_stock>0</quantity_in_stock>
+  </offer>
+<offer id="121953347" available="false" group_id="810014000">
+    <url>https://fandr.prom.ua/p3277384924-gornolyzhnyj-shlem-vizorom.html</url>
+    <price>1890</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158329775</categoryId>
+    <picture>https://images.prom.ua/7895933310_gornolyzhnyj-shlem-s.jpg</picture>
+    <name>Горнолыжный шлем с визором MOON MS-99 (встроенная лыжная маска) для сноуборда и лыж, защитная линза (Белый, р.</name>
+    <vendor>Moon</vendor>
+    <quantity_in_stock>0</quantity_in_stock>
+  </offer>
+<offer id="3277384925" available="false" group_id="810014000">
+    <url>https://fandr.prom.ua/p3277384925-gornolyzhnyj-shlem-vizorom.html</url>
+    <price>1890</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158329775</categoryId>
+    <picture>https://images.prom.ua/7895933310_gornolyzhnyj-shlem-s.jpg</picture>
+    <name>Горнолыжный шлем с визором MOON MS-99 (встроенная лыжная маска) для сноуборда и лыж, защитная линза (Белый, р.</name>
+    <vendor>Moon</vendor>
+    <quantity_in_stock>0</quantity_in_stock>
+  </offer>
+<offer id="121953351" available="false" group_id="810014000">
+    <url>https://fandr.prom.ua/p3277384925-gornolyzhnyj-shlem-vizorom.html</url>
+    <price>1890</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158329775</categoryId>
+    <picture>https://images.prom.ua/7895933310_gornolyzhnyj-shlem-s.jpg</picture>
+    <name>Горнолыжный шлем с визором MOON MS-99 (встроенная лыжная маска) для сноуборда и лыж, защитная линза (Белый, р.</name>
+    <vendor>Moon</vendor>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 </offers>
 </shop>
