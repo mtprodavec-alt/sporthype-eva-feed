@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-04 15:32">
+<yml_catalog date="2026-12-04 17:09">
   <shop>
     <name>SportHub</name>
     <company>SportHub</company>
@@ -1683,7 +1683,7 @@
     <vendorCode>FR-25042-JRHXM-03</vendorCode>
     <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="3232863132" available="true" group_id="700000034">
+<offer id="3232863132" available="false" group_id="700000034">
     <url>https://fandr.prom.ua/p3232863132-muzhskie-plavatelnye-shorty.html</url>
     <price>390</price>
     <currencyId>UAH</currencyId>
@@ -1691,9 +1691,9 @@
     <picture>https://images.prom.ua/7788718785_muzhskie-plavatelnye-shorty.jpg</picture>
     <name>Мужские плавательные шорты для бассейна и моря – быстросохнущие спортивные шорты с карманами (р. M (ua -46) цвет черный )</name>
     <name_ua>Чоловічі плавальні шорти для басейну та моря – швидковисихаючі спортивні шорти з кишенями (р. M (ua -46) колір чорний )</name_ua>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="114333428" available="true" group_id="700000034">
+<offer id="114333428" available="false" group_id="700000034">
     <url>https://fandr.prom.ua/p3232863132-muzhskie-plavatelnye-shorty.html</url>
     <price>390</price>
     <currencyId>UAH</currencyId>
@@ -1701,7 +1701,7 @@
     <picture>https://images.prom.ua/7788718785_muzhskie-plavatelnye-shorty.jpg</picture>
     <name>Мужские плавательные шорты для бассейна и моря – быстросохнущие спортивные шорты с карманами (р. M (ua -46) цвет черный )</name>
     <name_ua>Чоловічі плавальні шорти для басейну та моря – швидковисихаючі спортивні шорти з кишенями (р. M (ua -46) колір чорний )</name_ua>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3232863133" available="false" group_id="760000026">
     <url>https://fandr.prom.ua/p3232863133-chehol-dlya-kvadrotsikla.html</url>
@@ -16157,29 +16157,27 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3232865219" available="true" group_id="9900051">
+<offer id="3232865219" available="false" group_id="9900051">
     <url>https://fandr.prom.ua/p3232865219-razogrevochnye-sapozhki-dlya.html</url>
-    <oldprice>1900</oldprice>
-    <price>1100</price>
+    <price>1900</price>
     <currencyId>UAH</currencyId>
     <categoryId>158329781</categoryId>
     <picture>https://images.prom.ua/7788722700_razogrevochnye-sapozhki-dlya.jpg</picture>
     <name>Разогревочные сапожки для танцев и балета Tiejian S (36–38) утепленные розовые</name>
     <name_ua>Розігрівальні чобітки для танців і балету Tiejian S (36–38) утеплені рожеві</name_ua>
     <vendorCode>DB-TJ-PK-S</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="148674862" available="true" group_id="9900051">
+<offer id="148674862" available="false" group_id="9900051">
     <url>https://fandr.prom.ua/p3232865219-razogrevochnye-sapozhki-dlya.html</url>
-    <oldprice>1900</oldprice>
-    <price>1100</price>
+    <price>1900</price>
     <currencyId>UAH</currencyId>
     <categoryId>158329781</categoryId>
     <picture>https://images.prom.ua/7788722700_razogrevochnye-sapozhki-dlya.jpg</picture>
     <name>Разогревочные сапожки для танцев и балета Tiejian S (36–38) утепленные розовые</name>
     <name_ua>Розігрівальні чобітки для танців і балету Tiejian S (36–38) утеплені рожеві</name_ua>
     <vendorCode>DB-TJ-PK-S</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3232865220" available="true" group_id="700000091">
     <url>https://fandr.prom.ua/p3232865220-ledostupy-dlya-obuvi.html</url>
