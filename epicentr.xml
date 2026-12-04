@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-04 12:42">
+<yml_catalog date="2026-12-04 15:32">
   <shop>
     <name>SportHub</name>
     <company>SportHub</company>
@@ -5885,10 +5885,9 @@
     <name_ua>Кроссовки высокие детские для мальчика на липучке и шнурках бежево-белые, размеры 34</name_ua>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3232863799" available="true" group_id="750000008">
+<offer id="3232863799" available="false" group_id="750000008">
     <url>https://fandr.prom.ua/p3232863799-ledostupy-dlya-obuvi.html</url>
-    <oldprice>490</oldprice>
-    <price>275</price>
+    <price>490</price>
     <currencyId>UAH</currencyId>
     <categoryId>158819386</categoryId>
     <picture>https://images.prom.ua/7850488515_ledostupy-dlya-obuvi.jpg</picture>
@@ -5896,12 +5895,11 @@
     <name_ua>Льодоступи для взуття з 8 металевими шипами M (34–40), чорні, 1 пара</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SH-ICE-8-M-BK</vendorCode>
-    <quantity_in_stock>100</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="150297273" available="true" group_id="750000008">
+<offer id="150297273" available="false" group_id="750000008">
     <url>https://fandr.prom.ua/p3232863799-ledostupy-dlya-obuvi.html</url>
-    <oldprice>490</oldprice>
-    <price>275</price>
+    <price>490</price>
     <currencyId>UAH</currencyId>
     <categoryId>158819386</categoryId>
     <picture>https://images.prom.ua/7850488515_ledostupy-dlya-obuvi.jpg</picture>
@@ -5909,7 +5907,7 @@
     <name_ua>Льодоступи для взуття з 8 металевими шипами M (34–40), чорні, 1 пара</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SH-ICE-8-M-BK</vendorCode>
-    <quantity_in_stock>100</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3232863800" available="true" group_id="700000006">
     <url>https://fandr.prom.ua/p3232863800-uggi-dityachi-zimovi.html</url>
