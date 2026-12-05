@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-05 15:32">
+<yml_catalog date="2026-12-05 16:21">
   <shop>
     <name>SportHub</name>
     <company>SportHub</company>
@@ -2499,7 +2499,7 @@
     <vendorCode>FR-CR-FH-K-02</vendorCode>
     <quantity_in_stock>20</quantity_in_stock>
   </offer>
-<offer id="3232863167" available="true" group_id="700000045">
+<offer id="3232863167" available="false" group_id="700000045">
     <url>https://fandr.prom.ua/p3232863167-muzhskie-plavatelnye-shorty.html</url>
     <price>390</price>
     <currencyId>UAH</currencyId>
@@ -2507,9 +2507,9 @@
     <picture>https://images.prom.ua/7788718785_muzhskie-plavatelnye-shorty.jpg</picture>
     <name>Мужские плавательные шорты для бассейна и моря – быстросохнущие спортивные шорты с карманами (р. XL (ua -50) цвет черный )</name>
     <name_ua>Чоловічі плавальні шорти для басейну та моря – швидковисихаючі спортивні шорти з кишенями (р. XL (ua -50) колір чорний )</name_ua>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="114333482" available="true" group_id="700000045">
+<offer id="114333482" available="false" group_id="700000045">
     <url>https://fandr.prom.ua/p3232863167-muzhskie-plavatelnye-shorty.html</url>
     <price>390</price>
     <currencyId>UAH</currencyId>
@@ -2517,7 +2517,7 @@
     <picture>https://images.prom.ua/7788718785_muzhskie-plavatelnye-shorty.jpg</picture>
     <name>Мужские плавательные шорты для бассейна и моря – быстросохнущие спортивные шорты с карманами (р. XL (ua -50) цвет черный )</name>
     <name_ua>Чоловічі плавальні шорти для басейну та моря – швидковисихаючі спортивні шорти з кишенями (р. XL (ua -50) колір чорний )</name_ua>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3232863397" available="true" group_id="700000042">
     <url>https://fandr.prom.ua/p3232863397-sportivnyj-kostyum-dlya.html</url>
@@ -59339,10 +59339,9 @@
     <vendorCode>RM-B5-RED-NL-30</vendorCode>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="3284853526" available="true" group_id="820000013">
+<offer id="3284853526" available="false" group_id="820000013">
     <url>https://fandr.prom.ua/p3284853526-detskaya-futbolnaya-forma.html</url>
-    <oldprice>1000</oldprice>
-    <price>650</price>
+    <price>1000</price>
     <currencyId>UAH</currencyId>
     <categoryId>158819392</categoryId>
     <picture>https://images.prom.ua/7910783024_detskaya-futbolnaya-forma.jpg</picture>
@@ -59350,12 +59349,11 @@
     <name_ua>Дитяча футбольна форма збірної Португалії Ronaldo №7 2026/2027 червоно-зелена (футболка + шорти) 2-в-1 Portugal Кріштіану Роналду,</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR2627-06-18</vendorCode>
-    <quantity_in_stock>3</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="FR2627-06-18" available="true" group_id="820000013">
+<offer id="FR2627-06-18" available="false" group_id="820000013">
     <url>https://fandr.prom.ua/p3284853526-detskaya-futbolnaya-forma.html</url>
-    <oldprice>1000</oldprice>
-    <price>650</price>
+    <price>1000</price>
     <currencyId>UAH</currencyId>
     <categoryId>158819392</categoryId>
     <picture>https://images.prom.ua/7910783024_detskaya-futbolnaya-forma.jpg</picture>
@@ -59363,12 +59361,11 @@
     <name_ua>Дитяча футбольна форма збірної Португалії Ronaldo №7 2026/2027 червоно-зелена (футболка + шорти) 2-в-1 Portugal Кріштіану Роналду,</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR2627-06-18</vendorCode>
-    <quantity_in_stock>3</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="3284853529" available="true" group_id="820000013">
+<offer id="3284853529" available="false" group_id="820000013">
     <url>https://fandr.prom.ua/p3284853529-detskaya-futbolnaya-forma.html</url>
-    <oldprice>1000</oldprice>
-    <price>650</price>
+    <price>1000</price>
     <currencyId>UAH</currencyId>
     <categoryId>158819392</categoryId>
     <picture>https://images.prom.ua/7910783024_detskaya-futbolnaya-forma.jpg</picture>
@@ -59376,12 +59373,11 @@
     <name_ua>Дитяча футбольна форма збірної Португалії Ronaldo №7 2026/2027 червоно-зелена (футболка + шорти) 2-в-1 Portugal Кріштіану</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR2627-06-20</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="FR2627-06-20" available="true" group_id="820000013">
+<offer id="FR2627-06-20" available="false" group_id="820000013">
     <url>https://fandr.prom.ua/p3284853529-detskaya-futbolnaya-forma.html</url>
-    <oldprice>1000</oldprice>
-    <price>650</price>
+    <price>1000</price>
     <currencyId>UAH</currencyId>
     <categoryId>158819392</categoryId>
     <picture>https://images.prom.ua/7910783024_detskaya-futbolnaya-forma.jpg</picture>
@@ -59389,7 +59385,7 @@
     <name_ua>Дитяча футбольна форма збірної Португалії Ronaldo №7 2026/2027 червоно-зелена (футболка + шорти) 2-в-1 Portugal Кріштіану</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR2627-06-20</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3284853538" available="true" group_id="820000013">
     <url>https://fandr.prom.ua/p3284853538-detskaya-futbolnaya-forma.html</url>
@@ -59905,10 +59901,9 @@
     <vendorCode>FR2627-05-26</vendorCode>
     <quantity_in_stock>15</quantity_in_stock>
   </offer>
-<offer id="3284853558" available="true" group_id="820000013">
+<offer id="3284853558" available="false" group_id="820000013">
     <url>https://fandr.prom.ua/p3284853558-detskaya-futbolnaya-forma.html</url>
-    <oldprice>1000</oldprice>
-    <price>650</price>
+    <price>1000</price>
     <currencyId>UAH</currencyId>
     <categoryId>158819392</categoryId>
     <picture>https://images.prom.ua/7910783024_detskaya-futbolnaya-forma.jpg</picture>
@@ -59916,12 +59911,11 @@
     <name_ua>Дитяча футбольна форма збірної Португалії Ronaldo №7 2026/2027 червоно-зелена (футболка + шорти) 2-в-1 Portugal Кріштіану</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR2627-06-22</vendorCode>
-    <quantity_in_stock>12</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="FR2627-06-22" available="true" group_id="820000013">
+<offer id="FR2627-06-22" available="false" group_id="820000013">
     <url>https://fandr.prom.ua/p3284853558-detskaya-futbolnaya-forma.html</url>
-    <oldprice>1000</oldprice>
-    <price>650</price>
+    <price>1000</price>
     <currencyId>UAH</currencyId>
     <categoryId>158819392</categoryId>
     <picture>https://images.prom.ua/7910783024_detskaya-futbolnaya-forma.jpg</picture>
@@ -59929,7 +59923,7 @@
     <name_ua>Дитяча футбольна форма збірної Португалії Ronaldo №7 2026/2027 червоно-зелена (футболка + шорти) 2-в-1 Portugal Кріштіану</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR2627-06-22</vendorCode>
-    <quantity_in_stock>12</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3284853559" available="true" group_id="820000011">
     <url>https://fandr.prom.ua/p3284853559-detskaya-futbolnaya-forma.html</url>
