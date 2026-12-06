@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-06 11:32">
+<yml_catalog date="2026-12-06 15:32">
   <shop>
     <name>SportHub</name>
     <company>SportHub</company>
@@ -12653,29 +12653,27 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3232864738" available="true" group_id="770000043">
+<offer id="3232864738" available="false" group_id="770000043">
     <url>https://fandr.prom.ua/p3232864738-kapa-dlya-boksa.html</url>
-    <oldprice>540</oldprice>
-    <price>290</price>
+    <price>540</price>
     <currencyId>UAH</currencyId>
     <categoryId>158819396</categoryId>
     <picture>https://images.prom.ua/7850520542_kapa-dlya-boksa.jpg</picture>
     <name>Капа для бокса и ММА Predator трёхслойная с гелевым слоем, усиленная защита челюсти, канал для дыхания, футляр в комплекте,</name>
     <name_ua>Капа для боксу та ММА Predator тришарова з гелевим шаром, посилений захист щелепи, канал для дихання, футляр у комплекті,</name_ua>
     <vendor>Venum</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="126335107" available="true" group_id="770000043">
+<offer id="126335107" available="false" group_id="770000043">
     <url>https://fandr.prom.ua/p3232864738-kapa-dlya-boksa.html</url>
-    <oldprice>540</oldprice>
-    <price>290</price>
+    <price>540</price>
     <currencyId>UAH</currencyId>
     <categoryId>158819396</categoryId>
     <picture>https://images.prom.ua/7850520542_kapa-dlya-boksa.jpg</picture>
     <name>Капа для бокса и ММА Predator трёхслойная с гелевым слоем, усиленная защита челюсти, канал для дыхания, футляр в комплекте,</name>
     <name_ua>Капа для боксу та ММА Predator тришарова з гелевим шаром, посилений захист щелепи, канал для дихання, футляр у комплекті,</name_ua>
     <vendor>Venum</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3232864739" available="true" group_id="700000005">
     <url>https://fandr.prom.ua/p3232864739-detskie-demisezonnye-krossovki.html</url>
@@ -19823,10 +19821,9 @@
     <vendorCode>FR-KSG-C1</vendorCode>
     <quantity_in_stock>5</quantity_in_stock>
   </offer>
-<offer id="3257872348" available="true" group_id="800000002">
+<offer id="3257872348" available="false" group_id="800000002">
     <url>https://fandr.prom.ua/p3257872348-detskaya-gornolyzhnaya-maska.html</url>
-    <oldprice>1700</oldprice>
-    <price>690</price>
+    <price>1700</price>
     <currencyId>UAH</currencyId>
     <categoryId>158329799</categoryId>
     <picture>https://images.prom.ua/7850475073_detskaya-gornolyzhnaya-maska.jpg</picture>
@@ -19834,12 +19831,11 @@
     <name_ua>Дитяча гірськолижна маска F&amp;R KSG-C2 фотохромна Anti-Fog, чорна / блакитна</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-KSG-C2</vendorCode>
-    <quantity_in_stock>5</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="152589339" available="true" group_id="800000002">
+<offer id="152589339" available="false" group_id="800000002">
     <url>https://fandr.prom.ua/p3257872348-detskaya-gornolyzhnaya-maska.html</url>
-    <oldprice>1700</oldprice>
-    <price>690</price>
+    <price>1700</price>
     <currencyId>UAH</currencyId>
     <categoryId>158329799</categoryId>
     <picture>https://images.prom.ua/7850475073_detskaya-gornolyzhnaya-maska.jpg</picture>
@@ -19847,12 +19843,11 @@
     <name_ua>Дитяча гірськолижна маска F&amp;R KSG-C2 фотохромна Anti-Fog, чорна / блакитна</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-KSG-C2</vendorCode>
-    <quantity_in_stock>5</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="3257872349" available="true" group_id="800000002">
+<offer id="3257872349" available="false" group_id="800000002">
     <url>https://fandr.prom.ua/p3257872349-detskaya-gornolyzhnaya-maska.html</url>
-    <oldprice>1700</oldprice>
-    <price>690</price>
+    <price>1700</price>
     <currencyId>UAH</currencyId>
     <categoryId>158329799</categoryId>
     <picture>https://images.prom.ua/7850475086_detskaya-gornolyzhnaya-maska.jpg</picture>
@@ -19860,12 +19855,11 @@
     <name_ua>Дитяча гірськолижна маска F&amp;R KSG-C3 фотохромна Anti-Fog, рожева / прозора-сіра</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-KSG-C3</vendorCode>
-    <quantity_in_stock>5</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="152589340" available="true" group_id="800000002">
+<offer id="152589340" available="false" group_id="800000002">
     <url>https://fandr.prom.ua/p3257872349-detskaya-gornolyzhnaya-maska.html</url>
-    <oldprice>1700</oldprice>
-    <price>690</price>
+    <price>1700</price>
     <currencyId>UAH</currencyId>
     <categoryId>158329799</categoryId>
     <picture>https://images.prom.ua/7850475086_detskaya-gornolyzhnaya-maska.jpg</picture>
@@ -19873,7 +19867,7 @@
     <name_ua>Дитяча гірськолижна маска F&amp;R KSG-C3 фотохромна Anti-Fog, рожева / прозора-сіра</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-KSG-C3</vendorCode>
-    <quantity_in_stock>5</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3257872350" available="true" group_id="800000002">
     <url>https://fandr.prom.ua/p3257872350-detskaya-gornolyzhnaya-maska.html</url>
@@ -58201,7 +58195,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="3284852328" available="true" group_id="820000001">
+<offer id="3284852328" available="false" group_id="820000001">
     <url>https://fandr.prom.ua/p3284852328-setka-dlya-nastolnogo.html</url>
     <oldprice>800</oldprice>
     <price>339</price>
@@ -58212,9 +58206,9 @@
     <name_ua>Сітка для настільного тенісу розсувна до 170 см із кріпленнями, чорно-червона</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>TTNET-170-BR</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="154926856" available="true" group_id="820000001">
+<offer id="154926856" available="false" group_id="820000001">
     <url>https://fandr.prom.ua/p3284852328-setka-dlya-nastolnogo.html</url>
     <oldprice>800</oldprice>
     <price>339</price>
@@ -58225,7 +58219,7 @@
     <name_ua>Сітка для настільного тенісу розсувна до 170 см із кріпленнями, чорно-червона</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>TTNET-170-BR</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3284852327" available="true" group_id="820000001">
     <url>https://fandr.prom.ua/p3284852327-setka-dlya-nastolnogo.html</url>
@@ -59695,10 +59689,9 @@
     <vendorCode>FR2627-06-24</vendorCode>
     <quantity_in_stock>15</quantity_in_stock>
   </offer>
-<offer id="3284853555" available="true" group_id="820000016">
+<offer id="3284853555" available="false" group_id="820000016">
     <url>https://fandr.prom.ua/p3284853555-detskaya-futbolnaya-forma.html</url>
-    <oldprice>1000</oldprice>
-    <price>650</price>
+    <price>1000</price>
     <currencyId>UAH</currencyId>
     <categoryId>158819392</categoryId>
     <picture>https://images.prom.ua/7910784007_detskaya-futbolnaya-forma.jpg</picture>
@@ -59708,12 +59701,11 @@
 ,</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR2627-04-28</vendorCode>
-    <quantity_in_stock>7</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="FR2627-04-28" available="true" group_id="820000016">
+<offer id="FR2627-04-28" available="false" group_id="820000016">
     <url>https://fandr.prom.ua/p3284853555-detskaya-futbolnaya-forma.html</url>
-    <oldprice>1000</oldprice>
-    <price>650</price>
+    <price>1000</price>
     <currencyId>UAH</currencyId>
     <categoryId>158819392</categoryId>
     <picture>https://images.prom.ua/7910784007_detskaya-futbolnaya-forma.jpg</picture>
@@ -59723,7 +59715,7 @@
 ,</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR2627-04-28</vendorCode>
-    <quantity_in_stock>7</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3284853556" available="true" group_id="820000015">
     <url>https://fandr.prom.ua/p3284853556-detskaya-futbolnaya-forma.html</url>

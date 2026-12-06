@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-06 09:32">
+<yml_catalog date="2026-12-06 13:32">
 <shop>
 <name>Sporthype</name>
 <company>Sporthype</company>
@@ -8139,10 +8139,9 @@ LED-фітосвітильник 480 Вт;
 <param name="Матеріал" paramid="100041">Текстиль</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3232864738" available="true">
-<price>290</price>
-<price_old>540</price_old>
-<stock_quantity>10</stock_quantity>
+<offer id="3232864738" available="false">
+<price>540</price>
+<stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>122072</categoryId>
 <picture>https://images.prom.ua/7850520542_kapa-dlya-boksa.jpg</picture>
@@ -12840,10 +12839,9 @@ PC
 <param name="Колір лінз" paramid="104303">Хамелеон (фотохромний)</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3257872348" available="true" group_id="80000000202">
-<price>690</price>
-<price_old>1700</price_old>
-<stock_quantity>5</stock_quantity>
+<offer id="3257872348" available="false" group_id="80000000202">
+<price>1700</price>
+<stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>115811</categoryId>
 <picture>https://images.prom.ua/7850475073_detskaya-gornolyzhnaya-maska.jpg</picture>
@@ -12860,10 +12858,9 @@ PC
 <param name="Колір лінз" paramid="104303">Хамелеон (фотохромний)</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3257872349" available="true" group_id="80000000203">
-<price>690</price>
-<price_old>1700</price_old>
-<stock_quantity>5</stock_quantity>
+<offer id="3257872349" available="false" group_id="80000000203">
+<price>1700</price>
+<stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>115811</categoryId>
 <picture>https://images.prom.ua/7850475086_detskaya-gornolyzhnaya-maska.jpg</picture>
@@ -77727,10 +77724,10 @@ XXL122109.5
 <param name="Кількість в упаковці" paramid="100089">1</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3284852328" available="true" group_id="820000001">
+<offer id="3284852328" available="false" group_id="820000001">
 <price>339</price>
 <price_old>800</price_old>
-<stock_quantity>1</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>121880</categoryId>
 <picture>https://images.prom.ua/7910778820_setka-dlya-nastolnogo.jpg</picture>
@@ -80098,10 +80095,9 @@ XXL122109.5
 <param name="Розмір" paramid="100038">24</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3284853555" available="true" group_id="820000016">
-<price>650</price>
-<price_old>1000</price_old>
-<stock_quantity>7</stock_quantity>
+<offer id="3284853555" available="false" group_id="820000016">
+<price>1000</price>
+<stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>122072</categoryId>
 <picture>https://images.prom.ua/7910784007_detskaya-futbolnaya-forma.jpg</picture>
