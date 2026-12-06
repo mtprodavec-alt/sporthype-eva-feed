@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-06 19:32">
+<yml_catalog date="2026-12-06 23:32">
   <shop>
     <name>SportHub</name>
     <company>SportHub</company>
@@ -10123,10 +10123,9 @@
     <vendorCode>SH-RUN-SOCKS-3P-BK-L</vendorCode>
     <quantity_in_stock>16</quantity_in_stock>
   </offer>
-<offer id="3232864515" available="true" group_id="750000007">
+<offer id="3232864515" available="false" group_id="750000007">
     <url>https://fandr.prom.ua/p3232864515-ledostupy-dlya-obuvi.html</url>
-    <oldprice>790</oldprice>
-    <price>370</price>
+    <price>790</price>
     <currencyId>UAH</currencyId>
     <categoryId>158819386</categoryId>
     <picture>https://images.prom.ua/7788728691_ledostupy-dlya-obuvi.jpg</picture>
@@ -10134,12 +10133,11 @@
     <name_ua>Льодоступи для взуття з 10 металевими шипами M (34–39), чорні, 1 пара</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SH-ICE-10-M-BK</vendorCode>
-    <quantity_in_stock>100</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="150297592" available="true" group_id="750000007">
+<offer id="150297592" available="false" group_id="750000007">
     <url>https://fandr.prom.ua/p3232864515-ledostupy-dlya-obuvi.html</url>
-    <oldprice>790</oldprice>
-    <price>370</price>
+    <price>790</price>
     <currencyId>UAH</currencyId>
     <categoryId>158819386</categoryId>
     <picture>https://images.prom.ua/7788728691_ledostupy-dlya-obuvi.jpg</picture>
@@ -10147,7 +10145,7 @@
     <name_ua>Льодоступи для взуття з 10 металевими шипами M (34–39), чорні, 1 пара</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SH-ICE-10-M-BK</vendorCode>
-    <quantity_in_stock>100</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3232864516" available="true" group_id="700000038">
     <url>https://fandr.prom.ua/p3232864516-krossovki-detskie-demisezonnye.html</url>
