@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-06 16:25">
+<yml_catalog date="2026-12-06 19:32">
   <shop>
     <name>SportHub</name>
     <company>SportHub</company>
@@ -59603,10 +59603,9 @@
     <vendorCode>FR2627-04-22</vendorCode>
     <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="3284853547" available="true" group_id="820000016">
+<offer id="3284853547" available="false" group_id="820000016">
     <url>https://fandr.prom.ua/p3284853547-detskaya-futbolnaya-forma.html</url>
-    <oldprice>1000</oldprice>
-    <price>650</price>
+    <price>1000</price>
     <currencyId>UAH</currencyId>
     <categoryId>158819392</categoryId>
     <picture>https://images.prom.ua/7910784007_detskaya-futbolnaya-forma.jpg</picture>
@@ -59616,12 +59615,11 @@
 ,</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR2627-04-24</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="FR2627-04-24" available="true" group_id="820000016">
+<offer id="FR2627-04-24" available="false" group_id="820000016">
     <url>https://fandr.prom.ua/p3284853547-detskaya-futbolnaya-forma.html</url>
-    <oldprice>1000</oldprice>
-    <price>650</price>
+    <price>1000</price>
     <currencyId>UAH</currencyId>
     <categoryId>158819392</categoryId>
     <picture>https://images.prom.ua/7910784007_detskaya-futbolnaya-forma.jpg</picture>
@@ -59631,7 +59629,7 @@
 ,</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR2627-04-24</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3284853552" available="true" group_id="820000016">
     <url>https://fandr.prom.ua/p3284853552-detskaya-futbolnaya-forma.html</url>

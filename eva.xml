@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-06 14:25">
+<yml_catalog date="2026-12-06 17:32">
 <shop>
 <name>Sporthype</name>
 <company>Sporthype</company>
@@ -79891,10 +79891,9 @@ XXL122109.5
 <param name="Розмір" paramid="100038">22</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3284853547" available="true" group_id="820000016">
-<price>650</price>
-<price_old>1000</price_old>
-<stock_quantity>10</stock_quantity>
+<offer id="3284853547" available="false" group_id="820000016">
+<price>1000</price>
+<stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>122072</categoryId>
 <picture>https://images.prom.ua/7910784007_detskaya-futbolnaya-forma.jpg</picture>
