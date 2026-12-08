@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-07 01:22">
+<yml_catalog date="2026-12-08 23:39">
   <shop>
     <name>SportHub</name>
     <company>SportHub</company>
@@ -559,27 +559,25 @@
     <vendor>Hard Touch</vendor>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3232863084" available="true" group_id="700000010">
+<offer id="3232863084" available="false" group_id="700000010">
     <url>https://fandr.prom.ua/p3232863084-muzhskie-plavatelnye-shorty.html</url>
-    <oldprice>950</oldprice>
-    <price>450</price>
+    <price>950</price>
     <currencyId>UAH</currencyId>
     <categoryId>158329812</categoryId>
     <picture>https://images.prom.ua/7850506560_muzhskie-plavatelnye-shorty.jpg</picture>
     <name>Мужские плавательные шорты для купания и пляжа темно-синие с неоновым поясом быстросохнущие (р. 2XL)</name>
     <name_ua>Чоловічі плавальні шорти для купання та пляжу темно-сині з неоновим поясом швидковисихаючі (р. 2XL)</name_ua>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="128422554" available="true" group_id="700000010">
+<offer id="128422554" available="false" group_id="700000010">
     <url>https://fandr.prom.ua/p3232863084-muzhskie-plavatelnye-shorty.html</url>
-    <oldprice>950</oldprice>
-    <price>450</price>
+    <price>950</price>
     <currencyId>UAH</currencyId>
     <categoryId>158329812</categoryId>
     <picture>https://images.prom.ua/7850506560_muzhskie-plavatelnye-shorty.jpg</picture>
     <name>Мужские плавательные шорты для купания и пляжа темно-синие с неоновым поясом быстросохнущие (р. 2XL)</name>
     <name_ua>Чоловічі плавальні шорти для купання та пляжу темно-сині з неоновим поясом швидковисихаючі (р. 2XL)</name_ua>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3232863085" available="true" group_id="760000014">
     <url>https://fandr.prom.ua/p3232863085-meshok-dlya-vyraschivaniya.html</url>
@@ -3003,27 +3001,25 @@
     <name_ua>Кросівки дитячі для хлопчика демісезонні на липучці та шнурівці білі C3, розмір 34</name_ua>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3232863418" available="true" group_id="780000053">
+<offer id="3232863418" available="false" group_id="780000053">
     <url>https://fandr.prom.ua/p3232863418-muzhskie-plavatelnye-shorty.html</url>
-    <oldprice>950</oldprice>
-    <price>450</price>
+    <price>950</price>
     <currencyId>UAH</currencyId>
     <categoryId>158329812</categoryId>
     <picture>https://images.prom.ua/7788730581_muzhskie-plavatelnye-shorty.jpg</picture>
     <name>Мужские плавательные шорты для купания и пляжа черные с неоновым поясом быстросохнущие (р. L)</name>
     <name_ua>Чоловічі плавальні шорти для купання та пляжу чорні з неоновим поясом швидковисихаючі (р. L)</name_ua>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="128422535" available="true" group_id="780000053">
+<offer id="128422535" available="false" group_id="780000053">
     <url>https://fandr.prom.ua/p3232863418-muzhskie-plavatelnye-shorty.html</url>
-    <oldprice>950</oldprice>
-    <price>450</price>
+    <price>950</price>
     <currencyId>UAH</currencyId>
     <categoryId>158329812</categoryId>
     <picture>https://images.prom.ua/7788730581_muzhskie-plavatelnye-shorty.jpg</picture>
     <name>Мужские плавательные шорты для купания и пляжа черные с неоновым поясом быстросохнущие (р. L)</name>
     <name_ua>Чоловічі плавальні шорти для купання та пляжу чорні з неоновим поясом швидковисихаючі (р. L)</name_ua>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3232863419" available="true" group_id="700000013">
     <url>https://fandr.prom.ua/p3232863419-krossovki-detskie-dlya.html</url>
@@ -3691,7 +3687,7 @@
   </offer>
 <offer id="3232863447" available="true" group_id="760000028">
     <url>https://fandr.prom.ua/p3232863447-povyazka-golovu-zimnyaya.html</url>
-    <price>290</price>
+    <price>145</price>
     <currencyId>UAH</currencyId>
     <categoryId>158329813</categoryId>
     <picture>https://images.prom.ua/7850493544_povyazka-na-golovu.jpg</picture>
@@ -3702,7 +3698,7 @@
   </offer>
 <offer id="149410456" available="true" group_id="760000028">
     <url>https://fandr.prom.ua/p3232863447-povyazka-golovu-zimnyaya.html</url>
-    <price>290</price>
+    <price>145</price>
     <currencyId>UAH</currencyId>
     <categoryId>158329813</categoryId>
     <picture>https://images.prom.ua/7850493544_povyazka-na-golovu.jpg</picture>
@@ -5837,10 +5833,9 @@
     <name_ua>Швидкі боксерські бинти-рукавички HARD GOOD CO-8890, розмір M, колір Білий, набір із 2 комплектів по 2 шт</name_ua>
     <quantity_in_stock>2</quantity_in_stock>
   </offer>
-<offer id="3232863797" available="true" group_id="700000074">
+<offer id="3232863797" available="false" group_id="700000074">
     <url>https://fandr.prom.ua/p3232863797-chehol-dlya-dvuhmestnogo.html</url>
-    <oldprice>1199</oldprice>
-    <price>999</price>
+    <price>1199</price>
     <currencyId>UAH</currencyId>
     <categoryId>158329822</categoryId>
     <picture>https://images.prom.ua/7788727424_chehol-dlya-dvuhmestnogo.jpg</picture>
@@ -5848,12 +5843,11 @@
     <name_ua>Чохол для двомісного підвісного крісла-кокона 230×200 см Oxford на блискавці чорний (HCC-BK-D-230X200)</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>HCC-BK-D-230X200</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="HCC-BK-D-230X200" available="true" group_id="700000074">
+<offer id="HCC-BK-D-230X200" available="false" group_id="700000074">
     <url>https://fandr.prom.ua/p3232863797-chehol-dlya-dvuhmestnogo.html</url>
-    <oldprice>1199</oldprice>
-    <price>999</price>
+    <price>1199</price>
     <currencyId>UAH</currencyId>
     <categoryId>158329822</categoryId>
     <picture>https://images.prom.ua/7788727424_chehol-dlya-dvuhmestnogo.jpg</picture>
@@ -5861,7 +5855,7 @@
     <name_ua>Чохол для двомісного підвісного крісла-кокона 230×200 см Oxford на блискавці чорний (HCC-BK-D-230X200)</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>HCC-BK-D-230X200</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3232863798" available="true" group_id="700000056">
     <url>https://fandr.prom.ua/p3232863798-krosivki-visoki-dityachi.html</url>
@@ -7769,29 +7763,27 @@
     <vendor>Venum</vendor>
     <quantity_in_stock></quantity_in_stock>
   </offer>
-<offer id="3232864060" available="true" group_id="700000080">
+<offer id="3232864060" available="false" group_id="700000080">
     <url>https://fandr.prom.ua/p3232864060-detskie-ochki-maska.html</url>
-    <oldprice>690</oldprice>
-    <price>320</price>
+    <price>690</price>
     <currencyId>UAH</currencyId>
     <categoryId>158329810</categoryId>
     <picture>https://images.prom.ua/7850471822_detskie-ochki-maska-dlya.jpg</picture>
     <name>Детские очки-маска для плавания с берушами на шнурке, регулируемый ремешок, голубо-розовые</name>
     <name_ua>Дитячі окуляри-маска для плавання з берушами на шнурку, регульований ремінець, блакитно-рожеві</name_ua>
     <vendor>FRE</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="140644036" available="true" group_id="700000080">
+<offer id="140644036" available="false" group_id="700000080">
     <url>https://fandr.prom.ua/p3232864060-detskie-ochki-maska.html</url>
-    <oldprice>690</oldprice>
-    <price>320</price>
+    <price>690</price>
     <currencyId>UAH</currencyId>
     <categoryId>158329810</categoryId>
     <picture>https://images.prom.ua/7850471822_detskie-ochki-maska-dlya.jpg</picture>
     <name>Детские очки-маска для плавания с берушами на шнурке, регулируемый ремешок, голубо-розовые</name>
     <name_ua>Дитячі окуляри-маска для плавання з берушами на шнурку, регульований ремінець, блакитно-рожеві</name_ua>
     <vendor>FRE</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3232864061" available="true" group_id="700000005">
     <url>https://fandr.prom.ua/p3232864061-detskie-demisezonnye-krossovki.html</url>
@@ -7819,7 +7811,7 @@
   </offer>
 <offer id="3232864062" available="true" group_id="760000028">
     <url>https://fandr.prom.ua/p3232864062-povyazka-golovu-zimnyaya.html</url>
-    <price>290</price>
+    <price>145</price>
     <currencyId>UAH</currencyId>
     <categoryId>158329813</categoryId>
     <picture>https://images.prom.ua/7850493490_povyazka-na-golovu.jpg</picture>
@@ -7830,7 +7822,7 @@
   </offer>
 <offer id="149409989" available="true" group_id="760000028">
     <url>https://fandr.prom.ua/p3232864062-povyazka-golovu-zimnyaya.html</url>
-    <price>290</price>
+    <price>145</price>
     <currencyId>UAH</currencyId>
     <categoryId>158329813</categoryId>
     <picture>https://images.prom.ua/7850493490_povyazka-na-golovu.jpg</picture>
@@ -10263,10 +10255,9 @@
     <vendor>Hard Touch</vendor>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3232864521" available="true">
+<offer id="3232864521" available="false">
     <url>https://fandr.prom.ua/p3232864521-shorty-dlya-tajskogo.html</url>
-    <oldprice>1750</oldprice>
-    <price>999</price>
+    <price>1750</price>
     <currencyId>UAH</currencyId>
     <categoryId>158329838</categoryId>
     <picture>https://images.prom.ua/7788708350_shorty-dlya-tajskogo.jpg</picture>
@@ -10274,12 +10265,11 @@
     <name_ua>Шорти для тайського боксу та кікбоксингу Venum Classic (Muay Thai Shorts) рожевий р. S (Зріст: 130–140 см | Вага: 30–35 кг)</name_ua>
     <vendor>Venum</vendor>
     <vendorCode>PC-126335152</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="126335152" available="true">
+<offer id="126335152" available="false">
     <url>https://fandr.prom.ua/p3232864521-shorty-dlya-tajskogo.html</url>
-    <oldprice>1750</oldprice>
-    <price>999</price>
+    <price>1750</price>
     <currencyId>UAH</currencyId>
     <categoryId>158329838</categoryId>
     <picture>https://images.prom.ua/7788708350_shorty-dlya-tajskogo.jpg</picture>
@@ -10287,7 +10277,7 @@
     <name_ua>Шорти для тайського боксу та кікбоксингу Venum Classic (Muay Thai Shorts) рожевий р. S (Зріст: 130–140 см | Вага: 30–35 кг)</name_ua>
     <vendor>Venum</vendor>
     <vendorCode>PC-126335152</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3232864522" available="true" group_id="700000056">
     <url>https://fandr.prom.ua/p3232864522-krosivki-visoki-dityachi.html</url>
@@ -11473,7 +11463,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="3232864573" available="false" group_id="700000089">
+<offer id="3232864573" available="true" group_id="700000089">
     <url>https://fandr.prom.ua/p3232864573-balaklava-detskaya-flisovaya.html</url>
     <price>299</price>
     <currencyId>UAH</currencyId>
@@ -11482,9 +11472,9 @@
     <name>Балаклава детская флисовая зимняя RT-TT с регулировкой, темно-синяя</name>
     <name_ua>Балаклава дитяча флісова зимова RT-TT з регулюванням, темно-синя</name_ua>
     <vendorCode>FR-RTTT-03</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="149408840" available="false" group_id="700000089">
+<offer id="149408840" available="true" group_id="700000089">
     <url>https://fandr.prom.ua/p3232864573-balaklava-detskaya-flisovaya.html</url>
     <price>299</price>
     <currencyId>UAH</currencyId>
@@ -11493,12 +11483,12 @@
     <name>Балаклава детская флисовая зимняя RT-TT с регулировкой, темно-синяя</name>
     <name_ua>Балаклава дитяча флісова зимова RT-TT з регулюванням, темно-синя</name_ua>
     <vendorCode>FR-RTTT-03</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="3232864574" available="true" group_id="700000091">
     <url>https://fandr.prom.ua/p3232864574-ledostupy-dlya-obuvi.html</url>
-    <oldprice>280</oldprice>
-    <price>101</price>
+    <oldprice>381</oldprice>
+    <price>202</price>
     <currencyId>UAH</currencyId>
     <categoryId>158819386</categoryId>
     <picture>https://images.prom.ua/7850488508_ledostupy-dlya-obuvi.jpg</picture>
@@ -11510,8 +11500,8 @@
   </offer>
 <offer id="150296337" available="true" group_id="700000091">
     <url>https://fandr.prom.ua/p3232864574-ledostupy-dlya-obuvi.html</url>
-    <oldprice>280</oldprice>
-    <price>101</price>
+    <oldprice>381</oldprice>
+    <price>202</price>
     <currencyId>UAH</currencyId>
     <categoryId>158819386</categoryId>
     <picture>https://images.prom.ua/7850488508_ledostupy-dlya-obuvi.jpg</picture>
@@ -11569,7 +11559,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3232864577" available="true" group_id="770000043">
+<offer id="3232864577" available="false" group_id="770000043">
     <url>https://fandr.prom.ua/p3232864577-kapa-dlya-boksa.html</url>
     <oldprice>540</oldprice>
     <price>290</price>
@@ -11579,9 +11569,9 @@
     <name>Капа для бокса и ММА Predator трёхслойная с гелевым слоем, усиленная защита челюсти, канал для дыхания, футляр в комплекте,</name>
     <name_ua>Капа для боксу та ММА Predator тришарова з гелевим шаром, посилений захист щелепи, канал для дихання, футляр у комплекті,</name_ua>
     <vendor>Venum</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="141716570" available="true" group_id="770000043">
+<offer id="141716570" available="false" group_id="770000043">
     <url>https://fandr.prom.ua/p3232864577-kapa-dlya-boksa.html</url>
     <oldprice>540</oldprice>
     <price>290</price>
@@ -11591,7 +11581,7 @@
     <name>Капа для бокса и ММА Predator трёхслойная с гелевым слоем, усиленная защита челюсти, канал для дыхания, футляр в комплекте,</name>
     <name_ua>Капа для боксу та ММА Predator тришарова з гелевим шаром, посилений захист щелепи, канал для дихання, футляр у комплекті,</name_ua>
     <vendor>Venum</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3232864578" available="true" group_id="700000005">
     <url>https://fandr.prom.ua/p3232864578-detskie-demisezonnye-krossovki.html</url>
@@ -11829,10 +11819,9 @@
     <vendorCode>FGB-BK-10-H</vendorCode>
     <quantity_in_stock>20</quantity_in_stock>
   </offer>
-<offer id="3232864588" available="true" group_id="750000008">
+<offer id="3232864588" available="false" group_id="750000008">
     <url>https://fandr.prom.ua/p3232864588-ledostupy-dlya-obuvi.html</url>
-    <oldprice>490</oldprice>
-    <price>275</price>
+    <price>490</price>
     <currencyId>UAH</currencyId>
     <categoryId>158819386</categoryId>
     <picture>https://images.prom.ua/7850488519_ledostupy-dlya-obuvi.jpg</picture>
@@ -11840,12 +11829,11 @@
     <name_ua>Льодоступи для взуття з 8 металевими шипами L (41–46), чорні, 1 пара</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SH-ICE-8-L-BK</vendorCode>
-    <quantity_in_stock>200</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="150297301" available="true" group_id="750000008">
+<offer id="150297301" available="false" group_id="750000008">
     <url>https://fandr.prom.ua/p3232864588-ledostupy-dlya-obuvi.html</url>
-    <oldprice>490</oldprice>
-    <price>275</price>
+    <price>490</price>
     <currencyId>UAH</currencyId>
     <categoryId>158819386</categoryId>
     <picture>https://images.prom.ua/7850488519_ledostupy-dlya-obuvi.jpg</picture>
@@ -11853,11 +11841,11 @@
     <name_ua>Льодоступи для взуття з 8 металевими шипами L (41–46), чорні, 1 пара</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SH-ICE-8-L-BK</vendorCode>
-    <quantity_in_stock>200</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3232864589" available="true" group_id="760000028">
     <url>https://fandr.prom.ua/p3232864589-povyazka-golovu-zimnyaya.html</url>
-    <price>290</price>
+    <price>145</price>
     <currencyId>UAH</currencyId>
     <categoryId>158329813</categoryId>
     <picture>https://images.prom.ua/7850493508_povyazka-na-golovu.jpg</picture>
@@ -11868,7 +11856,7 @@
   </offer>
 <offer id="149410365" available="true" group_id="760000028">
     <url>https://fandr.prom.ua/p3232864589-povyazka-golovu-zimnyaya.html</url>
-    <price>290</price>
+    <price>145</price>
     <currencyId>UAH</currencyId>
     <categoryId>158329813</categoryId>
     <picture>https://images.prom.ua/7850493508_povyazka-na-golovu.jpg</picture>
@@ -12979,7 +12967,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3232864752" available="true" group_id="700000089">
+<offer id="3232864752" available="false" group_id="700000089">
     <url>https://fandr.prom.ua/p3232864752-balaklava-detskaya-flisovaya.html</url>
     <price>299</price>
     <currencyId>UAH</currencyId>
@@ -12988,9 +12976,9 @@
     <name>Балаклава детская флисовая зимняя RT-TT с регулировкой, розовая</name>
     <name_ua>Балаклава дитяча флісова зимова RT-TT з регулюванням, рожева</name_ua>
     <vendorCode>FR-RTTT-07</vendorCode>
-    <quantity_in_stock>25</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="149408838" available="true" group_id="700000089">
+<offer id="149408838" available="false" group_id="700000089">
     <url>https://fandr.prom.ua/p3232864752-balaklava-detskaya-flisovaya.html</url>
     <price>299</price>
     <currencyId>UAH</currencyId>
@@ -12999,7 +12987,7 @@
     <name>Балаклава детская флисовая зимняя RT-TT с регулировкой, розовая</name>
     <name_ua>Балаклава дитяча флісова зимова RT-TT з регулюванням, рожева</name_ua>
     <vendorCode>FR-RTTT-07</vendorCode>
-    <quantity_in_stock>25</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3232864753" available="true" group_id="730000001">
     <url>https://fandr.prom.ua/p3232864753-bokserski-binti-zelart.html</url>
@@ -13659,7 +13647,7 @@
     <name_ua>Боксерські бинти TWN BO-7976, довжина 5 м, колір Червоний, набір із 2 комплектів по 2 шт</name_ua>
     <quantity_in_stock>2</quantity_in_stock>
   </offer>
-<offer id="3232864781" available="false" group_id="700000089">
+<offer id="3232864781" available="true" group_id="700000089">
     <url>https://fandr.prom.ua/p3232864781-balaklava-detskaya-flisovaya.html</url>
     <price>299</price>
     <currencyId>UAH</currencyId>
@@ -13668,9 +13656,9 @@
     <name>Балаклава детская флисовая зимняя RT-TT с регулировкой, черная</name>
     <name_ua>Балаклава дитяча флісова зимова RT-TT з регулюванням, чорна</name_ua>
     <vendorCode>FR-RTTT-01</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="149409183" available="false" group_id="700000089">
+<offer id="149409183" available="true" group_id="700000089">
     <url>https://fandr.prom.ua/p3232864781-balaklava-detskaya-flisovaya.html</url>
     <price>299</price>
     <currencyId>UAH</currencyId>
@@ -13679,7 +13667,7 @@
     <name>Балаклава детская флисовая зимняя RT-TT с регулировкой, черная</name>
     <name_ua>Балаклава дитяча флісова зимова RT-TT з регулюванням, чорна</name_ua>
     <vendorCode>FR-RTTT-01</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="3232864782" available="true" group_id="750000006">
     <url>https://fandr.prom.ua/p3232864782-kostyum-sportivnyj-detskij.html</url>
@@ -14741,7 +14729,7 @@
   </offer>
 <offer id="3232865158" available="true" group_id="760000028">
     <url>https://fandr.prom.ua/p3232865158-povyazka-golovu-zimnyaya.html</url>
-    <price>290</price>
+    <price>145</price>
     <currencyId>UAH</currencyId>
     <categoryId>158329813</categoryId>
     <picture>https://images.prom.ua/7850493528_povyazka-na-golovu.jpg</picture>
@@ -14752,7 +14740,7 @@
   </offer>
 <offer id="149410371" available="true" group_id="760000028">
     <url>https://fandr.prom.ua/p3232865158-povyazka-golovu-zimnyaya.html</url>
-    <price>290</price>
+    <price>145</price>
     <currencyId>UAH</currencyId>
     <categoryId>158329813</categoryId>
     <picture>https://images.prom.ua/7850493528_povyazka-na-golovu.jpg</picture>
@@ -16177,8 +16165,8 @@
   </offer>
 <offer id="3232865220" available="true" group_id="700000091">
     <url>https://fandr.prom.ua/p3232865220-ledostupy-dlya-obuvi.html</url>
-    <oldprice>280</oldprice>
-    <price>101</price>
+    <oldprice>381</oldprice>
+    <price>202</price>
     <currencyId>UAH</currencyId>
     <categoryId>158819386</categoryId>
     <picture>https://images.prom.ua/7850488504_ledostupy-dlya-obuvi.jpg</picture>
@@ -16190,8 +16178,8 @@
   </offer>
 <offer id="150296288" available="true" group_id="700000091">
     <url>https://fandr.prom.ua/p3232865220-ledostupy-dlya-obuvi.html</url>
-    <oldprice>280</oldprice>
-    <price>101</price>
+    <oldprice>381</oldprice>
+    <price>202</price>
     <currencyId>UAH</currencyId>
     <categoryId>158819386</categoryId>
     <picture>https://images.prom.ua/7850488504_ledostupy-dlya-obuvi.jpg</picture>
@@ -16979,7 +16967,7 @@
     <name_ua>Кроссовки высокие детские для мальчика на липучке и шнурках бежево-белые, размеры 29</name_ua>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3232865254" available="false" group_id="700000089">
+<offer id="3232865254" available="true" group_id="700000089">
     <url>https://fandr.prom.ua/p3232865254-balaklava-detskaya-flisovaya.html</url>
     <price>299</price>
     <currencyId>UAH</currencyId>
@@ -16988,9 +16976,9 @@
     <name>Балаклава детская флисовая зимняя RT-TT с регулировкой, серая</name>
     <name_ua>Балаклава дитяча флісова зимова RT-TT з регулюванням, сіра</name_ua>
     <vendorCode>FR-RTTT-02</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="149408848" available="false" group_id="700000089">
+<offer id="149408848" available="true" group_id="700000089">
     <url>https://fandr.prom.ua/p3232865254-balaklava-detskaya-flisovaya.html</url>
     <price>299</price>
     <currencyId>UAH</currencyId>
@@ -16999,7 +16987,7 @@
     <name>Балаклава детская флисовая зимняя RT-TT с регулировкой, серая</name>
     <name_ua>Балаклава дитяча флісова зимова RT-TT з регулюванням, сіра</name_ua>
     <vendorCode>FR-RTTT-02</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="3232865255" available="false" group_id="750000004">
     <url>https://fandr.prom.ua/p3232865255-balaklava-uteplennaya-nachesom.html</url>
@@ -17115,10 +17103,9 @@
     <vendorCode>FR-WF-XM-04</vendorCode>
     <quantity_in_stock>20</quantity_in_stock>
   </offer>
-<offer id="3232865260" available="true" group_id="750000007">
+<offer id="3232865260" available="false" group_id="750000007">
     <url>https://fandr.prom.ua/p3232865260-ledostupy-dlya-obuvi.html</url>
-    <oldprice>790</oldprice>
-    <price>370</price>
+    <price>790</price>
     <currencyId>UAH</currencyId>
     <categoryId>158819386</categoryId>
     <picture>https://images.prom.ua/7788728691_ledostupy-dlya-obuvi.jpg</picture>
@@ -17126,12 +17113,11 @@
     <name_ua>Льодоступи для взуття з 10 металевими шипами L (40–43), чорні, 1 пара</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SH-ICE-10-L-BK</vendorCode>
-    <quantity_in_stock>150</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="150297890" available="true" group_id="750000007">
+<offer id="150297890" available="false" group_id="750000007">
     <url>https://fandr.prom.ua/p3232865260-ledostupy-dlya-obuvi.html</url>
-    <oldprice>790</oldprice>
-    <price>370</price>
+    <price>790</price>
     <currencyId>UAH</currencyId>
     <categoryId>158819386</categoryId>
     <picture>https://images.prom.ua/7788728691_ledostupy-dlya-obuvi.jpg</picture>
@@ -17139,7 +17125,7 @@
     <name_ua>Льодоступи для взуття з 10 металевими шипами L (40–43), чорні, 1 пара</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SH-ICE-10-L-BK</vendorCode>
-    <quantity_in_stock>150</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3232865261" available="true" group_id="700000056">
     <url>https://fandr.prom.ua/p3232865261-krosivki-visoki-dityachi.html</url>
@@ -18819,7 +18805,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="3232865559" available="true" group_id="750000002">
+<offer id="3232865559" available="false" group_id="750000002">
     <url>https://fandr.prom.ua/p3232865559-balaklava-flisovaya-zimnyaya.html</url>
     <price>201</price>
     <currencyId>UAH</currencyId>
@@ -18828,9 +18814,9 @@
     <name>Балаклава флисовая зимняя DM-AA для лыж и зимних прогулок One Size розовая</name>
     <name_ua>Балаклава флісова зимова DM-AA для лиж і зимових прогулянок One Size рожева</name_ua>
     <vendorCode>FR-DMAA-05</vendorCode>
-    <quantity_in_stock>25</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="149414217" available="true" group_id="750000002">
+<offer id="149414217" available="false" group_id="750000002">
     <url>https://fandr.prom.ua/p3232865559-balaklava-flisovaya-zimnyaya.html</url>
     <price>201</price>
     <currencyId>UAH</currencyId>
@@ -18839,7 +18825,7 @@
     <name>Балаклава флисовая зимняя DM-AA для лыж и зимних прогулок One Size розовая</name>
     <name_ua>Балаклава флісова зимова DM-AA для лиж і зимових прогулянок One Size рожева</name_ua>
     <vendorCode>FR-DMAA-05</vendorCode>
-    <quantity_in_stock>25</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3232865560" available="false" group_id="700000001">
     <url>https://fandr.prom.ua/p3232865560-uggi-detskie-zimnie.html</url>
@@ -19395,7 +19381,7 @@
     <name_ua>Рушник спортивний для тренажерного залу з кутовою кишенею 42×95 см, мікрофібра, світло-сірий</name_ua>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="3257872331" available="true" group_id="770000001">
+<offer id="3257872331" available="false" group_id="770000001">
     <url>https://fandr.prom.ua/p3257872331-rushnik-sportivnij-dlya.html</url>
     <price>329</price>
     <currencyId>UAH</currencyId>
@@ -19404,9 +19390,9 @@
     <name>Рушник спортивний для тренажерного залу з кутовою кишенею 42×95 см, мікрофібра, чорний</name>
     <name_ua>Рушник спортивний для тренажерного залу з кутовою кишенею 42×95 см, мікрофібра, чорний</name_ua>
     <vendorCode>SH-GYM-TOWEL-001-BLACK</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="152591752" available="true" group_id="770000001">
+<offer id="152591752" available="false" group_id="770000001">
     <url>https://fandr.prom.ua/p3257872331-rushnik-sportivnij-dlya.html</url>
     <price>329</price>
     <currencyId>UAH</currencyId>
@@ -19415,7 +19401,7 @@
     <name>Рушник спортивний для тренажерного залу з кутовою кишенею 42×95 см, мікрофібра, чорний</name>
     <name_ua>Рушник спортивний для тренажерного залу з кутовою кишенею 42×95 см, мікрофібра, чорний</name_ua>
     <vendorCode>SH-GYM-TOWEL-001-BLACK</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3257872332" available="true" group_id="770000001">
     <url>https://fandr.prom.ua/p3257872332-rushnik-sportivnij-dlya.html</url>
@@ -27271,29 +27257,27 @@
     <vendorCode>SH-WP-SOCK-BG-M</vendorCode>
     <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="3257875404" available="true" group_id="780000005">
+<offer id="3257875404" available="false" group_id="780000005">
     <url>https://fandr.prom.ua/p3257875404-vodonepronitsaemye-noski-membranoj.html</url>
-    <oldprice>1200</oldprice>
-    <price>590</price>
+    <price>1200</price>
     <currencyId>UAH</currencyId>
     <categoryId>158329841</categoryId>
     <picture>https://images.prom.ua/7850527508_vodonepronitsaemye-noski-s.jpg</picture>
     <name>Водонепроницаемые носки с мембраной для туризма и рыбалки, черно-серые, L (43–46), 1 пара</name>
     <name_ua>Водонепроникні шкарпетки з мембраною для туризму та риболовлі, чорно-сірі, L (43–46), 1 пара</name_ua>
     <vendorCode>SH-WP-SOCK-BG-L</vendorCode>
-    <quantity_in_stock>25</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="151910590" available="true" group_id="780000005">
+<offer id="151910590" available="false" group_id="780000005">
     <url>https://fandr.prom.ua/p3257875404-vodonepronitsaemye-noski-membranoj.html</url>
-    <oldprice>1200</oldprice>
-    <price>590</price>
+    <price>1200</price>
     <currencyId>UAH</currencyId>
     <categoryId>158329841</categoryId>
     <picture>https://images.prom.ua/7850527508_vodonepronitsaemye-noski-s.jpg</picture>
     <name>Водонепроницаемые носки с мембраной для туризма и рыбалки, черно-серые, L (43–46), 1 пара</name>
     <name_ua>Водонепроникні шкарпетки з мембраною для туризму та риболовлі, чорно-сірі, L (43–46), 1 пара</name_ua>
     <vendorCode>SH-WP-SOCK-BG-L</vendorCode>
-    <quantity_in_stock>25</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3257875405" available="true" group_id="780000005">
     <url>https://fandr.prom.ua/p3257875405-vodonepronitsaemye-noski-membranoj.html</url>
@@ -31619,29 +31603,27 @@
     <vendor>Mikasa</vendor>
     <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="3260306626" available="true">
+<offer id="3260306626" available="false">
     <url>https://fandr.prom.ua/p3260306626-volejbolnyj-myach-mikasa.html</url>
-    <oldprice>4200</oldprice>
-    <price>1250</price>
+    <price>4200</price>
     <currencyId>UAH</currencyId>
     <categoryId>158819375</categoryId>
     <picture>https://images.prom.ua/7855345513_volejbolnyj-myach-mikasa.jpg</picture>
     <name>Волейбольный мяч Mikasa V200W, размер 5, сертифицирован FIVB</name>
     <name_ua>Волейбольний м’яч Mikasa V200W, розмір 5, сертифікований FIVB</name_ua>
     <vendor>Mikasa</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="114511023" available="true">
+<offer id="114511023" available="false">
     <url>https://fandr.prom.ua/p3260306626-volejbolnyj-myach-mikasa.html</url>
-    <oldprice>4200</oldprice>
-    <price>1250</price>
+    <price>4200</price>
     <currencyId>UAH</currencyId>
     <categoryId>158819375</categoryId>
     <picture>https://images.prom.ua/7855345513_volejbolnyj-myach-mikasa.jpg</picture>
     <name>Волейбольный мяч Mikasa V200W, размер 5, сертифицирован FIVB</name>
     <name_ua>Волейбольний м’яч Mikasa V200W, розмір 5, сертифікований FIVB</name_ua>
     <vendor>Mikasa</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3260306627" available="true">
     <url>https://fandr.prom.ua/p3260306627-professionalnyj-volejbolnyj-myach.html</url>
@@ -37478,6 +37460,50 @@
     <picture>https://images.prom.ua/7895933301_gornolyzhnyj-shlem-s.jpg</picture>
     <name>Горнолыжный шлем с визором MOON MS-99 (встроенная лыжная маска) для сноуборда и лыж, защитная линза (черный, р</name>
     <name_ua>Гірськолижний шолом із візором MOON MS-99 (вбудована лижна маска) для сноуборду та лиж, захисна лінза (чорний, р. XL 60-64 см.)</name_ua>
+    <vendor>Moon</vendor>
+    <quantity_in_stock>0</quantity_in_stock>
+  </offer>
+<offer id="3277384924" available="false" group_id="810014001">
+    <url>https://fandr.prom.ua/p3277384924-gornolyzhnyj-shlem-vizorom.html</url>
+    <price>1890</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158329775</categoryId>
+    <picture>https://images.prom.ua/7895933310_gornolyzhnyj-shlem-s.jpg</picture>
+    <name>Горнолыжный шлем с визором MOON MS-99 (встроенная лыжная маска) для сноуборда и лыж, защитная линза (Белый, р.</name>
+    <name_ua>Гірськолижний шолом із візором MOON MS-99 (вбудована лижна маска) для сноуборду та лиж, захисна лінза (Білий, р. S 53-56 см.)</name_ua>
+    <vendor>Moon</vendor>
+    <quantity_in_stock>0</quantity_in_stock>
+  </offer>
+<offer id="121953347" available="false" group_id="810014001">
+    <url>https://fandr.prom.ua/p3277384924-gornolyzhnyj-shlem-vizorom.html</url>
+    <price>1890</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158329775</categoryId>
+    <picture>https://images.prom.ua/7895933310_gornolyzhnyj-shlem-s.jpg</picture>
+    <name>Горнолыжный шлем с визором MOON MS-99 (встроенная лыжная маска) для сноуборда и лыж, защитная линза (Белый, р.</name>
+    <name_ua>Гірськолижний шолом із візором MOON MS-99 (вбудована лижна маска) для сноуборду та лиж, захисна лінза (Білий, р. S 53-56 см.)</name_ua>
+    <vendor>Moon</vendor>
+    <quantity_in_stock>0</quantity_in_stock>
+  </offer>
+<offer id="3277384925" available="false" group_id="810014001">
+    <url>https://fandr.prom.ua/p3277384925-gornolyzhnyj-shlem-vizorom.html</url>
+    <price>1890</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158329775</categoryId>
+    <picture>https://images.prom.ua/7895933310_gornolyzhnyj-shlem-s.jpg</picture>
+    <name>Горнолыжный шлем с визором MOON MS-99 (встроенная лыжная маска) для сноуборда и лыж, защитная линза (Белый, р.</name>
+    <name_ua>Гірськолижний шолом із візором MOON MS-99 (вбудована лижна маска) для сноуборду та лиж, захисна лінза (Білий, р. M 55-58 см.)</name_ua>
+    <vendor>Moon</vendor>
+    <quantity_in_stock>0</quantity_in_stock>
+  </offer>
+<offer id="121953351" available="false" group_id="810014001">
+    <url>https://fandr.prom.ua/p3277384925-gornolyzhnyj-shlem-vizorom.html</url>
+    <price>1890</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158329775</categoryId>
+    <picture>https://images.prom.ua/7895933310_gornolyzhnyj-shlem-s.jpg</picture>
+    <name>Горнолыжный шлем с визором MOON MS-99 (встроенная лыжная маска) для сноуборда и лыж, защитная линза (Белый, р.</name>
+    <name_ua>Гірськолижний шолом із візором MOON MS-99 (вбудована лижна маска) для сноуборду та лиж, захисна лінза (Білий, р. M 55-58 см.)</name_ua>
     <vendor>Moon</vendor>
     <quantity_in_stock>0</quantity_in_stock>
   </offer>
@@ -61294,46 +61320,6 @@
     <vendor>Без бренда</vendor>
     <vendorCode>00601-BLACK</vendorCode>
     <quantity_in_stock>10</quantity_in_stock>
-  </offer>
-<offer id="3277384924" available="false" group_id="810014000">
-    <url>https://fandr.prom.ua/p3277384924-gornolyzhnyj-shlem-vizorom.html</url>
-    <price>1890</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158329775</categoryId>
-    <picture>https://images.prom.ua/7895933310_gornolyzhnyj-shlem-s.jpg</picture>
-    <name>Горнолыжный шлем с визором MOON MS-99 (встроенная лыжная маска) для сноуборда и лыж, защитная линза (Белый, р.</name>
-    <vendor>Moon</vendor>
-    <quantity_in_stock>0</quantity_in_stock>
-  </offer>
-<offer id="121953347" available="false" group_id="810014000">
-    <url>https://fandr.prom.ua/p3277384924-gornolyzhnyj-shlem-vizorom.html</url>
-    <price>1890</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158329775</categoryId>
-    <picture>https://images.prom.ua/7895933310_gornolyzhnyj-shlem-s.jpg</picture>
-    <name>Горнолыжный шлем с визором MOON MS-99 (встроенная лыжная маска) для сноуборда и лыж, защитная линза (Белый, р.</name>
-    <vendor>Moon</vendor>
-    <quantity_in_stock>0</quantity_in_stock>
-  </offer>
-<offer id="3277384925" available="false" group_id="810014000">
-    <url>https://fandr.prom.ua/p3277384925-gornolyzhnyj-shlem-vizorom.html</url>
-    <price>1890</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158329775</categoryId>
-    <picture>https://images.prom.ua/7895933310_gornolyzhnyj-shlem-s.jpg</picture>
-    <name>Горнолыжный шлем с визором MOON MS-99 (встроенная лыжная маска) для сноуборда и лыж, защитная линза (Белый, р.</name>
-    <vendor>Moon</vendor>
-    <quantity_in_stock>0</quantity_in_stock>
-  </offer>
-<offer id="121953351" available="false" group_id="810014000">
-    <url>https://fandr.prom.ua/p3277384925-gornolyzhnyj-shlem-vizorom.html</url>
-    <price>1890</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158329775</categoryId>
-    <picture>https://images.prom.ua/7895933310_gornolyzhnyj-shlem-s.jpg</picture>
-    <name>Горнолыжный шлем с визором MOON MS-99 (встроенная лыжная маска) для сноуборда и лыж, защитная линза (Белый, р.</name>
-    <vendor>Moon</vendor>
-    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 </offers>
 </shop>
