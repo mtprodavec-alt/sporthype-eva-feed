@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-09 15:32">
+<yml_catalog date="2026-12-09 19:33">
   <shop>
     <name>SportHub</name>
     <company>SportHub</company>
@@ -2455,7 +2455,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3232863166" available="true" group_id="750000004">
+<offer id="3232863166" available="false" group_id="750000004">
     <url>https://fandr.prom.ua/p3232863166-balaklava-uteplennaya-nachesom.html</url>
     <price>340</price>
     <currencyId>UAH</currencyId>
@@ -2464,9 +2464,9 @@
     <name>Балаклава утепленная CR-FH-K с начесом и отверстиями для очков, черный меланж</name>
     <name_ua>Балаклава утеплена CR-FH-K з начосом та отворами для окулярів, чорний меланж</name_ua>
     <vendorCode>FR-CR-FH-K-02</vendorCode>
-    <quantity_in_stock>20</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="149458933" available="true" group_id="750000004">
+<offer id="149458933" available="false" group_id="750000004">
     <url>https://fandr.prom.ua/p3232863166-balaklava-uteplennaya-nachesom.html</url>
     <price>340</price>
     <currencyId>UAH</currencyId>
@@ -2475,7 +2475,7 @@
     <name>Балаклава утепленная CR-FH-K с начесом и отверстиями для очков, черный меланж</name>
     <name_ua>Балаклава утеплена CR-FH-K з начосом та отворами для окулярів, чорний меланж</name_ua>
     <vendorCode>FR-CR-FH-K-02</vendorCode>
-    <quantity_in_stock>20</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3232863167" available="false" group_id="700000034">
     <url>https://fandr.prom.ua/p3232863167-muzhskie-plavatelnye-shorty.html</url>
@@ -5535,27 +5535,25 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3232863784" available="true" group_id="780000053">
+<offer id="3232863784" available="false" group_id="780000053">
     <url>https://fandr.prom.ua/p3232863784-muzhskie-plavatelnye-shorty.html</url>
-    <oldprice>950</oldprice>
-    <price>450</price>
+    <price>950</price>
     <currencyId>UAH</currencyId>
     <categoryId>158329812</categoryId>
     <picture>https://images.prom.ua/7850506560_muzhskie-plavatelnye-shorty.jpg</picture>
     <name>Мужские плавательные шорты для купания и пляжа темно-синие с неоновым поясом быстросохнущие (р. 3XL)</name>
     <name_ua>Чоловічі плавальні шорти для купання та пляжу темно-сині з неоновим поясом швидковисихаючі (р. 3XL)</name_ua>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="128422555" available="true" group_id="780000053">
+<offer id="128422555" available="false" group_id="780000053">
     <url>https://fandr.prom.ua/p3232863784-muzhskie-plavatelnye-shorty.html</url>
-    <oldprice>950</oldprice>
-    <price>450</price>
+    <price>950</price>
     <currencyId>UAH</currencyId>
     <categoryId>158329812</categoryId>
     <picture>https://images.prom.ua/7850506560_muzhskie-plavatelnye-shorty.jpg</picture>
     <name>Мужские плавательные шорты для купания и пляжа темно-синие с неоновым поясом быстросохнущие (р. 3XL)</name>
     <name_ua>Чоловічі плавальні шорти для купання та пляжу темно-сині з неоновим поясом швидковисихаючі (р. 3XL)</name_ua>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3232863785" available="true" group_id="730000000">
     <url>https://fandr.prom.ua/p3232863785-sportivnij-velyurovij-kostyum.html</url>
@@ -10209,7 +10207,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3232864519" available="true" group_id="750000004">
+<offer id="3232864519" available="false" group_id="750000004">
     <url>https://fandr.prom.ua/p3232864519-balaklava-uteplennaya-nachesom.html</url>
     <price>340</price>
     <currencyId>UAH</currencyId>
@@ -10218,9 +10216,9 @@
     <name>Балаклава утепленная CR-FH-K с начесом и отверстиями для очков, черная</name>
     <name_ua>Балаклава утеплена CR-FH-K з начосом та отворами для окулярів, чорна</name_ua>
     <vendorCode>FR-CR-FH-K-01</vendorCode>
-    <quantity_in_stock>50</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="149458917" available="true" group_id="750000004">
+<offer id="149458917" available="false" group_id="750000004">
     <url>https://fandr.prom.ua/p3232864519-balaklava-uteplennaya-nachesom.html</url>
     <price>340</price>
     <currencyId>UAH</currencyId>
@@ -10229,7 +10227,7 @@
     <name>Балаклава утепленная CR-FH-K с начесом и отверстиями для очков, черная</name>
     <name_ua>Балаклава утеплена CR-FH-K з начосом та отворами для окулярів, чорна</name_ua>
     <vendorCode>FR-CR-FH-K-01</vendorCode>
-    <quantity_in_stock>50</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3232864520" available="true" group_id="700000003">
     <url>https://fandr.prom.ua/p3232864520-shvidki-bokserski-binti.html</url>
@@ -60268,7 +60266,7 @@
 ,</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR2627-04-26</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock></quantity_in_stock>
   </offer>
 <offer id="FR2627-04-26" available="true" group_id="820000016">
     <url>https://fandr.prom.ua/p3284853567-detskaya-futbolnaya-forma.html</url>
@@ -60283,7 +60281,7 @@
 ,</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR2627-04-26</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock></quantity_in_stock>
   </offer>
 <offer id="3284853571" available="true" group_id="820000014">
     <url>https://fandr.prom.ua/p3284853571-detskaya-futbolnaya-forma.html</url>
