@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-09 09:39">
+<yml_catalog date="2026-12-09 11:32">
   <shop>
     <name>SportHub</name>
     <company>SportHub</company>
@@ -559,26 +559,6 @@
     <vendor>Hard Touch</vendor>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3232863084" available="false" group_id="700000010">
-    <url>https://fandr.prom.ua/p3232863084-muzhskie-plavatelnye-shorty.html</url>
-    <price>950</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158329812</categoryId>
-    <picture>https://images.prom.ua/7850506560_muzhskie-plavatelnye-shorty.jpg</picture>
-    <name>Мужские плавательные шорты для купания и пляжа темно-синие с неоновым поясом быстросохнущие (р. 2XL)</name>
-    <name_ua>Чоловічі плавальні шорти для купання та пляжу темно-сині з неоновим поясом швидковисихаючі (р. 2XL)</name_ua>
-    <quantity_in_stock>0</quantity_in_stock>
-  </offer>
-<offer id="128422554" available="false" group_id="700000010">
-    <url>https://fandr.prom.ua/p3232863084-muzhskie-plavatelnye-shorty.html</url>
-    <price>950</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158329812</categoryId>
-    <picture>https://images.prom.ua/7850506560_muzhskie-plavatelnye-shorty.jpg</picture>
-    <name>Мужские плавательные шорты для купания и пляжа темно-синие с неоновым поясом быстросохнущие (р. 2XL)</name>
-    <name_ua>Чоловічі плавальні шорти для купання та пляжу темно-сині з неоновим поясом швидковисихаючі (р. 2XL)</name_ua>
-    <quantity_in_stock>0</quantity_in_stock>
-  </offer>
 <offer id="3232863085" available="true" group_id="760000014">
     <url>https://fandr.prom.ua/p3232863085-meshok-dlya-vyraschivaniya.html</url>
     <price>139</price>
@@ -670,26 +650,6 @@
     <name_ua>Боксерські бинти Zelart BO-3619-3, довжина 3 м, колір Червоний, набір із 4 комплектів по 2 шт</name_ua>
     <vendor>Zelart</vendor>
     <quantity_in_stock>1</quantity_in_stock>
-  </offer>
-<offer id="3232863089" available="true" group_id="700000012">
-    <url>https://fandr.prom.ua/p3232863089-muzhskie-plavatelnye-shorty.html</url>
-    <price>390</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158329812</categoryId>
-    <picture>https://images.prom.ua/7788712263_muzhskie-plavatelnye-shorty.jpg</picture>
-    <name>Мужские плавательные шорты для бассейна и моря – быстросохнущие спортивные шорты с карманами (р. 2XL (ua -52) цвет серый)</name>
-    <name_ua>Чоловічі плавальні шорти для басейну та моря – швидковисихаючі спортивні шорти з кишенями (р. 2XL (ua -52) колір сірий)</name_ua>
-    <quantity_in_stock>10</quantity_in_stock>
-  </offer>
-<offer id="114336037" available="true" group_id="700000012">
-    <url>https://fandr.prom.ua/p3232863089-muzhskie-plavatelnye-shorty.html</url>
-    <price>390</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158329812</categoryId>
-    <picture>https://images.prom.ua/7788712263_muzhskie-plavatelnye-shorty.jpg</picture>
-    <name>Мужские плавательные шорты для бассейна и моря – быстросохнущие спортивные шорты с карманами (р. 2XL (ua -52) цвет серый)</name>
-    <name_ua>Чоловічі плавальні шорти для басейну та моря – швидковисихаючі спортивні шорти з кишенями (р. 2XL (ua -52) колір сірий)</name_ua>
-    <quantity_in_stock>10</quantity_in_stock>
   </offer>
 <offer id="3232863090" available="true" group_id="700000013">
     <url>https://fandr.prom.ua/p3232863090-krossovki-detskie-dlya.html</url>
@@ -1161,26 +1121,6 @@
     <vendorCode>FGB-GR-03-H</vendorCode>
     <quantity_in_stock>20</quantity_in_stock>
   </offer>
-<offer id="3232863110" available="false" group_id="700000027">
-    <url>https://fandr.prom.ua/p3232863110-muzhskie-plavatelnye-shorty.html</url>
-    <price>390</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158329812</categoryId>
-    <picture>https://images.prom.ua/7788718785_muzhskie-plavatelnye-shorty.jpg</picture>
-    <name>Мужские плавательные шорты для бассейна и моря – быстросохнущие спортивные шорты с карманами (р. L (ua -48) цвет черный )</name>
-    <name_ua>Чоловічі плавальні шорти для басейну та моря – швидковисихаючі спортивні шорти з кишенями (р. L (ua -48) колір чорний )</name_ua>
-    <quantity_in_stock>0</quantity_in_stock>
-  </offer>
-<offer id="114333433" available="false" group_id="700000027">
-    <url>https://fandr.prom.ua/p3232863110-muzhskie-plavatelnye-shorty.html</url>
-    <price>390</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158329812</categoryId>
-    <picture>https://images.prom.ua/7788718785_muzhskie-plavatelnye-shorty.jpg</picture>
-    <name>Мужские плавательные шорты для бассейна и моря – быстросохнущие спортивные шорты с карманами (р. L (ua -48) цвет черный )</name>
-    <name_ua>Чоловічі плавальні шорти для басейну та моря – швидковисихаючі спортивні шорти з кишенями (р. L (ua -48) колір чорний )</name_ua>
-    <quantity_in_stock>0</quantity_in_stock>
-  </offer>
 <offer id="3232863111" available="true" group_id="700000006">
     <url>https://fandr.prom.ua/p3232863111-uggi-dityachi-zimovi.html</url>
     <oldprice>1800</oldprice>
@@ -1255,7 +1195,7 @@
     <vendorCode>TRC-BK-209X115X10</vendorCode>
     <quantity_in_stock>5</quantity_in_stock>
   </offer>
-<offer id="3232863114" available="true" group_id="700000028">
+<offer id="3232863114" available="true" group_id="700000021">
     <url>https://fandr.prom.ua/p3232863114-muzhskie-shorty-dlya.html</url>
     <oldprice>790</oldprice>
     <price>480</price>
@@ -1267,7 +1207,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="139752351" available="true" group_id="700000028">
+<offer id="139752351" available="true" group_id="700000021">
     <url>https://fandr.prom.ua/p3232863114-muzhskie-shorty-dlya.html</url>
     <oldprice>790</oldprice>
     <price>480</price>
@@ -1701,6 +1641,46 @@
     <name_ua>Чоловічі плавальні шорти для басейну та моря – швидковисихаючі спортивні шорти з кишенями (р. M (ua -46) колір чорний )</name_ua>
     <quantity_in_stock>0</quantity_in_stock>
   </offer>
+<offer id="3232863089" available="true" group_id="700000034">
+    <url>https://fandr.prom.ua/p3232863089-muzhskie-plavatelnye-shorty.html</url>
+    <price>390</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158329812</categoryId>
+    <picture>https://images.prom.ua/7788712263_muzhskie-plavatelnye-shorty.jpg</picture>
+    <name>Мужские плавательные шорты для бассейна и моря – быстросохнущие спортивные шорты с карманами (р. 2XL (ua -52) цвет серый)</name>
+    <name_ua>Чоловічі плавальні шорти для басейну та моря – швидковисихаючі спортивні шорти з кишенями (р. 2XL (ua -52) колір сірий)</name_ua>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="114336037" available="true" group_id="700000034">
+    <url>https://fandr.prom.ua/p3232863089-muzhskie-plavatelnye-shorty.html</url>
+    <price>390</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158329812</categoryId>
+    <picture>https://images.prom.ua/7788712263_muzhskie-plavatelnye-shorty.jpg</picture>
+    <name>Мужские плавательные шорты для бассейна и моря – быстросохнущие спортивные шорты с карманами (р. 2XL (ua -52) цвет серый)</name>
+    <name_ua>Чоловічі плавальні шорти для басейну та моря – швидковисихаючі спортивні шорти з кишенями (р. 2XL (ua -52) колір сірий)</name_ua>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="3232863110" available="false" group_id="700000034">
+    <url>https://fandr.prom.ua/p3232863110-muzhskie-plavatelnye-shorty.html</url>
+    <price>390</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158329812</categoryId>
+    <picture>https://images.prom.ua/7788718785_muzhskie-plavatelnye-shorty.jpg</picture>
+    <name>Мужские плавательные шорты для бассейна и моря – быстросохнущие спортивные шорты с карманами (р. L (ua -48) цвет черный )</name>
+    <name_ua>Чоловічі плавальні шорти для басейну та моря – швидковисихаючі спортивні шорти з кишенями (р. L (ua -48) колір чорний )</name_ua>
+    <quantity_in_stock>0</quantity_in_stock>
+  </offer>
+<offer id="114333433" available="false" group_id="700000034">
+    <url>https://fandr.prom.ua/p3232863110-muzhskie-plavatelnye-shorty.html</url>
+    <price>390</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158329812</categoryId>
+    <picture>https://images.prom.ua/7788718785_muzhskie-plavatelnye-shorty.jpg</picture>
+    <name>Мужские плавательные шорты для бассейна и моря – быстросохнущие спортивные шорты с карманами (р. L (ua -48) цвет черный )</name>
+    <name_ua>Чоловічі плавальні шорти для басейну та моря – швидковисихаючі спортивні шорти з кишенями (р. L (ua -48) колір чорний )</name_ua>
+    <quantity_in_stock>0</quantity_in_stock>
+  </offer>
 <offer id="3232863133" available="false" group_id="760000026">
     <url>https://fandr.prom.ua/p3232863133-chehol-dlya-kvadrotsikla.html</url>
     <price>1599</price>
@@ -1987,7 +1967,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="3232863145" available="true" group_id="700000027">
+<offer id="3232863145" available="true" group_id="700000034">
     <url>https://fandr.prom.ua/p3232863145-muzhskie-plavatelnye-shorty.html</url>
     <price>390</price>
     <currencyId>UAH</currencyId>
@@ -1997,7 +1977,7 @@
     <name_ua>Чоловічі плавальні шорти для басейну та моря – швидковисихаючі спортивні шорти з кишенями (р. L (ua -48) колір сірий)</name_ua>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="114336025" available="true" group_id="700000027">
+<offer id="114336025" available="true" group_id="700000034">
     <url>https://fandr.prom.ua/p3232863145-muzhskie-plavatelnye-shorty.html</url>
     <price>390</price>
     <currencyId>UAH</currencyId>
@@ -2129,7 +2109,7 @@
     <vendorCode>TRC-BK-211X116X8</vendorCode>
     <quantity_in_stock>5</quantity_in_stock>
   </offer>
-<offer id="3232863151" available="false" group_id="700000039">
+<offer id="3232863151" available="false" group_id="700000034">
     <url>https://fandr.prom.ua/p3232863151-muzhskie-plavatelnye-shorty.html</url>
     <price>390</price>
     <currencyId>UAH</currencyId>
@@ -2139,7 +2119,7 @@
     <name_ua>Чоловічі плавальні шорти для басейну та моря – швидковисихаючі спортивні шорти з кишенями (р. S (ua -44) колір чорний )</name_ua>
     <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="114331144" available="false" group_id="700000039">
+<offer id="114331144" available="false" group_id="700000034">
     <url>https://fandr.prom.ua/p3232863151-muzhskie-plavatelnye-shorty.html</url>
     <price>390</price>
     <currencyId>UAH</currencyId>
@@ -2497,7 +2477,7 @@
     <vendorCode>FR-CR-FH-K-02</vendorCode>
     <quantity_in_stock>20</quantity_in_stock>
   </offer>
-<offer id="3232863167" available="false" group_id="700000045">
+<offer id="3232863167" available="false" group_id="700000034">
     <url>https://fandr.prom.ua/p3232863167-muzhskie-plavatelnye-shorty.html</url>
     <price>390</price>
     <currencyId>UAH</currencyId>
@@ -2507,7 +2487,7 @@
     <name_ua>Чоловічі плавальні шорти для басейну та моря – швидковисихаючі спортивні шорти з кишенями (р. XL (ua -50) колір чорний )</name_ua>
     <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="114333482" available="false" group_id="700000045">
+<offer id="114333482" available="false" group_id="700000034">
     <url>https://fandr.prom.ua/p3232863167-muzhskie-plavatelnye-shorty.html</url>
     <price>390</price>
     <currencyId>UAH</currencyId>
@@ -2705,7 +2685,7 @@
     <vendorCode>FR-310AT-02</vendorCode>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="3232863405" available="true" group_id="700000047">
+<offer id="3232863405" available="true" group_id="700000034">
     <url>https://fandr.prom.ua/p3232863405-muzhskie-plavatelnye-shorty.html</url>
     <price>390</price>
     <currencyId>UAH</currencyId>
@@ -2715,7 +2695,7 @@
     <name_ua>Чоловічі плавальні шорти для басейну та моря – швидковисихаючі спортивні шорти з кишенями (р. 3XL (ua -54) колір чорний )</name_ua>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="114333496" available="true" group_id="700000047">
+<offer id="114333496" available="true" group_id="700000034">
     <url>https://fandr.prom.ua/p3232863405-muzhskie-plavatelnye-shorty.html</url>
     <price>390</price>
     <currencyId>UAH</currencyId>
@@ -3021,6 +3001,26 @@
     <name_ua>Чоловічі плавальні шорти для купання та пляжу чорні з неоновим поясом швидковисихаючі (р. L)</name_ua>
     <quantity_in_stock>0</quantity_in_stock>
   </offer>
+<offer id="3232863084" available="false" group_id="780000053">
+    <url>https://fandr.prom.ua/p3232863084-muzhskie-plavatelnye-shorty.html</url>
+    <price>950</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158329812</categoryId>
+    <picture>https://images.prom.ua/7850506560_muzhskie-plavatelnye-shorty.jpg</picture>
+    <name>Мужские плавательные шорты для купания и пляжа темно-синие с неоновым поясом быстросохнущие (р. 2XL)</name>
+    <name_ua>Чоловічі плавальні шорти для купання та пляжу темно-сині з неоновим поясом швидковисихаючі (р. 2XL)</name_ua>
+    <quantity_in_stock>0</quantity_in_stock>
+  </offer>
+<offer id="128422554" available="false" group_id="780000053">
+    <url>https://fandr.prom.ua/p3232863084-muzhskie-plavatelnye-shorty.html</url>
+    <price>950</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158329812</categoryId>
+    <picture>https://images.prom.ua/7850506560_muzhskie-plavatelnye-shorty.jpg</picture>
+    <name>Мужские плавательные шорты для купания и пляжа темно-синие с неоновым поясом быстросохнущие (р. 2XL)</name>
+    <name_ua>Чоловічі плавальні шорти для купання та пляжу темно-сині з неоновим поясом швидковисихаючі (р. 2XL)</name_ua>
+    <quantity_in_stock>0</quantity_in_stock>
+  </offer>
 <offer id="3232863419" available="true" group_id="700000013">
     <url>https://fandr.prom.ua/p3232863419-krossovki-detskie-dlya.html</url>
     <oldprice>1550</oldprice>
@@ -3113,7 +3113,7 @@
     <vendor>Venum</vendor>
     <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="3232863423" available="true" group_id="700000054">
+<offer id="3232863423" available="true" group_id="700000021">
     <url>https://fandr.prom.ua/p3232863423-muzhskie-shorty-dlya.html</url>
     <oldprice>790</oldprice>
     <price>480</price>
@@ -3125,7 +3125,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="139752371" available="true" group_id="700000054">
+<offer id="139752371" available="true" group_id="700000021">
     <url>https://fandr.prom.ua/p3232863423-muzhskie-shorty-dlya.html</url>
     <oldprice>790</oldprice>
     <price>480</price>
@@ -3611,7 +3611,7 @@
     <name_ua>Кросівки дитячі для хлопчика демісезонні на липучці та шнурівці чорні C3, розмір 29</name_ua>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3232863444" available="true" group_id="700000058">
+<offer id="3232863444" available="true" group_id="700000021">
     <url>https://fandr.prom.ua/p3232863444-muzhskie-shorty-dlya.html</url>
     <oldprice>790</oldprice>
     <price>480</price>
@@ -3623,7 +3623,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="139752379" available="true" group_id="700000058">
+<offer id="139752379" available="true" group_id="700000021">
     <url>https://fandr.prom.ua/p3232863444-muzhskie-shorty-dlya.html</url>
     <oldprice>790</oldprice>
     <price>480</price>
@@ -3845,7 +3845,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3232863454" available="true">
+<offer id="3232863454" available="false">
     <url>https://fandr.prom.ua/p3232863454-zhenskie-antiskolzyaschie-noski.html</url>
     <oldprice>450</oldprice>
     <price>215</price>
@@ -3856,9 +3856,9 @@
     <name_ua>Жіночі антиковзні шкарпетки для йоги, пілатесу та танців із силіконовою підошвою та перехресними ремінцями Розмір 34-40 (чорний)</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>PC-133470181</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="133470181" available="true">
+<offer id="133470181" available="false">
     <url>https://fandr.prom.ua/p3232863454-zhenskie-antiskolzyaschie-noski.html</url>
     <oldprice>450</oldprice>
     <price>215</price>
@@ -3869,7 +3869,7 @@
     <name_ua>Жіночі антиковзні шкарпетки для йоги, пілатесу та танців із силіконовою підошвою та перехресними ремінцями Розмір 34-40 (чорний)</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>PC-133470181</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3232863455" available="true" group_id="730000001">
     <url>https://fandr.prom.ua/p3232863455-bokserski-binti-zelart.html</url>
@@ -4183,7 +4183,7 @@
     <vendorCode>FGB-KH-07-H</vendorCode>
     <quantity_in_stock>20</quantity_in_stock>
   </offer>
-<offer id="3232863468" available="true" group_id="700000047">
+<offer id="3232863468" available="true" group_id="700000034">
     <url>https://fandr.prom.ua/p3232863468-muzhskie-plavatelnye-shorty.html</url>
     <price>390</price>
     <currencyId>UAH</currencyId>
@@ -4193,7 +4193,7 @@
     <name_ua>Чоловічі плавальні шорти для басейну та моря – швидковисихаючі спортивні шорти з кишенями (р. 3XL (ua -54) колір синій)</name_ua>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="114334716" available="true" group_id="700000047">
+<offer id="114334716" available="true" group_id="700000034">
     <url>https://fandr.prom.ua/p3232863468-muzhskie-plavatelnye-shorty.html</url>
     <price>390</price>
     <currencyId>UAH</currencyId>
@@ -4599,7 +4599,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="3232863486" available="true" group_id="700000067">
+<offer id="3232863486" available="true" group_id="700000034">
     <url>https://fandr.prom.ua/p3232863486-muzhskie-plavatelnye-shorty.html</url>
     <price>390</price>
     <currencyId>UAH</currencyId>
@@ -4609,7 +4609,7 @@
     <name_ua>Чоловічі плавальні шорти для басейну та моря – швидковисихаючі спортивні шорти з кишенями (р. 5XL (ua -58) колір синій)</name_ua>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="114335954" available="true" group_id="700000067">
+<offer id="114335954" available="true" group_id="700000034">
     <url>https://fandr.prom.ua/p3232863486-muzhskie-plavatelnye-shorty.html</url>
     <price>390</price>
     <currencyId>UAH</currencyId>
@@ -4691,7 +4691,7 @@
     <name_ua>Швидкі боксерські бинти-рукавички TWN TW-003A, довжина 1 м, розмір L, колір Чорно-синій, набір із 2 комплектів</name_ua>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3232863490" available="true" group_id="700000012">
+<offer id="3232863490" available="true" group_id="700000034">
     <url>https://fandr.prom.ua/p3232863490-muzhskie-plavatelnye-shorty.html</url>
     <price>390</price>
     <currencyId>UAH</currencyId>
@@ -4701,7 +4701,7 @@
     <name_ua>Чоловічі плавальні шорти для басейну та моря – швидковисихаючі спортивні шорти з кишенями (р. 2XL (ua -52) колір синій)</name_ua>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="114334710" available="true" group_id="700000012">
+<offer id="114334710" available="true" group_id="700000034">
     <url>https://fandr.prom.ua/p3232863490-muzhskie-plavatelnye-shorty.html</url>
     <price>390</price>
     <currencyId>UAH</currencyId>
@@ -5491,7 +5491,7 @@
     <vendor>Zelart</vendor>
     <quantity_in_stock>2</quantity_in_stock>
   </offer>
-<offer id="3232863782" available="false" group_id="700000047">
+<offer id="3232863782" available="false" group_id="700000034">
     <url>https://fandr.prom.ua/p3232863782-muzhskie-plavatelnye-shorty.html</url>
     <price>390</price>
     <currencyId>UAH</currencyId>
@@ -5501,7 +5501,7 @@
     <name_ua>Чоловічі плавальні шорти для басейну та моря – швидковисихаючі спортивні шорти з кишенями (р. 3XL (ua -54) колір сірий)</name_ua>
     <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="114336041" available="false" group_id="700000047">
+<offer id="114336041" available="false" group_id="700000034">
     <url>https://fandr.prom.ua/p3232863782-muzhskie-plavatelnye-shorty.html</url>
     <price>390</price>
     <currencyId>UAH</currencyId>
@@ -5535,7 +5535,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3232863784" available="true" group_id="700000072">
+<offer id="3232863784" available="true" group_id="780000053">
     <url>https://fandr.prom.ua/p3232863784-muzhskie-plavatelnye-shorty.html</url>
     <oldprice>950</oldprice>
     <price>450</price>
@@ -5546,7 +5546,7 @@
     <name_ua>Чоловічі плавальні шорти для купання та пляжу темно-сині з неоновим поясом швидковисихаючі (р. 3XL)</name_ua>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="128422555" available="true" group_id="700000072">
+<offer id="128422555" available="true" group_id="780000053">
     <url>https://fandr.prom.ua/p3232863784-muzhskie-plavatelnye-shorty.html</url>
     <oldprice>950</oldprice>
     <price>450</price>
@@ -5601,7 +5601,7 @@
     <name_ua>Кросівки дитячі демісезонні для хлопчика сіро-блакитні на масивній підошві, розмір 24</name_ua>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3232863787" available="true" group_id="700000073">
+<offer id="3232863787" available="true" group_id="780000053">
     <url>https://fandr.prom.ua/p3232863787-muzhskie-plavatelnye-shorty.html</url>
     <oldprice>950</oldprice>
     <price>450</price>
@@ -5612,7 +5612,7 @@
     <name_ua>Чоловічі плавальні шорти для купання та пляжу чорні з неоновим поясом швидковисихаючі (р. М)</name_ua>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="128422529" available="true" group_id="700000073">
+<offer id="128422529" available="true" group_id="780000053">
     <url>https://fandr.prom.ua/p3232863787-muzhskie-plavatelnye-shorty.html</url>
     <oldprice>950</oldprice>
     <price>450</price>
@@ -6251,7 +6251,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3232863815" available="true" group_id="700000039">
+<offer id="3232863815" available="true" group_id="700000034">
     <url>https://fandr.prom.ua/p3232863815-muzhskie-plavatelnye-shorty.html</url>
     <price>390</price>
     <currencyId>UAH</currencyId>
@@ -6261,7 +6261,7 @@
     <name_ua>Чоловічі плавальні шорти для басейну та моря – швидковисихаючі спортивні шорти з кишенями (р. S (ua -44) колір сірий)</name_ua>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="114335998" available="true" group_id="700000039">
+<offer id="114335998" available="true" group_id="700000034">
     <url>https://fandr.prom.ua/p3232863815-muzhskie-plavatelnye-shorty.html</url>
     <price>390</price>
     <currencyId>UAH</currencyId>
@@ -8153,7 +8153,7 @@
     <vendor>Velo</vendor>
     <quantity_in_stock>2</quantity_in_stock>
   </offer>
-<offer id="3232864078" available="true" group_id="700000083">
+<offer id="3232864078" available="true" group_id="700000034">
     <url>https://fandr.prom.ua/p3232864078-muzhskie-plavatelnye-shorty.html</url>
     <price>450</price>
     <currencyId>UAH</currencyId>
@@ -8163,7 +8163,7 @@
     <name_ua>Чоловічі плавальні шорти для басейну та моря – швидковисихаючі спортивні шорти з кишенями (р. 4XL (ua -56) колір чорний )</name_ua>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="114333499" available="true" group_id="700000083">
+<offer id="114333499" available="true" group_id="700000034">
     <url>https://fandr.prom.ua/p3232864078-muzhskie-plavatelnye-shorty.html</url>
     <price>450</price>
     <currencyId>UAH</currencyId>
@@ -9275,7 +9275,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3232864126" available="true" group_id="700000067">
+<offer id="3232864126" available="true" group_id="700000034">
     <url>https://fandr.prom.ua/p3232864126-muzhskie-plavatelnye-shorty.html</url>
     <price>490</price>
     <currencyId>UAH</currencyId>
@@ -9285,7 +9285,7 @@
     <name_ua>Чоловічі плавальні шорти для басейну та моря – швидковисихаючі спортивні шорти з кишенями (р. 5XL (ua -58) колір чорний )</name_ua>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="114333505" available="true" group_id="700000067">
+<offer id="114333505" available="true" group_id="700000034">
     <url>https://fandr.prom.ua/p3232864126-muzhskie-plavatelnye-shorty.html</url>
     <price>490</price>
     <currencyId>UAH</currencyId>
@@ -9787,7 +9787,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3232864148" available="true" group_id="700000083">
+<offer id="3232864148" available="true" group_id="700000034">
     <url>https://fandr.prom.ua/p3232864148-muzhskie-plavatelnye-shorty.html</url>
     <price>390</price>
     <currencyId>UAH</currencyId>
@@ -9797,7 +9797,7 @@
     <name_ua>Чоловічі плавальні шорти для басейну та моря – швидковисихаючі спортивні шорти з кишенями (р. 4XL (ua -56) колір сірий)</name_ua>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="114336447" available="true" group_id="700000083">
+<offer id="114336447" available="true" group_id="700000034">
     <url>https://fandr.prom.ua/p3232864148-muzhskie-plavatelnye-shorty.html</url>
     <price>390</price>
     <currencyId>UAH</currencyId>
@@ -10611,7 +10611,7 @@
     <vendor>Fistrage</vendor>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3232864536" available="true" group_id="700000067">
+<offer id="3232864536" available="true" group_id="700000034">
     <url>https://fandr.prom.ua/p3232864536-muzhskie-plavatelnye-shorty.html</url>
     <price>390</price>
     <currencyId>UAH</currencyId>
@@ -10621,7 +10621,7 @@
     <name_ua>Чоловічі плавальні шорти для басейну та моря – швидковисихаючі спортивні шорти з кишенями (р. 5XL (ua -58) колір сірий)</name_ua>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="114336450" available="true" group_id="700000067">
+<offer id="114336450" available="true" group_id="700000034">
     <url>https://fandr.prom.ua/p3232864536-muzhskie-plavatelnye-shorty.html</url>
     <price>390</price>
     <currencyId>UAH</currencyId>
@@ -11351,7 +11351,7 @@
     <vendorCode>FR-CR-FH-K-04</vendorCode>
     <quantity_in_stock>20</quantity_in_stock>
   </offer>
-<offer id="3232864568" available="true" group_id="700000045">
+<offer id="3232864568" available="true" group_id="700000034">
     <url>https://fandr.prom.ua/p3232864568-muzhskie-plavatelnye-shorty.html</url>
     <price>390</price>
     <currencyId>UAH</currencyId>
@@ -11361,7 +11361,7 @@
     <name_ua>Чоловічі плавальні шорти для басейну та моря – швидковисихаючі спортивні шорти з кишенями (р. XL (ua -50) колір синій)</name_ua>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="114334704" available="true" group_id="700000045">
+<offer id="114334704" available="true" group_id="700000034">
     <url>https://fandr.prom.ua/p3232864568-muzhskie-plavatelnye-shorty.html</url>
     <price>390</price>
     <currencyId>UAH</currencyId>
@@ -11439,7 +11439,7 @@
     <name_ua>Спортивний велюровий костюм для дівчинки рожевий розмір 140 см</name_ua>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3232864572" available="true" group_id="700000090">
+<offer id="3232864572" available="true" group_id="700000021">
     <url>https://fandr.prom.ua/p3232864572-muzhskie-shorty-dlya.html</url>
     <oldprice>790</oldprice>
     <price>480</price>
@@ -11451,7 +11451,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="139752369" available="true" group_id="700000090">
+<offer id="139752369" available="true" group_id="700000021">
     <url>https://fandr.prom.ua/p3232864572-muzhskie-shorty-dlya.html</url>
     <oldprice>790</oldprice>
     <price>480</price>
@@ -11775,7 +11775,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3232864586" available="false" group_id="700000010">
+<offer id="3232864586" available="false" group_id="780000053">
     <url>https://fandr.prom.ua/p3232864586-muzhskie-plavatelnye-shorty.html</url>
     <price>450</price>
     <currencyId>UAH</currencyId>
@@ -11785,7 +11785,7 @@
     <name_ua>Чоловічі плавальні шорти для купання та пляжу чорні з неоновим поясом швидковисихаючі (р. 2XL)</name_ua>
     <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="128422540" available="false" group_id="700000010">
+<offer id="128422540" available="false" group_id="780000053">
     <url>https://fandr.prom.ua/p3232864586-muzhskie-plavatelnye-shorty.html</url>
     <price>450</price>
     <currencyId>UAH</currencyId>
@@ -11977,7 +11977,7 @@
     <name_ua>Кросівки дитячі для хлопчика демісезонні на липучці та шнурівці чорні C3, розмір 38</name_ua>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3232864595" available="false" group_id="700000072">
+<offer id="3232864595" available="false" group_id="780000053">
     <url>https://fandr.prom.ua/p3232864595-muzhskie-plavatelnye-shorty.html</url>
     <price>450</price>
     <currencyId>UAH</currencyId>
@@ -11987,7 +11987,7 @@
     <name_ua>Чоловічі плавальні шорти для купання та пляжу чорні з неоновим поясом швидковисихаючі (р. 3XL)</name_ua>
     <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="128422541" available="false" group_id="700000072">
+<offer id="128422541" available="false" group_id="780000053">
     <url>https://fandr.prom.ua/p3232864595-muzhskie-plavatelnye-shorty.html</url>
     <price>450</price>
     <currencyId>UAH</currencyId>
@@ -12023,7 +12023,7 @@
     <vendorCode>PLN-OPT-VL-8478_Черный_M</vendorCode>
     <quantity_in_stock>5</quantity_in_stock>
   </offer>
-<offer id="3232864597" available="true" group_id="700000058">
+<offer id="3232864597" available="true" group_id="700000021">
     <url>https://fandr.prom.ua/p3232864597-muzhskie-shorty-dlya.html</url>
     <oldprice>790</oldprice>
     <price>480</price>
@@ -12035,7 +12035,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="139752354" available="true" group_id="700000058">
+<offer id="139752354" available="true" group_id="700000021">
     <url>https://fandr.prom.ua/p3232864597-muzhskie-shorty-dlya.html</url>
     <oldprice>790</oldprice>
     <price>480</price>
@@ -13885,7 +13885,7 @@
     <vendorCode>GB1213100</vendorCode>
     <quantity_in_stock>20</quantity_in_stock>
   </offer>
-<offer id="3232864791" available="true" group_id="700000012">
+<offer id="3232864791" available="true" group_id="700000034">
     <url>https://fandr.prom.ua/p3232864791-muzhskie-plavatelnye-shorty.html</url>
     <price>390</price>
     <currencyId>UAH</currencyId>
@@ -13895,7 +13895,7 @@
     <name_ua>Чоловічі плавальні шорти для басейну та моря – швидковисихаючі спортивні шорти з кишенями (р. 2XL (ua -52) колір чорний )</name_ua>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="114333490" available="true" group_id="700000012">
+<offer id="114333490" available="true" group_id="700000034">
     <url>https://fandr.prom.ua/p3232864791-muzhskie-plavatelnye-shorty.html</url>
     <price>390</price>
     <currencyId>UAH</currencyId>
@@ -14583,7 +14583,7 @@
     <name_ua>Спортивний велюровий костюм для дівчинки чорний розмір 158 см</name_ua>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3232864821" available="true" group_id="700000028">
+<offer id="3232864821" available="true" group_id="700000021">
     <url>https://fandr.prom.ua/p3232864821-muzhskie-shorty-dlya.html</url>
     <oldprice>790</oldprice>
     <price>480</price>
@@ -14595,7 +14595,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="139752364" available="true" group_id="700000028">
+<offer id="139752364" available="true" group_id="700000021">
     <url>https://fandr.prom.ua/p3232864821-muzhskie-shorty-dlya.html</url>
     <oldprice>790</oldprice>
     <price>480</price>
@@ -14845,7 +14845,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3232865163" available="true" group_id="700000054">
+<offer id="3232865163" available="true" group_id="700000021">
     <url>https://fandr.prom.ua/p3232865163-muzhskie-shorty-dlya.html</url>
     <oldprice>790</oldprice>
     <price>480</price>
@@ -14857,7 +14857,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="139752350" available="true" group_id="700000054">
+<offer id="139752350" available="true" group_id="700000021">
     <url>https://fandr.prom.ua/p3232865163-muzhskie-shorty-dlya.html</url>
     <oldprice>790</oldprice>
     <price>480</price>
@@ -14937,7 +14937,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3232865167" available="true" group_id="700000083">
+<offer id="3232865167" available="true" group_id="700000034">
     <url>https://fandr.prom.ua/p3232865167-muzhskie-plavatelnye-shorty.html</url>
     <price>390</price>
     <currencyId>UAH</currencyId>
@@ -14947,7 +14947,7 @@
     <name_ua>Чоловічі плавальні шорти для басейну та моря – швидковисихаючі спортивні шорти з кишенями (р. 4XL (ua -56) колір синій)</name_ua>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="114335950" available="true" group_id="700000083">
+<offer id="114335950" available="true" group_id="700000034">
     <url>https://fandr.prom.ua/p3232865167-muzhskie-plavatelnye-shorty.html</url>
     <price>390</price>
     <currencyId>UAH</currencyId>
@@ -15121,7 +15121,7 @@
     <vendorCode>GB0913100</vendorCode>
     <quantity_in_stock>20</quantity_in_stock>
   </offer>
-<offer id="3232865175" available="true" group_id="700000039">
+<offer id="3232865175" available="true" group_id="700000034">
     <url>https://fandr.prom.ua/p3232865175-muzhskie-plavatelnye-shorty.html</url>
     <price>390</price>
     <currencyId>UAH</currencyId>
@@ -15131,7 +15131,7 @@
     <name_ua>Чоловічі плавальні шорти для басейну та моря – швидковисихаючі спортивні шорти з кишенями (р. S (ua -44) колір синій)</name_ua>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="114334669" available="true" group_id="700000039">
+<offer id="114334669" available="true" group_id="700000034">
     <url>https://fandr.prom.ua/p3232865175-muzhskie-plavatelnye-shorty.html</url>
     <price>390</price>
     <currencyId>UAH</currencyId>
@@ -15605,7 +15605,7 @@
     <name_ua>Кросівки дитячі для хлопчика демісезонні на липучці та шнурівці чорні C3, розмір 32</name_ua>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3232865196" available="true" group_id="700000090">
+<offer id="3232865196" available="true" group_id="700000021">
     <url>https://fandr.prom.ua/p3232865196-muzhskie-shorty-dlya.html</url>
     <oldprice>790</oldprice>
     <price>480</price>
@@ -15617,7 +15617,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="139752343" available="true" group_id="700000090">
+<offer id="139752343" available="true" group_id="700000021">
     <url>https://fandr.prom.ua/p3232865196-muzhskie-shorty-dlya.html</url>
     <oldprice>790</oldprice>
     <price>480</price>
@@ -15653,7 +15653,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3232865198" available="false" group_id="700000027">
+<offer id="3232865198" available="false" group_id="700000034">
     <url>https://fandr.prom.ua/p3232865198-muzhskie-plavatelnye-shorty.html</url>
     <price>390</price>
     <currencyId>UAH</currencyId>
@@ -15663,7 +15663,7 @@
     <name_ua>Чоловічі плавальні шорти для басейну та моря – швидковисихаючі спортивні шорти з кишенями (р. L (ua -48) колір синій)</name_ua>
     <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="114334697" available="false" group_id="700000027">
+<offer id="114334697" available="false" group_id="700000034">
     <url>https://fandr.prom.ua/p3232865198-muzhskie-plavatelnye-shorty.html</url>
     <price>390</price>
     <currencyId>UAH</currencyId>
@@ -16303,7 +16303,7 @@
     <name_ua>Швидкі боксерські бинти-рукавички HARD GOOD CO-8890, розмір L, колір Чорний, набір із 2 комплектів по 2 шт</name_ua>
     <quantity_in_stock>2</quantity_in_stock>
   </offer>
-<offer id="3232865226" available="true" group_id="700000058">
+<offer id="3232865226" available="true" group_id="700000021">
     <url>https://fandr.prom.ua/p3232865226-muzhskie-shorty-dlya.html</url>
     <oldprice>790</oldprice>
     <price>480</price>
@@ -16315,7 +16315,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="139752367" available="true" group_id="700000058">
+<offer id="139752367" available="true" group_id="700000021">
     <url>https://fandr.prom.ua/p3232865226-muzhskie-shorty-dlya.html</url>
     <oldprice>790</oldprice>
     <price>480</price>
@@ -16659,7 +16659,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3232865241" available="true" group_id="700000073">
+<offer id="3232865241" available="true" group_id="780000053">
     <url>https://fandr.prom.ua/p3232865241-muzhskie-plavatelnye-shorty.html</url>
     <oldprice>950</oldprice>
     <price>450</price>
@@ -16670,7 +16670,7 @@
     <name_ua>Чоловічі плавальні шорти для купання та пляжу темно-сині з неоновим поясом швидковисихаючі (р. М)</name_ua>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="128422545" available="true" group_id="700000073">
+<offer id="128422545" available="true" group_id="780000053">
     <url>https://fandr.prom.ua/p3232865241-muzhskie-plavatelnye-shorty.html</url>
     <oldprice>950</oldprice>
     <price>450</price>
@@ -16779,7 +16779,7 @@
     <vendorCode>FR-DMAA-09</vendorCode>
     <quantity_in_stock>25</quantity_in_stock>
   </offer>
-<offer id="3232865246" available="true" group_id="700000054">
+<offer id="3232865246" available="true" group_id="700000021">
     <url>https://fandr.prom.ua/p3232865246-muzhskie-shorty-dlya.html</url>
     <oldprice>790</oldprice>
     <price>480</price>
@@ -16791,7 +16791,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="139752361" available="true" group_id="700000054">
+<offer id="139752361" available="true" group_id="700000021">
     <url>https://fandr.prom.ua/p3232865246-muzhskie-shorty-dlya.html</url>
     <oldprice>790</oldprice>
     <price>480</price>
@@ -17243,7 +17243,7 @@
     <vendor>BOO</vendor>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3232865266" available="true" group_id="700000045">
+<offer id="3232865266" available="true" group_id="700000034">
     <url>https://fandr.prom.ua/p3232865266-muzhskie-plavatelnye-shorty.html</url>
     <price>390</price>
     <currencyId>UAH</currencyId>
@@ -17253,7 +17253,7 @@
     <name_ua>Чоловічі плавальні шорти для басейну та моря – швидковисихаючі спортивні шорти з кишенями (р. XL (ua -50) колір сірий)</name_ua>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="114336029" available="true" group_id="700000045">
+<offer id="114336029" available="true" group_id="700000034">
     <url>https://fandr.prom.ua/p3232865266-muzhskie-plavatelnye-shorty.html</url>
     <price>390</price>
     <currencyId>UAH</currencyId>
@@ -17357,7 +17357,7 @@
     <name_ua>Кроссовки высокие детские для мальчика на липучке и шнурках бежево-белые, размеры 31</name_ua>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3232865497" available="true" group_id="700000028">
+<offer id="3232865497" available="true" group_id="700000021">
     <url>https://fandr.prom.ua/p3232865497-muzhskie-shorty-dlya.html</url>
     <oldprice>790</oldprice>
     <price>480</price>
@@ -17369,7 +17369,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="139752372" available="true" group_id="700000028">
+<offer id="139752372" available="true" group_id="700000021">
     <url>https://fandr.prom.ua/p3232865497-muzhskie-shorty-dlya.html</url>
     <oldprice>790</oldprice>
     <price>480</price>
@@ -18207,7 +18207,7 @@
     <vendorCode>DB-TJ-PK-M</vendorCode>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="3232865533" available="true" group_id="700000090">
+<offer id="3232865533" available="true" group_id="700000021">
     <url>https://fandr.prom.ua/p3232865533-muzhskie-shorty-dlya.html</url>
     <oldprice>790</oldprice>
     <price>480</price>
@@ -18219,7 +18219,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="139752358" available="true" group_id="700000090">
+<offer id="139752358" available="true" group_id="700000021">
     <url>https://fandr.prom.ua/p3232865533-muzhskie-shorty-dlya.html</url>
     <oldprice>790</oldprice>
     <price>480</price>
@@ -41175,72 +41175,6 @@
     <vendorCode>FR-KP-EVA-BLK-XS-PAIR</vendorCode>
     <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="3277385127" available="true" group_id="810000065">
-    <url>https://fandr.prom.ua/p3277385127-detskaya-futbolnaya-forma.html</url>
-    <price>650</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158819392</categoryId>
-    <picture>https://images.prom.ua/7895941941_detskaya-futbolnaya-forma.jpg</picture>
-    <name>Детская футбольная форма Реал Мадрид (Real Madrid) Мбаппе №9 (Mbappé 9), белая, комплект 3 в 1 (футболка + шор</name>
-    <name_ua>Дитяча форма Реал Мадрид Мбаппе №9, біла, 3 в 1, 22 (120-130 см)</name_ua>
-    <vendor>FRE</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
-  </offer>
-<offer id="RM-M9-WHT-22" available="true" group_id="810000065">
-    <url>https://fandr.prom.ua/p3277385127-detskaya-futbolnaya-forma.html</url>
-    <price>650</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158819392</categoryId>
-    <picture>https://images.prom.ua/7895941941_detskaya-futbolnaya-forma.jpg</picture>
-    <name>Детская футбольная форма Реал Мадрид (Real Madrid) Мбаппе №9 (Mbappé 9), белая, комплект 3 в 1 (футболка + шор</name>
-    <name_ua>Дитяча форма Реал Мадрид Мбаппе №9, біла, 3 в 1, 22 (120-130 см)</name_ua>
-    <vendor>FRE</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
-  </offer>
-<offer id="3277385128" available="false" group_id="810000066">
-    <url>https://fandr.prom.ua/p3277385128-detskaya-futbolnaya-forma.html</url>
-    <price>650</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158819392</categoryId>
-    <picture>https://images.prom.ua/7895941949_detskaya-futbolnaya-forma.jpg</picture>
-    <name>Детская футбольная форма Манчестер Сити (Manchester City) Холанд №9 (Haaland 9), голубая с белыми шортами (016</name>
-    <name_ua>Дитяча форма Манчестер Сіті Голанд №9, блакитна з білими шортами, 2 в 1, 22 (120-130 см)</name_ua>
-    <vendor>FRE</vendor>
-    <quantity_in_stock>0</quantity_in_stock>
-  </offer>
-<offer id="MC-H9-BLU-22" available="false" group_id="810000066">
-    <url>https://fandr.prom.ua/p3277385128-detskaya-futbolnaya-forma.html</url>
-    <price>650</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158819392</categoryId>
-    <picture>https://images.prom.ua/7895941949_detskaya-futbolnaya-forma.jpg</picture>
-    <name>Детская футбольная форма Манчестер Сити (Manchester City) Холанд №9 (Haaland 9), голубая с белыми шортами (016</name>
-    <name_ua>Дитяча форма Манчестер Сіті Голанд №9, блакитна з білими шортами, 2 в 1, 22 (120-130 см)</name_ua>
-    <vendor>FRE</vendor>
-    <quantity_in_stock>0</quantity_in_stock>
-  </offer>
-<offer id="3277385129" available="true" group_id="810000067">
-    <url>https://fandr.prom.ua/p3277385129-detskaya-futbolnaya-forma.html</url>
-    <price>650</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158819392</categoryId>
-    <picture>https://images.prom.ua/7895941957_detskaya-futbolnaya-forma.jpg</picture>
-    <name>Детская футбольная форма Реал Мадрид (Real Madrid) Винисиус Жуниор №7 (Vini Jr. 7), оранжевая, комплект 2 в 1</name>
-    <name_ua>Дитяча форма Реал Мадрид Вінісіус Жуніор №7, помаранчева, 2 в 1, 26 (140-150 см)</name_ua>
-    <vendor>FRE</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
-  </offer>
-<offer id="RM-V7-ORG-26" available="true" group_id="810000067">
-    <url>https://fandr.prom.ua/p3277385129-detskaya-futbolnaya-forma.html</url>
-    <price>650</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158819392</categoryId>
-    <picture>https://images.prom.ua/7895941957_detskaya-futbolnaya-forma.jpg</picture>
-    <name>Детская футбольная форма Реал Мадрид (Real Madrid) Винисиус Жуниор №7 (Vini Jr. 7), оранжевая, комплект 2 в 1</name>
-    <name_ua>Дитяча форма Реал Мадрид Вінісіус Жуніор №7, помаранчева, 2 в 1, 26 (140-150 см)</name_ua>
-    <vendor>FRE</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
-  </offer>
 <offer id="3277385130" available="true" group_id="810000068">
     <url>https://fandr.prom.ua/p3277385130-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
@@ -41263,29 +41197,29 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="3277385131" available="true" group_id="810000069">
-    <url>https://fandr.prom.ua/p3277385131-detskaya-futbolnaya-forma.html</url>
+<offer id="3277385127" available="true" group_id="810000068">
+    <url>https://fandr.prom.ua/p3277385127-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
     <categoryId>158819392</categoryId>
-    <picture>https://images.prom.ua/7895941973_detskaya-futbolnaya-forma.jpg</picture>
-    <name>Детская футбольная форма Манчестер Сити (Manchester City) Холанд №9 (Haaland 9), светло-серая, комплект 2 в 1</name>
-    <name_ua>Дитяча форма Манчестер Сіті Голанд №9, світло-сіра, 2 в 1, 26 (140-150 см)</name_ua>
+    <picture>https://images.prom.ua/7895941941_detskaya-futbolnaya-forma.jpg</picture>
+    <name>Детская футбольная форма Реал Мадрид (Real Madrid) Мбаппе №9 (Mbappé 9), белая, комплект 3 в 1 (футболка + шор</name>
+    <name_ua>Дитяча форма Реал Мадрид Мбаппе №9, біла, 3 в 1, 22 (120-130 см)</name_ua>
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="MC-H9-GRY-26" available="true" group_id="810000069">
-    <url>https://fandr.prom.ua/p3277385131-detskaya-futbolnaya-forma.html</url>
+<offer id="RM-M9-WHT-22" available="true" group_id="810000068">
+    <url>https://fandr.prom.ua/p3277385127-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
     <categoryId>158819392</categoryId>
-    <picture>https://images.prom.ua/7895941973_detskaya-futbolnaya-forma.jpg</picture>
-    <name>Детская футбольная форма Манчестер Сити (Manchester City) Холанд №9 (Haaland 9), светло-серая, комплект 2 в 1</name>
-    <name_ua>Дитяча форма Манчестер Сіті Голанд №9, світло-сіра, 2 в 1, 26 (140-150 см)</name_ua>
+    <picture>https://images.prom.ua/7895941941_detskaya-futbolnaya-forma.jpg</picture>
+    <name>Детская футбольная форма Реал Мадрид (Real Madrid) Мбаппе №9 (Mbappé 9), белая, комплект 3 в 1 (футболка + шор</name>
+    <name_ua>Дитяча форма Реал Мадрид Мбаппе №9, біла, 3 в 1, 22 (120-130 см)</name_ua>
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="3277385132" available="true" group_id="810000070">
+<offer id="3277385132" available="true" group_id="810000068">
     <url>https://fandr.prom.ua/p3277385132-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -41296,7 +41230,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="RM-M9-ORG-26" available="true" group_id="810000070">
+<offer id="RM-M9-ORG-26" available="true" group_id="810000068">
     <url>https://fandr.prom.ua/p3277385132-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -41329,7 +41263,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="3277385134" available="true" group_id="810000065">
+<offer id="3277385134" available="true" group_id="810000068">
     <url>https://fandr.prom.ua/p3277385134-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -41340,7 +41274,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="RM-M9-WHT-20" available="true" group_id="810000065">
+<offer id="RM-M9-WHT-20" available="true" group_id="810000068">
     <url>https://fandr.prom.ua/p3277385134-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -41351,29 +41285,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="3277385135" available="true" group_id="810000069">
-    <url>https://fandr.prom.ua/p3277385135-detskaya-futbolnaya-forma.html</url>
-    <price>650</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158819392</categoryId>
-    <picture>https://images.prom.ua/7895941973_detskaya-futbolnaya-forma.jpg</picture>
-    <name>Детская футбольная форма Манчестер Сити (Manchester City) Холанд №9 (Haaland 9), светло-серая, комплект 2 в 1</name>
-    <name_ua>Дитяча форма Манчестер Сіті Голанд №9, світло-сіра, 2 в 1, 28 (150-160 см)</name_ua>
-    <vendor>FRE</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
-  </offer>
-<offer id="MC-H9-GRY-28" available="true" group_id="810000069">
-    <url>https://fandr.prom.ua/p3277385135-detskaya-futbolnaya-forma.html</url>
-    <price>650</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158819392</categoryId>
-    <picture>https://images.prom.ua/7895941973_detskaya-futbolnaya-forma.jpg</picture>
-    <name>Детская футбольная форма Манчестер Сити (Manchester City) Холанд №9 (Haaland 9), светло-серая, комплект 2 в 1</name>
-    <name_ua>Дитяча форма Манчестер Сіті Голанд №9, світло-сіра, 2 в 1, 28 (150-160 см)</name_ua>
-    <vendor>FRE</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
-  </offer>
-<offer id="3277385136" available="true" group_id="810000070">
+<offer id="3277385136" available="true" group_id="810000068">
     <url>https://fandr.prom.ua/p3277385136-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -41384,7 +41296,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="RM-M9-ORG-28" available="true" group_id="810000070">
+<offer id="RM-M9-ORG-28" available="true" group_id="810000068">
     <url>https://fandr.prom.ua/p3277385136-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -41392,28 +41304,6 @@
     <picture>https://images.prom.ua/7895941981_detskaya-futbolnaya-forma.jpg</picture>
     <name>Детская футбольная форма Реал Мадрид (Real Madrid) Мбаппе №9 (Mbappé 9), оранжевая, комплект 2 в 1 (футболка +</name>
     <name_ua>Дитяча форма Реал Мадрид Мбаппе №9, помаранчева, 2 в 1, 28 (150-160 см)</name_ua>
-    <vendor>FRE</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
-  </offer>
-<offer id="3277385137" available="true" group_id="810000067">
-    <url>https://fandr.prom.ua/p3277385137-detskaya-futbolnaya-forma.html</url>
-    <price>650</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158819392</categoryId>
-    <picture>https://images.prom.ua/7895941957_detskaya-futbolnaya-forma.jpg</picture>
-    <name>Детская футбольная форма Реал Мадрид (Real Madrid) Винисиус Жуниор №7 (Vini Jr. 7), оранжевая, комплект 2 в 1</name>
-    <name_ua>Дитяча форма Реал Мадрид Вінісіус Жуніор №7, помаранчева, 2 в 1, 28 (150-160 см)</name_ua>
-    <vendor>FRE</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
-  </offer>
-<offer id="RM-V7-ORG-28" available="true" group_id="810000067">
-    <url>https://fandr.prom.ua/p3277385137-detskaya-futbolnaya-forma.html</url>
-    <price>650</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158819392</categoryId>
-    <picture>https://images.prom.ua/7895941957_detskaya-futbolnaya-forma.jpg</picture>
-    <name>Детская футбольная форма Реал Мадрид (Real Madrid) Винисиус Жуниор №7 (Vini Jr. 7), оранжевая, комплект 2 в 1</name>
-    <name_ua>Дитяча форма Реал Мадрид Вінісіус Жуніор №7, помаранчева, 2 в 1, 28 (150-160 см)</name_ua>
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
@@ -41483,29 +41373,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="3277385141" available="true" group_id="810000073">
-    <url>https://fandr.prom.ua/p3277385141-detskaya-futbolnaya-forma.html</url>
-    <price>650</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158819392</categoryId>
-    <picture>https://images.prom.ua/7895942670_detskaya-futbolnaya-forma.jpg</picture>
-    <name>Детская футбольная форма Интер Майами (Inter Miami) Месси №10 (Messi 10), черно-розовая, комплект 2 в 1 (футбо</name>
-    <name_ua>Дитяча форма Інтер Маямі Мессі №10, чорно-рожева, 2 в 1, 28 (150-160 см)</name_ua>
-    <vendor>FRE</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
-  </offer>
-<offer id="IM-M10-BLK-28" available="true" group_id="810000073">
-    <url>https://fandr.prom.ua/p3277385141-detskaya-futbolnaya-forma.html</url>
-    <price>650</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158819392</categoryId>
-    <picture>https://images.prom.ua/7895942670_detskaya-futbolnaya-forma.jpg</picture>
-    <name>Детская футбольная форма Интер Майами (Inter Miami) Месси №10 (Messi 10), черно-розовая, комплект 2 в 1 (футбо</name>
-    <name_ua>Дитяча форма Інтер Маямі Мессі №10, чорно-рожева, 2 в 1, 28 (150-160 см)</name_ua>
-    <vendor>FRE</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
-  </offer>
-<offer id="3277385142" available="true" group_id="810000070">
+<offer id="3277385142" available="true" group_id="810000068">
     <url>https://fandr.prom.ua/p3277385142-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -41516,7 +41384,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="RM-M9-ORG-24" available="true" group_id="810000070">
+<offer id="RM-M9-ORG-24" available="true" group_id="810000068">
     <url>https://fandr.prom.ua/p3277385142-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -41527,117 +41395,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="3277385143" available="true" group_id="810000074">
-    <url>https://fandr.prom.ua/p3277385143-detskaya-futbolnaya-forma.html</url>
-    <price>650</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158819392</categoryId>
-    <picture>https://images.prom.ua/7895942678_detskaya-futbolnaya-forma.jpg</picture>
-    <name>Детская футбольная форма Реал Мадрид (Real Madrid) Беллингем №5 (Bellingham 5), оранжевая, комплект 2 в 1 (фут</name>
-    <name_ua>Дитяча форма Реал Мадрид Беллінгем №5, помаранчева, 2 в 1, 22 (120-130 см)</name_ua>
-    <vendor>FRE</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
-  </offer>
-<offer id="RM-B5-ORG-22" available="true" group_id="810000074">
-    <url>https://fandr.prom.ua/p3277385143-detskaya-futbolnaya-forma.html</url>
-    <price>650</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158819392</categoryId>
-    <picture>https://images.prom.ua/7895942678_detskaya-futbolnaya-forma.jpg</picture>
-    <name>Детская футбольная форма Реал Мадрид (Real Madrid) Беллингем №5 (Bellingham 5), оранжевая, комплект 2 в 1 (фут</name>
-    <name_ua>Дитяча форма Реал Мадрид Беллінгем №5, помаранчева, 2 в 1, 22 (120-130 см)</name_ua>
-    <vendor>FRE</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
-  </offer>
-<offer id="3277385144" available="true" group_id="810000069">
-    <url>https://fandr.prom.ua/p3277385144-detskaya-futbolnaya-forma.html</url>
-    <price>650</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158819392</categoryId>
-    <picture>https://images.prom.ua/7895941973_detskaya-futbolnaya-forma.jpg</picture>
-    <name>Детская футбольная форма Манчестер Сити (Manchester City) Холанд №9 (Haaland 9), светло-серая, комплект 2 в 1</name>
-    <name_ua>Дитяча форма Манчестер Сіті Голанд №9, світло-сіра, 2 в 1, 22 (120-130 см)</name_ua>
-    <vendor>FRE</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
-  </offer>
-<offer id="MC-H9-GRY-22" available="true" group_id="810000069">
-    <url>https://fandr.prom.ua/p3277385144-detskaya-futbolnaya-forma.html</url>
-    <price>650</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158819392</categoryId>
-    <picture>https://images.prom.ua/7895941973_detskaya-futbolnaya-forma.jpg</picture>
-    <name>Детская футбольная форма Манчестер Сити (Manchester City) Холанд №9 (Haaland 9), светло-серая, комплект 2 в 1</name>
-    <name_ua>Дитяча форма Манчестер Сіті Голанд №9, світло-сіра, 2 в 1, 22 (120-130 см)</name_ua>
-    <vendor>FRE</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
-  </offer>
-<offer id="3277385145" available="true" group_id="810000066">
-    <url>https://fandr.prom.ua/p3277385145-detskaya-futbolnaya-forma.html</url>
-    <price>650</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158819392</categoryId>
-    <picture>https://images.prom.ua/7895941949_detskaya-futbolnaya-forma.jpg</picture>
-    <name>Детская футбольная форма Манчестер Сити (Manchester City) Холанд №9 (Haaland 9), голубая с белыми шортами (016</name>
-    <name_ua>Дитяча форма Манчестер Сіті Голанд №9, блакитна з білими шортами, 2 в 1, 24 (130-140 см)</name_ua>
-    <vendor>FRE</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
-  </offer>
-<offer id="MC-H9-BLU-24" available="true" group_id="810000066">
-    <url>https://fandr.prom.ua/p3277385145-detskaya-futbolnaya-forma.html</url>
-    <price>650</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158819392</categoryId>
-    <picture>https://images.prom.ua/7895941949_detskaya-futbolnaya-forma.jpg</picture>
-    <name>Детская футбольная форма Манчестер Сити (Manchester City) Холанд №9 (Haaland 9), голубая с белыми шортами (016</name>
-    <name_ua>Дитяча форма Манчестер Сіті Голанд №9, блакитна з білими шортами, 2 в 1, 24 (130-140 см)</name_ua>
-    <vendor>FRE</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
-  </offer>
-<offer id="3277385146" available="true" group_id="810000075">
-    <url>https://fandr.prom.ua/p3277385146-detskaya-futbolnaya-forma.html</url>
-    <price>650</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158819392</categoryId>
-    <picture>https://images.prom.ua/7895942995_detskaya-futbolnaya-forma.jpg</picture>
-    <name>Детская футбольная форма Реал Мадрид (Real Madrid) Беллингем №5 (Bellingham 5), белая, комплект 3 в 1 (футболк</name>
-    <name_ua>Дитяча форма Реал Мадрид Беллінгем №5, біла, 3 в 1, 20 (110-120 см)</name_ua>
-    <vendor>FRE</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
-  </offer>
-<offer id="RM-B5-WHT-20" available="true" group_id="810000075">
-    <url>https://fandr.prom.ua/p3277385146-detskaya-futbolnaya-forma.html</url>
-    <price>650</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158819392</categoryId>
-    <picture>https://images.prom.ua/7895942995_detskaya-futbolnaya-forma.jpg</picture>
-    <name>Детская футбольная форма Реал Мадрид (Real Madrid) Беллингем №5 (Bellingham 5), белая, комплект 3 в 1 (футболк</name>
-    <name_ua>Дитяча форма Реал Мадрид Беллінгем №5, біла, 3 в 1, 20 (110-120 см)</name_ua>
-    <vendor>FRE</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
-  </offer>
-<offer id="3277385147" available="true" group_id="810000067">
-    <url>https://fandr.prom.ua/p3277385147-detskaya-futbolnaya-forma.html</url>
-    <price>650</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158819392</categoryId>
-    <picture>https://images.prom.ua/7895941957_detskaya-futbolnaya-forma.jpg</picture>
-    <name>Детская футбольная форма Реал Мадрид (Real Madrid) Винисиус Жуниор №7 (Vini Jr. 7), оранжевая, комплект 2 в 1</name>
-    <name_ua>Дитяча форма Реал Мадрид Вінісіус Жуніор №7, помаранчева, 2 в 1, 24 (130-140 см)</name_ua>
-    <vendor>FRE</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
-  </offer>
-<offer id="RM-V7-ORG-24" available="true" group_id="810000067">
-    <url>https://fandr.prom.ua/p3277385147-detskaya-futbolnaya-forma.html</url>
-    <price>650</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158819392</categoryId>
-    <picture>https://images.prom.ua/7895941957_detskaya-futbolnaya-forma.jpg</picture>
-    <name>Детская футбольная форма Реал Мадрид (Real Madrid) Винисиус Жуниор №7 (Vini Jr. 7), оранжевая, комплект 2 в 1</name>
-    <name_ua>Дитяча форма Реал Мадрид Вінісіус Жуніор №7, помаранчева, 2 в 1, 24 (130-140 см)</name_ua>
-    <vendor>FRE</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
-  </offer>
-<offer id="3277385148" available="true" group_id="810000065">
+<offer id="3277385148" available="true" group_id="810000068">
     <url>https://fandr.prom.ua/p3277385148-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -41648,7 +41406,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="RM-M9-WHT-26" available="true" group_id="810000065">
+<offer id="RM-M9-WHT-26" available="true" group_id="810000068">
     <url>https://fandr.prom.ua/p3277385148-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -41681,7 +41439,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="3277385150" available="true" group_id="810000076">
+<offer id="3277385150" available="true" group_id="810000071">
     <url>https://fandr.prom.ua/p3277385150-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -41692,7 +41450,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="AN-R7-PTR-28" available="true" group_id="810000076">
+<offer id="AN-R7-PTR-28" available="true" group_id="810000071">
     <url>https://fandr.prom.ua/p3277385150-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -41725,29 +41483,51 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="3277385152" available="true" group_id="810000066">
-    <url>https://fandr.prom.ua/p3277385152-detskaya-futbolnaya-forma.html</url>
+<offer id="3277385143" available="true" group_id="810000077">
+    <url>https://fandr.prom.ua/p3277385143-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
     <categoryId>158819392</categoryId>
-    <picture>https://images.prom.ua/7895941949_detskaya-futbolnaya-forma.jpg</picture>
-    <name>Детская футбольная форма Манчестер Сити (Manchester City) Холанд №9 (Haaland 9), голубая с белыми шортами (016</name>
-    <name_ua>Дитяча форма Манчестер Сіті Голанд №9, блакитна з білими шортами, 2 в 1, 26 (140-150 см)</name_ua>
+    <picture>https://images.prom.ua/7895942678_detskaya-futbolnaya-forma.jpg</picture>
+    <name>Детская футбольная форма Реал Мадрид (Real Madrid) Беллингем №5 (Bellingham 5), оранжевая, комплект 2 в 1 (фут</name>
+    <name_ua>Дитяча форма Реал Мадрид Беллінгем №5, помаранчева, 2 в 1, 22 (120-130 см)</name_ua>
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="MC-H9-BLU-26" available="true" group_id="810000066">
-    <url>https://fandr.prom.ua/p3277385152-detskaya-futbolnaya-forma.html</url>
+<offer id="RM-B5-ORG-22" available="true" group_id="810000077">
+    <url>https://fandr.prom.ua/p3277385143-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
     <categoryId>158819392</categoryId>
-    <picture>https://images.prom.ua/7895941949_detskaya-futbolnaya-forma.jpg</picture>
-    <name>Детская футбольная форма Манчестер Сити (Manchester City) Холанд №9 (Haaland 9), голубая с белыми шортами (016</name>
-    <name_ua>Дитяча форма Манчестер Сіті Голанд №9, блакитна з білими шортами, 2 в 1, 26 (140-150 см)</name_ua>
+    <picture>https://images.prom.ua/7895942678_detskaya-futbolnaya-forma.jpg</picture>
+    <name>Детская футбольная форма Реал Мадрид (Real Madrid) Беллингем №5 (Bellingham 5), оранжевая, комплект 2 в 1 (фут</name>
+    <name_ua>Дитяча форма Реал Мадрид Беллінгем №5, помаранчева, 2 в 1, 22 (120-130 см)</name_ua>
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="3277385153" available="true" group_id="810000076">
+<offer id="3277385146" available="true" group_id="810000077">
+    <url>https://fandr.prom.ua/p3277385146-detskaya-futbolnaya-forma.html</url>
+    <price>650</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158819392</categoryId>
+    <picture>https://images.prom.ua/7895942995_detskaya-futbolnaya-forma.jpg</picture>
+    <name>Детская футбольная форма Реал Мадрид (Real Madrid) Беллингем №5 (Bellingham 5), белая, комплект 3 в 1 (футболк</name>
+    <name_ua>Дитяча форма Реал Мадрид Беллінгем №5, біла, 3 в 1, 20 (110-120 см)</name_ua>
+    <vendor>FRE</vendor>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="RM-B5-WHT-20" available="true" group_id="810000077">
+    <url>https://fandr.prom.ua/p3277385146-detskaya-futbolnaya-forma.html</url>
+    <price>650</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158819392</categoryId>
+    <picture>https://images.prom.ua/7895942995_detskaya-futbolnaya-forma.jpg</picture>
+    <name>Детская футбольная форма Реал Мадрид (Real Madrid) Беллингем №5 (Bellingham 5), белая, комплект 3 в 1 (футболк</name>
+    <name_ua>Дитяча форма Реал Мадрид Беллінгем №5, біла, 3 в 1, 20 (110-120 см)</name_ua>
+    <vendor>FRE</vendor>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="3277385153" available="true" group_id="810000071">
     <url>https://fandr.prom.ua/p3277385153-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -41758,7 +41538,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="AN-R7-PTR-26" available="true" group_id="810000076">
+<offer id="AN-R7-PTR-26" available="true" group_id="810000071">
     <url>https://fandr.prom.ua/p3277385153-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -41769,29 +41549,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="3277385154" available="true" group_id="810000069">
-    <url>https://fandr.prom.ua/p3277385154-detskaya-futbolnaya-forma.html</url>
-    <price>650</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158819392</categoryId>
-    <picture>https://images.prom.ua/7895941973_detskaya-futbolnaya-forma.jpg</picture>
-    <name>Детская футбольная форма Манчестер Сити (Manchester City) Холанд №9 (Haaland 9), светло-серая, комплект 2 в 1</name>
-    <name_ua>Дитяча форма Манчестер Сіті Голанд №9, світло-сіра, 2 в 1, 24 (130-140 см)</name_ua>
-    <vendor>FRE</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
-  </offer>
-<offer id="MC-H9-GRY-24" available="true" group_id="810000069">
-    <url>https://fandr.prom.ua/p3277385154-detskaya-futbolnaya-forma.html</url>
-    <price>650</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158819392</categoryId>
-    <picture>https://images.prom.ua/7895941973_detskaya-futbolnaya-forma.jpg</picture>
-    <name>Детская футбольная форма Манчестер Сити (Manchester City) Холанд №9 (Haaland 9), светло-серая, комплект 2 в 1</name>
-    <name_ua>Дитяча форма Манчестер Сіті Голанд №9, світло-сіра, 2 в 1, 24 (130-140 см)</name_ua>
-    <vendor>FRE</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
-  </offer>
-<offer id="3277385155" available="true" group_id="810000075">
+<offer id="3277385155" available="true" group_id="810000077">
     <url>https://fandr.prom.ua/p3277385155-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -41802,7 +41560,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="RM-B5-WHT-22" available="true" group_id="810000075">
+<offer id="RM-B5-WHT-22" available="true" group_id="810000077">
     <url>https://fandr.prom.ua/p3277385155-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -41835,6 +41593,28 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
+<offer id="3277385141" available="true" group_id="810000078">
+    <url>https://fandr.prom.ua/p3277385141-detskaya-futbolnaya-forma.html</url>
+    <price>650</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158819392</categoryId>
+    <picture>https://images.prom.ua/7895942670_detskaya-futbolnaya-forma.jpg</picture>
+    <name>Детская футбольная форма Интер Майами (Inter Miami) Месси №10 (Messi 10), черно-розовая, комплект 2 в 1 (футбо</name>
+    <name_ua>Дитяча форма Інтер Маямі Мессі №10, чорно-рожева, 2 в 1, 28 (150-160 см)</name_ua>
+    <vendor>FRE</vendor>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="IM-M10-BLK-28" available="true" group_id="810000078">
+    <url>https://fandr.prom.ua/p3277385141-detskaya-futbolnaya-forma.html</url>
+    <price>650</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158819392</categoryId>
+    <picture>https://images.prom.ua/7895942670_detskaya-futbolnaya-forma.jpg</picture>
+    <name>Детская футбольная форма Интер Майами (Inter Miami) Месси №10 (Messi 10), черно-розовая, комплект 2 в 1 (футбо</name>
+    <name_ua>Дитяча форма Інтер Маямі Мессі №10, чорно-рожева, 2 в 1, 28 (150-160 см)</name_ua>
+    <vendor>FRE</vendor>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
 <offer id="3277385157" available="true" group_id="810000078">
     <url>https://fandr.prom.ua/p3277385157-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
@@ -41857,29 +41637,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="3277385158" available="true" group_id="810000067">
-    <url>https://fandr.prom.ua/p3277385158-detskaya-futbolnaya-forma.html</url>
-    <price>650</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158819392</categoryId>
-    <picture>https://images.prom.ua/7895941957_detskaya-futbolnaya-forma.jpg</picture>
-    <name>Детская футбольная форма Реал Мадрид (Real Madrid) Винисиус Жуниор №7 (Vini Jr. 7), оранжевая, комплект 2 в 1</name>
-    <name_ua>Дитяча форма Реал Мадрид Вінісіус Жуніор №7, помаранчева, 2 в 1, 22 (120-130 см)</name_ua>
-    <vendor>FRE</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
-  </offer>
-<offer id="RM-V7-ORG-22" available="true" group_id="810000067">
-    <url>https://fandr.prom.ua/p3277385158-detskaya-futbolnaya-forma.html</url>
-    <price>650</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158819392</categoryId>
-    <picture>https://images.prom.ua/7895941957_detskaya-futbolnaya-forma.jpg</picture>
-    <name>Детская футбольная форма Реал Мадрид (Real Madrid) Винисиус Жуниор №7 (Vini Jr. 7), оранжевая, комплект 2 в 1</name>
-    <name_ua>Дитяча форма Реал Мадрид Вінісіус Жуніор №7, помаранчева, 2 в 1, 22 (120-130 см)</name_ua>
-    <vendor>FRE</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
-  </offer>
-<offer id="3277385159" available="true" group_id="810000070">
+<offer id="3277385159" available="true" group_id="810000068">
     <url>https://fandr.prom.ua/p3277385159-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -41890,7 +41648,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="RM-M9-ORG-22" available="true" group_id="810000070">
+<offer id="RM-M9-ORG-22" available="true" group_id="810000068">
     <url>https://fandr.prom.ua/p3277385159-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -41967,7 +41725,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="3277385163" available="true" group_id="810000065">
+<offer id="3277385163" available="true" group_id="810000068">
     <url>https://fandr.prom.ua/p3277385163-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -41978,7 +41736,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="RM-M9-WHT-24" available="true" group_id="810000065">
+<offer id="RM-M9-WHT-24" available="true" group_id="810000068">
     <url>https://fandr.prom.ua/p3277385163-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -41989,7 +41747,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="3277385164" available="true" group_id="810000065">
+<offer id="3277385164" available="true" group_id="810000068">
     <url>https://fandr.prom.ua/p3277385164-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -42000,7 +41758,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="RM-M9-WHT-28" available="true" group_id="810000065">
+<offer id="RM-M9-WHT-28" available="true" group_id="810000068">
     <url>https://fandr.prom.ua/p3277385164-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -42008,94 +41766,6 @@
     <picture>https://images.prom.ua/7895941941_detskaya-futbolnaya-forma.jpg</picture>
     <name>Детская футбольная форма Реал Мадрид (Real Madrid) Мбаппе №9 (Mbappé 9), белая, комплект 3 в 1 (футболка + шор</name>
     <name_ua>Дитяча форма Реал Мадрид Мбаппе №9, біла, 3 в 1, 28 (150-160 см)</name_ua>
-    <vendor>FRE</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
-  </offer>
-<offer id="3277385165" available="true" group_id="810000069">
-    <url>https://fandr.prom.ua/p3277385165-detskaya-futbolnaya-forma.html</url>
-    <price>650</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158819392</categoryId>
-    <picture>https://images.prom.ua/7895941973_detskaya-futbolnaya-forma.jpg</picture>
-    <name>Детская футбольная форма Манчестер Сити (Manchester City) Холанд №9 (Haaland 9), светло-серая, комплект 2 в 1</name>
-    <name_ua>Дитяча форма Манчестер Сіті Голанд №9, світло-сіра, 2 в 1, 20 (110-120 см)</name_ua>
-    <vendor>FRE</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
-  </offer>
-<offer id="MC-H9-GRY-20" available="true" group_id="810000069">
-    <url>https://fandr.prom.ua/p3277385165-detskaya-futbolnaya-forma.html</url>
-    <price>650</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158819392</categoryId>
-    <picture>https://images.prom.ua/7895941973_detskaya-futbolnaya-forma.jpg</picture>
-    <name>Детская футбольная форма Манчестер Сити (Manchester City) Холанд №9 (Haaland 9), светло-серая, комплект 2 в 1</name>
-    <name_ua>Дитяча форма Манчестер Сіті Голанд №9, світло-сіра, 2 в 1, 20 (110-120 см)</name_ua>
-    <vendor>FRE</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
-  </offer>
-<offer id="3277385166" available="true" group_id="810000067">
-    <url>https://fandr.prom.ua/p3277385166-detskaya-futbolnaya-forma.html</url>
-    <price>650</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158819392</categoryId>
-    <picture>https://images.prom.ua/7895941957_detskaya-futbolnaya-forma.jpg</picture>
-    <name>Детская футбольная форма Реал Мадрид (Real Madrid) Винисиус Жуниор №7 (Vini Jr. 7), оранжевая, комплект 2 в 1</name>
-    <name_ua>Дитяча форма Реал Мадрид Вінісіус Жуніор №7, помаранчева, 2 в 1, 20 (110-120 см)</name_ua>
-    <vendor>FRE</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
-  </offer>
-<offer id="RM-V7-ORG-20" available="true" group_id="810000067">
-    <url>https://fandr.prom.ua/p3277385166-detskaya-futbolnaya-forma.html</url>
-    <price>650</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158819392</categoryId>
-    <picture>https://images.prom.ua/7895941957_detskaya-futbolnaya-forma.jpg</picture>
-    <name>Детская футбольная форма Реал Мадрид (Real Madrid) Винисиус Жуниор №7 (Vini Jr. 7), оранжевая, комплект 2 в 1</name>
-    <name_ua>Дитяча форма Реал Мадрид Вінісіус Жуніор №7, помаранчева, 2 в 1, 20 (110-120 см)</name_ua>
-    <vendor>FRE</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
-  </offer>
-<offer id="3277385167" available="true" group_id="810000079">
-    <url>https://fandr.prom.ua/p3277385167-detskaya-futbolnaya-forma.html</url>
-    <price>650</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158819392</categoryId>
-    <picture>https://images.prom.ua/7895943651_detskaya-futbolnaya-forma.jpg</picture>
-    <name>Детская футбольная форма Манчестер Сити (Manchester City) Холанд №9 (Haaland 9), бордовая, комплект 2 в 1 (фут</name>
-    <name_ua>Дитяча форма Манчестер Сіті Голанд №9, бордова, 2 в 1, 24 (130-140 см)</name_ua>
-    <vendor>FRE</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
-  </offer>
-<offer id="MC-H9-BRD-24" available="true" group_id="810000079">
-    <url>https://fandr.prom.ua/p3277385167-detskaya-futbolnaya-forma.html</url>
-    <price>650</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158819392</categoryId>
-    <picture>https://images.prom.ua/7895943651_detskaya-futbolnaya-forma.jpg</picture>
-    <name>Детская футбольная форма Манчестер Сити (Manchester City) Холанд №9 (Haaland 9), бордовая, комплект 2 в 1 (фут</name>
-    <name_ua>Дитяча форма Манчестер Сіті Голанд №9, бордова, 2 в 1, 24 (130-140 см)</name_ua>
-    <vendor>FRE</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
-  </offer>
-<offer id="3277385168" available="true" group_id="810000080">
-    <url>https://fandr.prom.ua/p3277385168-detskaya-futbolnaya-forma.html</url>
-    <price>650</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158819392</categoryId>
-    <picture>https://images.prom.ua/7895943659_detskaya-futbolnaya-forma.jpg</picture>
-    <name>Детская футбольная форма Реал Мадрид (Real Madrid) Винисиус Жуниор №7 (Vini Jr. 7), белая, комплект 3 в 1 (фут</name>
-    <name_ua>Дитяча форма Реал Мадрид Вінісіус Жуніор №7, біла, 3 в 1, 28 (150-160 см)</name_ua>
-    <vendor>FRE</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
-  </offer>
-<offer id="RM-V7-WHT-28" available="true" group_id="810000080">
-    <url>https://fandr.prom.ua/p3277385168-detskaya-futbolnaya-forma.html</url>
-    <price>650</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158819392</categoryId>
-    <picture>https://images.prom.ua/7895943659_detskaya-futbolnaya-forma.jpg</picture>
-    <name>Детская футбольная форма Реал Мадрид (Real Madrid) Винисиус Жуниор №7 (Vini Jr. 7), белая, комплект 3 в 1 (фут</name>
-    <name_ua>Дитяча форма Реал Мадрид Вінісіус Жуніор №7, біла, 3 в 1, 28 (150-160 см)</name_ua>
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
@@ -42121,7 +41791,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="3277385170" available="true" group_id="810000074">
+<offer id="3277385170" available="true" group_id="810000077">
     <url>https://fandr.prom.ua/p3277385170-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -42132,7 +41802,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="RM-B5-ORG-24" available="true" group_id="810000074">
+<offer id="RM-B5-ORG-24" available="true" group_id="810000077">
     <url>https://fandr.prom.ua/p3277385170-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -42165,7 +41835,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="3277385172" available="true" group_id="810000073">
+<offer id="3277385172" available="true" group_id="810000078">
     <url>https://fandr.prom.ua/p3277385172-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -42176,7 +41846,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="IM-M10-BLK-24" available="true" group_id="810000073">
+<offer id="IM-M10-BLK-24" available="true" group_id="810000078">
     <url>https://fandr.prom.ua/p3277385172-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -42209,7 +41879,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="3277385174" available="true" group_id="810000073">
+<offer id="3277385174" available="true" group_id="810000078">
     <url>https://fandr.prom.ua/p3277385174-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -42220,7 +41890,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="IM-M10-BLK-26" available="true" group_id="810000073">
+<offer id="IM-M10-BLK-26" available="true" group_id="810000078">
     <url>https://fandr.prom.ua/p3277385174-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -42253,29 +41923,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="3277385176" available="true" group_id="810000079">
-    <url>https://fandr.prom.ua/p3277385176-detskaya-futbolnaya-forma.html</url>
-    <price>650</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158819392</categoryId>
-    <picture>https://images.prom.ua/7895943651_detskaya-futbolnaya-forma.jpg</picture>
-    <name>Детская футбольная форма Манчестер Сити (Manchester City) Холанд №9 (Haaland 9), бордовая, комплект 2 в 1 (фут</name>
-    <name_ua>Дитяча форма Манчестер Сіті Голанд №9, бордова, 2 в 1, 26 (140-150 см)</name_ua>
-    <vendor>FRE</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
-  </offer>
-<offer id="MC-H9-BRD-26" available="true" group_id="810000079">
-    <url>https://fandr.prom.ua/p3277385176-detskaya-futbolnaya-forma.html</url>
-    <price>650</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158819392</categoryId>
-    <picture>https://images.prom.ua/7895943651_detskaya-futbolnaya-forma.jpg</picture>
-    <name>Детская футбольная форма Манчестер Сити (Manchester City) Холанд №9 (Haaland 9), бордовая, комплект 2 в 1 (фут</name>
-    <name_ua>Дитяча форма Манчестер Сіті Голанд №9, бордова, 2 в 1, 26 (140-150 см)</name_ua>
-    <vendor>FRE</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
-  </offer>
-<offer id="3277385177" available="true" group_id="810000073">
+<offer id="3277385177" available="true" group_id="810000078">
     <url>https://fandr.prom.ua/p3277385177-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -42286,7 +41934,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="IM-M10-BLK-22" available="true" group_id="810000073">
+<offer id="IM-M10-BLK-22" available="true" group_id="810000078">
     <url>https://fandr.prom.ua/p3277385177-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -42294,28 +41942,6 @@
     <picture>https://images.prom.ua/7895942670_detskaya-futbolnaya-forma.jpg</picture>
     <name>Детская футбольная форма Интер Майами (Inter Miami) Месси №10 (Messi 10), черно-розовая, комплект 2 в 1 (футбо</name>
     <name_ua>Дитяча форма Інтер Маямі Мессі №10, чорно-рожева, 2 в 1, 22 (120-130 см)</name_ua>
-    <vendor>FRE</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
-  </offer>
-<offer id="3277385178" available="true" group_id="810000079">
-    <url>https://fandr.prom.ua/p3277385178-detskaya-futbolnaya-forma.html</url>
-    <price>650</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158819392</categoryId>
-    <picture>https://images.prom.ua/7895943651_detskaya-futbolnaya-forma.jpg</picture>
-    <name>Детская футбольная форма Манчестер Сити (Manchester City) Холанд №9 (Haaland 9), бордовая, комплект 2 в 1 (фут</name>
-    <name_ua>Дитяча форма Манчестер Сіті Голанд №9, бордова, 2 в 1, 22 (120-130 см)</name_ua>
-    <vendor>FRE</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
-  </offer>
-<offer id="MC-H9-BRD-22" available="true" group_id="810000079">
-    <url>https://fandr.prom.ua/p3277385178-detskaya-futbolnaya-forma.html</url>
-    <price>650</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158819392</categoryId>
-    <picture>https://images.prom.ua/7895943651_detskaya-futbolnaya-forma.jpg</picture>
-    <name>Детская футбольная форма Манчестер Сити (Manchester City) Холанд №9 (Haaland 9), бордовая, комплект 2 в 1 (фут</name>
-    <name_ua>Дитяча форма Манчестер Сіті Голанд №9, бордова, 2 в 1, 22 (120-130 см)</name_ua>
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
@@ -42341,7 +41967,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="3277385180" available="true" group_id="810000082">
+<offer id="3277385180" available="true" group_id="810000071">
     <url>https://fandr.prom.ua/p3277385180-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -42352,7 +41978,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="AN-R7-NVY-26" available="true" group_id="810000082">
+<offer id="AN-R7-NVY-26" available="true" group_id="810000071">
     <url>https://fandr.prom.ua/p3277385180-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -42360,50 +41986,6 @@
     <picture>https://images.prom.ua/7895944042_detskaya-futbolnaya-forma.jpg</picture>
     <name>Детская футбольная форма Аль-Наср (Al-Nassr) Роналду №7 (Ronaldo 7), темно-синяя с желтым, комплект 2 в 1 (фут</name>
     <name_ua>Дитяча форма Аль-Наср Роналду №7, темно-синя з жовтим, 2 в 1, 26 (140-150 см)</name_ua>
-    <vendor>FRE</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
-  </offer>
-<offer id="3277385181" available="true" group_id="810000079">
-    <url>https://fandr.prom.ua/p3277385181-detskaya-futbolnaya-forma.html</url>
-    <price>650</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158819392</categoryId>
-    <picture>https://images.prom.ua/7895943651_detskaya-futbolnaya-forma.jpg</picture>
-    <name>Детская футбольная форма Манчестер Сити (Manchester City) Холанд №9 (Haaland 9), бордовая, комплект 2 в 1 (фут</name>
-    <name_ua>Дитяча форма Манчестер Сіті Голанд №9, бордова, 2 в 1, 20 (110-120 см)</name_ua>
-    <vendor>FRE</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
-  </offer>
-<offer id="MC-H9-BRD-20" available="true" group_id="810000079">
-    <url>https://fandr.prom.ua/p3277385181-detskaya-futbolnaya-forma.html</url>
-    <price>650</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158819392</categoryId>
-    <picture>https://images.prom.ua/7895943651_detskaya-futbolnaya-forma.jpg</picture>
-    <name>Детская футбольная форма Манчестер Сити (Manchester City) Холанд №9 (Haaland 9), бордовая, комплект 2 в 1 (фут</name>
-    <name_ua>Дитяча форма Манчестер Сіті Голанд №9, бордова, 2 в 1, 20 (110-120 см)</name_ua>
-    <vendor>FRE</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
-  </offer>
-<offer id="3277385182" available="true" group_id="810000080">
-    <url>https://fandr.prom.ua/p3277385182-detskaya-futbolnaya-forma.html</url>
-    <price>650</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158819392</categoryId>
-    <picture>https://images.prom.ua/7895943659_detskaya-futbolnaya-forma.jpg</picture>
-    <name>Детская футбольная форма Реал Мадрид (Real Madrid) Винисиус Жуниор №7 (Vini Jr. 7), белая, комплект 3 в 1 (фут</name>
-    <name_ua>Дитяча форма Реал Мадрид Вінісіус Жуніор №7, біла, 3 в 1, 24 (130-140 см)</name_ua>
-    <vendor>FRE</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
-  </offer>
-<offer id="RM-V7-WHT-24" available="true" group_id="810000080">
-    <url>https://fandr.prom.ua/p3277385182-detskaya-futbolnaya-forma.html</url>
-    <price>650</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158819392</categoryId>
-    <picture>https://images.prom.ua/7895943659_detskaya-futbolnaya-forma.jpg</picture>
-    <name>Детская футбольная форма Реал Мадрид (Real Madrid) Винисиус Жуниор №7 (Vini Jr. 7), белая, комплект 3 в 1 (фут</name>
-    <name_ua>Дитяча форма Реал Мадрид Вінісіус Жуніор №7, біла, 3 в 1, 24 (130-140 см)</name_ua>
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
@@ -42429,28 +42011,6 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="3277385184" available="true" group_id="810000080">
-    <url>https://fandr.prom.ua/p3277385184-detskaya-futbolnaya-forma.html</url>
-    <price>650</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158819392</categoryId>
-    <picture>https://images.prom.ua/7895943659_detskaya-futbolnaya-forma.jpg</picture>
-    <name>Детская футбольная форма Реал Мадрид (Real Madrid) Винисиус Жуниор №7 (Vini Jr. 7), белая, комплект 3 в 1 (фут</name>
-    <name_ua>Дитяча форма Реал Мадрид Вінісіус Жуніор №7, біла, 3 в 1, 26 (140-150 см)</name_ua>
-    <vendor>FRE</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
-  </offer>
-<offer id="RM-V7-WHT-26" available="true" group_id="810000080">
-    <url>https://fandr.prom.ua/p3277385184-detskaya-futbolnaya-forma.html</url>
-    <price>650</price>
-    <currencyId>UAH</currencyId>
-    <categoryId>158819392</categoryId>
-    <picture>https://images.prom.ua/7895943659_detskaya-futbolnaya-forma.jpg</picture>
-    <name>Детская футбольная форма Реал Мадрид (Real Madrid) Винисиус Жуниор №7 (Vini Jr. 7), белая, комплект 3 в 1 (фут</name>
-    <name_ua>Дитяча форма Реал Мадрид Вінісіус Жуніор №7, біла, 3 в 1, 26 (140-150 см)</name_ua>
-    <vendor>FRE</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
-  </offer>
 <offer id="3277385185" available="true" group_id="810000084">
     <url>https://fandr.prom.ua/p3277385185-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
@@ -42473,7 +42033,183 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="3277385186" available="true" group_id="810000080">
+<offer id="3277385129" available="true" group_id="810000084">
+    <url>https://fandr.prom.ua/p3277385129-detskaya-futbolnaya-forma.html</url>
+    <price>650</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158819392</categoryId>
+    <picture>https://images.prom.ua/7895941957_detskaya-futbolnaya-forma.jpg</picture>
+    <name>Детская футбольная форма Реал Мадрид (Real Madrid) Винисиус Жуниор №7 (Vini Jr. 7), оранжевая, комплект 2 в 1</name>
+    <name_ua>Дитяча форма Реал Мадрид Вінісіус Жуніор №7, помаранчева, 2 в 1, 26 (140-150 см)</name_ua>
+    <vendor>FRE</vendor>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="RM-V7-ORG-26" available="true" group_id="810000084">
+    <url>https://fandr.prom.ua/p3277385129-detskaya-futbolnaya-forma.html</url>
+    <price>650</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158819392</categoryId>
+    <picture>https://images.prom.ua/7895941957_detskaya-futbolnaya-forma.jpg</picture>
+    <name>Детская футбольная форма Реал Мадрид (Real Madrid) Винисиус Жуниор №7 (Vini Jr. 7), оранжевая, комплект 2 в 1</name>
+    <name_ua>Дитяча форма Реал Мадрид Вінісіус Жуніор №7, помаранчева, 2 в 1, 26 (140-150 см)</name_ua>
+    <vendor>FRE</vendor>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="3277385137" available="true" group_id="810000084">
+    <url>https://fandr.prom.ua/p3277385137-detskaya-futbolnaya-forma.html</url>
+    <price>650</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158819392</categoryId>
+    <picture>https://images.prom.ua/7895941957_detskaya-futbolnaya-forma.jpg</picture>
+    <name>Детская футбольная форма Реал Мадрид (Real Madrid) Винисиус Жуниор №7 (Vini Jr. 7), оранжевая, комплект 2 в 1</name>
+    <name_ua>Дитяча форма Реал Мадрид Вінісіус Жуніор №7, помаранчева, 2 в 1, 28 (150-160 см)</name_ua>
+    <vendor>FRE</vendor>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="RM-V7-ORG-28" available="true" group_id="810000084">
+    <url>https://fandr.prom.ua/p3277385137-detskaya-futbolnaya-forma.html</url>
+    <price>650</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158819392</categoryId>
+    <picture>https://images.prom.ua/7895941957_detskaya-futbolnaya-forma.jpg</picture>
+    <name>Детская футбольная форма Реал Мадрид (Real Madrid) Винисиус Жуниор №7 (Vini Jr. 7), оранжевая, комплект 2 в 1</name>
+    <name_ua>Дитяча форма Реал Мадрид Вінісіус Жуніор №7, помаранчева, 2 в 1, 28 (150-160 см)</name_ua>
+    <vendor>FRE</vendor>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="3277385147" available="true" group_id="810000084">
+    <url>https://fandr.prom.ua/p3277385147-detskaya-futbolnaya-forma.html</url>
+    <price>650</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158819392</categoryId>
+    <picture>https://images.prom.ua/7895941957_detskaya-futbolnaya-forma.jpg</picture>
+    <name>Детская футбольная форма Реал Мадрид (Real Madrid) Винисиус Жуниор №7 (Vini Jr. 7), оранжевая, комплект 2 в 1</name>
+    <name_ua>Дитяча форма Реал Мадрид Вінісіус Жуніор №7, помаранчева, 2 в 1, 24 (130-140 см)</name_ua>
+    <vendor>FRE</vendor>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="RM-V7-ORG-24" available="true" group_id="810000084">
+    <url>https://fandr.prom.ua/p3277385147-detskaya-futbolnaya-forma.html</url>
+    <price>650</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158819392</categoryId>
+    <picture>https://images.prom.ua/7895941957_detskaya-futbolnaya-forma.jpg</picture>
+    <name>Детская футбольная форма Реал Мадрид (Real Madrid) Винисиус Жуниор №7 (Vini Jr. 7), оранжевая, комплект 2 в 1</name>
+    <name_ua>Дитяча форма Реал Мадрид Вінісіус Жуніор №7, помаранчева, 2 в 1, 24 (130-140 см)</name_ua>
+    <vendor>FRE</vendor>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="3277385158" available="true" group_id="810000084">
+    <url>https://fandr.prom.ua/p3277385158-detskaya-futbolnaya-forma.html</url>
+    <price>650</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158819392</categoryId>
+    <picture>https://images.prom.ua/7895941957_detskaya-futbolnaya-forma.jpg</picture>
+    <name>Детская футбольная форма Реал Мадрид (Real Madrid) Винисиус Жуниор №7 (Vini Jr. 7), оранжевая, комплект 2 в 1</name>
+    <name_ua>Дитяча форма Реал Мадрид Вінісіус Жуніор №7, помаранчева, 2 в 1, 22 (120-130 см)</name_ua>
+    <vendor>FRE</vendor>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="RM-V7-ORG-22" available="true" group_id="810000084">
+    <url>https://fandr.prom.ua/p3277385158-detskaya-futbolnaya-forma.html</url>
+    <price>650</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158819392</categoryId>
+    <picture>https://images.prom.ua/7895941957_detskaya-futbolnaya-forma.jpg</picture>
+    <name>Детская футбольная форма Реал Мадрид (Real Madrid) Винисиус Жуниор №7 (Vini Jr. 7), оранжевая, комплект 2 в 1</name>
+    <name_ua>Дитяча форма Реал Мадрид Вінісіус Жуніор №7, помаранчева, 2 в 1, 22 (120-130 см)</name_ua>
+    <vendor>FRE</vendor>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="3277385166" available="true" group_id="810000084">
+    <url>https://fandr.prom.ua/p3277385166-detskaya-futbolnaya-forma.html</url>
+    <price>650</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158819392</categoryId>
+    <picture>https://images.prom.ua/7895941957_detskaya-futbolnaya-forma.jpg</picture>
+    <name>Детская футбольная форма Реал Мадрид (Real Madrid) Винисиус Жуниор №7 (Vini Jr. 7), оранжевая, комплект 2 в 1</name>
+    <name_ua>Дитяча форма Реал Мадрид Вінісіус Жуніор №7, помаранчева, 2 в 1, 20 (110-120 см)</name_ua>
+    <vendor>FRE</vendor>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="RM-V7-ORG-20" available="true" group_id="810000084">
+    <url>https://fandr.prom.ua/p3277385166-detskaya-futbolnaya-forma.html</url>
+    <price>650</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158819392</categoryId>
+    <picture>https://images.prom.ua/7895941957_detskaya-futbolnaya-forma.jpg</picture>
+    <name>Детская футбольная форма Реал Мадрид (Real Madrid) Винисиус Жуниор №7 (Vini Jr. 7), оранжевая, комплект 2 в 1</name>
+    <name_ua>Дитяча форма Реал Мадрид Вінісіус Жуніор №7, помаранчева, 2 в 1, 20 (110-120 см)</name_ua>
+    <vendor>FRE</vendor>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="3277385168" available="true" group_id="810000084">
+    <url>https://fandr.prom.ua/p3277385168-detskaya-futbolnaya-forma.html</url>
+    <price>650</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158819392</categoryId>
+    <picture>https://images.prom.ua/7895943659_detskaya-futbolnaya-forma.jpg</picture>
+    <name>Детская футбольная форма Реал Мадрид (Real Madrid) Винисиус Жуниор №7 (Vini Jr. 7), белая, комплект 3 в 1 (фут</name>
+    <name_ua>Дитяча форма Реал Мадрид Вінісіус Жуніор №7, біла, 3 в 1, 28 (150-160 см)</name_ua>
+    <vendor>FRE</vendor>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="RM-V7-WHT-28" available="true" group_id="810000084">
+    <url>https://fandr.prom.ua/p3277385168-detskaya-futbolnaya-forma.html</url>
+    <price>650</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158819392</categoryId>
+    <picture>https://images.prom.ua/7895943659_detskaya-futbolnaya-forma.jpg</picture>
+    <name>Детская футбольная форма Реал Мадрид (Real Madrid) Винисиус Жуниор №7 (Vini Jr. 7), белая, комплект 3 в 1 (фут</name>
+    <name_ua>Дитяча форма Реал Мадрид Вінісіус Жуніор №7, біла, 3 в 1, 28 (150-160 см)</name_ua>
+    <vendor>FRE</vendor>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="3277385182" available="true" group_id="810000084">
+    <url>https://fandr.prom.ua/p3277385182-detskaya-futbolnaya-forma.html</url>
+    <price>650</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158819392</categoryId>
+    <picture>https://images.prom.ua/7895943659_detskaya-futbolnaya-forma.jpg</picture>
+    <name>Детская футбольная форма Реал Мадрид (Real Madrid) Винисиус Жуниор №7 (Vini Jr. 7), белая, комплект 3 в 1 (фут</name>
+    <name_ua>Дитяча форма Реал Мадрид Вінісіус Жуніор №7, біла, 3 в 1, 24 (130-140 см)</name_ua>
+    <vendor>FRE</vendor>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="RM-V7-WHT-24" available="true" group_id="810000084">
+    <url>https://fandr.prom.ua/p3277385182-detskaya-futbolnaya-forma.html</url>
+    <price>650</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158819392</categoryId>
+    <picture>https://images.prom.ua/7895943659_detskaya-futbolnaya-forma.jpg</picture>
+    <name>Детская футбольная форма Реал Мадрид (Real Madrid) Винисиус Жуниор №7 (Vini Jr. 7), белая, комплект 3 в 1 (фут</name>
+    <name_ua>Дитяча форма Реал Мадрид Вінісіус Жуніор №7, біла, 3 в 1, 24 (130-140 см)</name_ua>
+    <vendor>FRE</vendor>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="3277385184" available="true" group_id="810000084">
+    <url>https://fandr.prom.ua/p3277385184-detskaya-futbolnaya-forma.html</url>
+    <price>650</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158819392</categoryId>
+    <picture>https://images.prom.ua/7895943659_detskaya-futbolnaya-forma.jpg</picture>
+    <name>Детская футбольная форма Реал Мадрид (Real Madrid) Винисиус Жуниор №7 (Vini Jr. 7), белая, комплект 3 в 1 (фут</name>
+    <name_ua>Дитяча форма Реал Мадрид Вінісіус Жуніор №7, біла, 3 в 1, 26 (140-150 см)</name_ua>
+    <vendor>FRE</vendor>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="RM-V7-WHT-26" available="true" group_id="810000084">
+    <url>https://fandr.prom.ua/p3277385184-detskaya-futbolnaya-forma.html</url>
+    <price>650</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158819392</categoryId>
+    <picture>https://images.prom.ua/7895943659_detskaya-futbolnaya-forma.jpg</picture>
+    <name>Детская футбольная форма Реал Мадрид (Real Madrid) Винисиус Жуниор №7 (Vini Jr. 7), белая, комплект 3 в 1 (фут</name>
+    <name_ua>Дитяча форма Реал Мадрид Вінісіус Жуніор №7, біла, 3 в 1, 26 (140-150 см)</name_ua>
+    <vendor>FRE</vendor>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="3277385186" available="true" group_id="810000084">
     <url>https://fandr.prom.ua/p3277385186-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -42484,7 +42220,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="RM-V7-WHT-22" available="true" group_id="810000080">
+<offer id="RM-V7-WHT-22" available="true" group_id="810000084">
     <url>https://fandr.prom.ua/p3277385186-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -42517,7 +42253,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="3277385188" available="true" group_id="810000082">
+<offer id="3277385188" available="true" group_id="810000071">
     <url>https://fandr.prom.ua/p3277385188-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -42528,7 +42264,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="AN-R7-NVY-28" available="true" group_id="810000082">
+<offer id="AN-R7-NVY-28" available="true" group_id="810000071">
     <url>https://fandr.prom.ua/p3277385188-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -42583,6 +42319,270 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
+<offer id="3277385128" available="false" group_id="810000085">
+    <url>https://fandr.prom.ua/p3277385128-detskaya-futbolnaya-forma.html</url>
+    <price>650</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158819392</categoryId>
+    <picture>https://images.prom.ua/7895941949_detskaya-futbolnaya-forma.jpg</picture>
+    <name>Детская футбольная форма Манчестер Сити (Manchester City) Холанд №9 (Haaland 9), голубая с белыми шортами (016</name>
+    <name_ua>Дитяча форма Манчестер Сіті Голанд №9, блакитна з білими шортами, 2 в 1, 22 (120-130 см)</name_ua>
+    <vendor>FRE</vendor>
+    <quantity_in_stock>0</quantity_in_stock>
+  </offer>
+<offer id="MC-H9-BLU-22" available="false" group_id="810000085">
+    <url>https://fandr.prom.ua/p3277385128-detskaya-futbolnaya-forma.html</url>
+    <price>650</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158819392</categoryId>
+    <picture>https://images.prom.ua/7895941949_detskaya-futbolnaya-forma.jpg</picture>
+    <name>Детская футбольная форма Манчестер Сити (Manchester City) Холанд №9 (Haaland 9), голубая с белыми шортами (016</name>
+    <name_ua>Дитяча форма Манчестер Сіті Голанд №9, блакитна з білими шортами, 2 в 1, 22 (120-130 см)</name_ua>
+    <vendor>FRE</vendor>
+    <quantity_in_stock>0</quantity_in_stock>
+  </offer>
+<offer id="3277385131" available="true" group_id="810000085">
+    <url>https://fandr.prom.ua/p3277385131-detskaya-futbolnaya-forma.html</url>
+    <price>650</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158819392</categoryId>
+    <picture>https://images.prom.ua/7895941973_detskaya-futbolnaya-forma.jpg</picture>
+    <name>Детская футбольная форма Манчестер Сити (Manchester City) Холанд №9 (Haaland 9), светло-серая, комплект 2 в 1</name>
+    <name_ua>Дитяча форма Манчестер Сіті Голанд №9, світло-сіра, 2 в 1, 26 (140-150 см)</name_ua>
+    <vendor>FRE</vendor>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="MC-H9-GRY-26" available="true" group_id="810000085">
+    <url>https://fandr.prom.ua/p3277385131-detskaya-futbolnaya-forma.html</url>
+    <price>650</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158819392</categoryId>
+    <picture>https://images.prom.ua/7895941973_detskaya-futbolnaya-forma.jpg</picture>
+    <name>Детская футбольная форма Манчестер Сити (Manchester City) Холанд №9 (Haaland 9), светло-серая, комплект 2 в 1</name>
+    <name_ua>Дитяча форма Манчестер Сіті Голанд №9, світло-сіра, 2 в 1, 26 (140-150 см)</name_ua>
+    <vendor>FRE</vendor>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="3277385135" available="true" group_id="810000085">
+    <url>https://fandr.prom.ua/p3277385135-detskaya-futbolnaya-forma.html</url>
+    <price>650</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158819392</categoryId>
+    <picture>https://images.prom.ua/7895941973_detskaya-futbolnaya-forma.jpg</picture>
+    <name>Детская футбольная форма Манчестер Сити (Manchester City) Холанд №9 (Haaland 9), светло-серая, комплект 2 в 1</name>
+    <name_ua>Дитяча форма Манчестер Сіті Голанд №9, світло-сіра, 2 в 1, 28 (150-160 см)</name_ua>
+    <vendor>FRE</vendor>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="MC-H9-GRY-28" available="true" group_id="810000085">
+    <url>https://fandr.prom.ua/p3277385135-detskaya-futbolnaya-forma.html</url>
+    <price>650</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158819392</categoryId>
+    <picture>https://images.prom.ua/7895941973_detskaya-futbolnaya-forma.jpg</picture>
+    <name>Детская футбольная форма Манчестер Сити (Manchester City) Холанд №9 (Haaland 9), светло-серая, комплект 2 в 1</name>
+    <name_ua>Дитяча форма Манчестер Сіті Голанд №9, світло-сіра, 2 в 1, 28 (150-160 см)</name_ua>
+    <vendor>FRE</vendor>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="3277385144" available="true" group_id="810000085">
+    <url>https://fandr.prom.ua/p3277385144-detskaya-futbolnaya-forma.html</url>
+    <price>650</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158819392</categoryId>
+    <picture>https://images.prom.ua/7895941973_detskaya-futbolnaya-forma.jpg</picture>
+    <name>Детская футбольная форма Манчестер Сити (Manchester City) Холанд №9 (Haaland 9), светло-серая, комплект 2 в 1</name>
+    <name_ua>Дитяча форма Манчестер Сіті Голанд №9, світло-сіра, 2 в 1, 22 (120-130 см)</name_ua>
+    <vendor>FRE</vendor>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="MC-H9-GRY-22" available="true" group_id="810000085">
+    <url>https://fandr.prom.ua/p3277385144-detskaya-futbolnaya-forma.html</url>
+    <price>650</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158819392</categoryId>
+    <picture>https://images.prom.ua/7895941973_detskaya-futbolnaya-forma.jpg</picture>
+    <name>Детская футбольная форма Манчестер Сити (Manchester City) Холанд №9 (Haaland 9), светло-серая, комплект 2 в 1</name>
+    <name_ua>Дитяча форма Манчестер Сіті Голанд №9, світло-сіра, 2 в 1, 22 (120-130 см)</name_ua>
+    <vendor>FRE</vendor>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="3277385145" available="true" group_id="810000085">
+    <url>https://fandr.prom.ua/p3277385145-detskaya-futbolnaya-forma.html</url>
+    <price>650</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158819392</categoryId>
+    <picture>https://images.prom.ua/7895941949_detskaya-futbolnaya-forma.jpg</picture>
+    <name>Детская футбольная форма Манчестер Сити (Manchester City) Холанд №9 (Haaland 9), голубая с белыми шортами (016</name>
+    <name_ua>Дитяча форма Манчестер Сіті Голанд №9, блакитна з білими шортами, 2 в 1, 24 (130-140 см)</name_ua>
+    <vendor>FRE</vendor>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="MC-H9-BLU-24" available="true" group_id="810000085">
+    <url>https://fandr.prom.ua/p3277385145-detskaya-futbolnaya-forma.html</url>
+    <price>650</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158819392</categoryId>
+    <picture>https://images.prom.ua/7895941949_detskaya-futbolnaya-forma.jpg</picture>
+    <name>Детская футбольная форма Манчестер Сити (Manchester City) Холанд №9 (Haaland 9), голубая с белыми шортами (016</name>
+    <name_ua>Дитяча форма Манчестер Сіті Голанд №9, блакитна з білими шортами, 2 в 1, 24 (130-140 см)</name_ua>
+    <vendor>FRE</vendor>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="3277385152" available="true" group_id="810000085">
+    <url>https://fandr.prom.ua/p3277385152-detskaya-futbolnaya-forma.html</url>
+    <price>650</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158819392</categoryId>
+    <picture>https://images.prom.ua/7895941949_detskaya-futbolnaya-forma.jpg</picture>
+    <name>Детская футбольная форма Манчестер Сити (Manchester City) Холанд №9 (Haaland 9), голубая с белыми шортами (016</name>
+    <name_ua>Дитяча форма Манчестер Сіті Голанд №9, блакитна з білими шортами, 2 в 1, 26 (140-150 см)</name_ua>
+    <vendor>FRE</vendor>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="MC-H9-BLU-26" available="true" group_id="810000085">
+    <url>https://fandr.prom.ua/p3277385152-detskaya-futbolnaya-forma.html</url>
+    <price>650</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158819392</categoryId>
+    <picture>https://images.prom.ua/7895941949_detskaya-futbolnaya-forma.jpg</picture>
+    <name>Детская футбольная форма Манчестер Сити (Manchester City) Холанд №9 (Haaland 9), голубая с белыми шортами (016</name>
+    <name_ua>Дитяча форма Манчестер Сіті Голанд №9, блакитна з білими шортами, 2 в 1, 26 (140-150 см)</name_ua>
+    <vendor>FRE</vendor>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="3277385154" available="true" group_id="810000085">
+    <url>https://fandr.prom.ua/p3277385154-detskaya-futbolnaya-forma.html</url>
+    <price>650</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158819392</categoryId>
+    <picture>https://images.prom.ua/7895941973_detskaya-futbolnaya-forma.jpg</picture>
+    <name>Детская футбольная форма Манчестер Сити (Manchester City) Холанд №9 (Haaland 9), светло-серая, комплект 2 в 1</name>
+    <name_ua>Дитяча форма Манчестер Сіті Голанд №9, світло-сіра, 2 в 1, 24 (130-140 см)</name_ua>
+    <vendor>FRE</vendor>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="MC-H9-GRY-24" available="true" group_id="810000085">
+    <url>https://fandr.prom.ua/p3277385154-detskaya-futbolnaya-forma.html</url>
+    <price>650</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158819392</categoryId>
+    <picture>https://images.prom.ua/7895941973_detskaya-futbolnaya-forma.jpg</picture>
+    <name>Детская футбольная форма Манчестер Сити (Manchester City) Холанд №9 (Haaland 9), светло-серая, комплект 2 в 1</name>
+    <name_ua>Дитяча форма Манчестер Сіті Голанд №9, світло-сіра, 2 в 1, 24 (130-140 см)</name_ua>
+    <vendor>FRE</vendor>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="3277385165" available="true" group_id="810000085">
+    <url>https://fandr.prom.ua/p3277385165-detskaya-futbolnaya-forma.html</url>
+    <price>650</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158819392</categoryId>
+    <picture>https://images.prom.ua/7895941973_detskaya-futbolnaya-forma.jpg</picture>
+    <name>Детская футбольная форма Манчестер Сити (Manchester City) Холанд №9 (Haaland 9), светло-серая, комплект 2 в 1</name>
+    <name_ua>Дитяча форма Манчестер Сіті Голанд №9, світло-сіра, 2 в 1, 20 (110-120 см)</name_ua>
+    <vendor>FRE</vendor>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="MC-H9-GRY-20" available="true" group_id="810000085">
+    <url>https://fandr.prom.ua/p3277385165-detskaya-futbolnaya-forma.html</url>
+    <price>650</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158819392</categoryId>
+    <picture>https://images.prom.ua/7895941973_detskaya-futbolnaya-forma.jpg</picture>
+    <name>Детская футбольная форма Манчестер Сити (Manchester City) Холанд №9 (Haaland 9), светло-серая, комплект 2 в 1</name>
+    <name_ua>Дитяча форма Манчестер Сіті Голанд №9, світло-сіра, 2 в 1, 20 (110-120 см)</name_ua>
+    <vendor>FRE</vendor>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="3277385167" available="true" group_id="810000085">
+    <url>https://fandr.prom.ua/p3277385167-detskaya-futbolnaya-forma.html</url>
+    <price>650</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158819392</categoryId>
+    <picture>https://images.prom.ua/7895943651_detskaya-futbolnaya-forma.jpg</picture>
+    <name>Детская футбольная форма Манчестер Сити (Manchester City) Холанд №9 (Haaland 9), бордовая, комплект 2 в 1 (фут</name>
+    <name_ua>Дитяча форма Манчестер Сіті Голанд №9, бордова, 2 в 1, 24 (130-140 см)</name_ua>
+    <vendor>FRE</vendor>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="MC-H9-BRD-24" available="true" group_id="810000085">
+    <url>https://fandr.prom.ua/p3277385167-detskaya-futbolnaya-forma.html</url>
+    <price>650</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158819392</categoryId>
+    <picture>https://images.prom.ua/7895943651_detskaya-futbolnaya-forma.jpg</picture>
+    <name>Детская футбольная форма Манчестер Сити (Manchester City) Холанд №9 (Haaland 9), бордовая, комплект 2 в 1 (фут</name>
+    <name_ua>Дитяча форма Манчестер Сіті Голанд №9, бордова, 2 в 1, 24 (130-140 см)</name_ua>
+    <vendor>FRE</vendor>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="3277385176" available="true" group_id="810000085">
+    <url>https://fandr.prom.ua/p3277385176-detskaya-futbolnaya-forma.html</url>
+    <price>650</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158819392</categoryId>
+    <picture>https://images.prom.ua/7895943651_detskaya-futbolnaya-forma.jpg</picture>
+    <name>Детская футбольная форма Манчестер Сити (Manchester City) Холанд №9 (Haaland 9), бордовая, комплект 2 в 1 (фут</name>
+    <name_ua>Дитяча форма Манчестер Сіті Голанд №9, бордова, 2 в 1, 26 (140-150 см)</name_ua>
+    <vendor>FRE</vendor>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="MC-H9-BRD-26" available="true" group_id="810000085">
+    <url>https://fandr.prom.ua/p3277385176-detskaya-futbolnaya-forma.html</url>
+    <price>650</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158819392</categoryId>
+    <picture>https://images.prom.ua/7895943651_detskaya-futbolnaya-forma.jpg</picture>
+    <name>Детская футбольная форма Манчестер Сити (Manchester City) Холанд №9 (Haaland 9), бордовая, комплект 2 в 1 (фут</name>
+    <name_ua>Дитяча форма Манчестер Сіті Голанд №9, бордова, 2 в 1, 26 (140-150 см)</name_ua>
+    <vendor>FRE</vendor>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="3277385178" available="true" group_id="810000085">
+    <url>https://fandr.prom.ua/p3277385178-detskaya-futbolnaya-forma.html</url>
+    <price>650</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158819392</categoryId>
+    <picture>https://images.prom.ua/7895943651_detskaya-futbolnaya-forma.jpg</picture>
+    <name>Детская футбольная форма Манчестер Сити (Manchester City) Холанд №9 (Haaland 9), бордовая, комплект 2 в 1 (фут</name>
+    <name_ua>Дитяча форма Манчестер Сіті Голанд №9, бордова, 2 в 1, 22 (120-130 см)</name_ua>
+    <vendor>FRE</vendor>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="MC-H9-BRD-22" available="true" group_id="810000085">
+    <url>https://fandr.prom.ua/p3277385178-detskaya-futbolnaya-forma.html</url>
+    <price>650</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158819392</categoryId>
+    <picture>https://images.prom.ua/7895943651_detskaya-futbolnaya-forma.jpg</picture>
+    <name>Детская футбольная форма Манчестер Сити (Manchester City) Холанд №9 (Haaland 9), бордовая, комплект 2 в 1 (фут</name>
+    <name_ua>Дитяча форма Манчестер Сіті Голанд №9, бордова, 2 в 1, 22 (120-130 см)</name_ua>
+    <vendor>FRE</vendor>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="3277385181" available="true" group_id="810000085">
+    <url>https://fandr.prom.ua/p3277385181-detskaya-futbolnaya-forma.html</url>
+    <price>650</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158819392</categoryId>
+    <picture>https://images.prom.ua/7895943651_detskaya-futbolnaya-forma.jpg</picture>
+    <name>Детская футбольная форма Манчестер Сити (Manchester City) Холанд №9 (Haaland 9), бордовая, комплект 2 в 1 (фут</name>
+    <name_ua>Дитяча форма Манчестер Сіті Голанд №9, бордова, 2 в 1, 20 (110-120 см)</name_ua>
+    <vendor>FRE</vendor>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="MC-H9-BRD-20" available="true" group_id="810000085">
+    <url>https://fandr.prom.ua/p3277385181-detskaya-futbolnaya-forma.html</url>
+    <price>650</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158819392</categoryId>
+    <picture>https://images.prom.ua/7895943651_detskaya-futbolnaya-forma.jpg</picture>
+    <name>Детская футбольная форма Манчестер Сити (Manchester City) Холанд №9 (Haaland 9), бордовая, комплект 2 в 1 (фут</name>
+    <name_ua>Дитяча форма Манчестер Сіті Голанд №9, бордова, 2 в 1, 20 (110-120 см)</name_ua>
+    <vendor>FRE</vendor>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
 <offer id="3277385191" available="true" group_id="810000083">
     <url>https://fandr.prom.ua/p3277385191-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
@@ -42605,7 +42605,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="3277385192" available="true" group_id="810000075">
+<offer id="3277385192" available="true" group_id="810000077">
     <url>https://fandr.prom.ua/p3277385192-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -42616,7 +42616,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="RM-B5-WHT-28" available="true" group_id="810000075">
+<offer id="RM-B5-WHT-28" available="true" group_id="810000077">
     <url>https://fandr.prom.ua/p3277385192-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -42649,7 +42649,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="3277385194" available="true" group_id="810000080">
+<offer id="3277385194" available="true" group_id="810000084">
     <url>https://fandr.prom.ua/p3277385194-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -42660,7 +42660,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="RM-V7-WHT-20" available="true" group_id="810000080">
+<offer id="RM-V7-WHT-20" available="true" group_id="810000084">
     <url>https://fandr.prom.ua/p3277385194-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -42693,7 +42693,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="3277385196" available="true" group_id="810000074">
+<offer id="3277385196" available="true" group_id="810000077">
     <url>https://fandr.prom.ua/p3277385196-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -42704,7 +42704,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="RM-B5-ORG-28" available="true" group_id="810000074">
+<offer id="RM-B5-ORG-28" available="true" group_id="810000077">
     <url>https://fandr.prom.ua/p3277385196-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -42737,7 +42737,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="3277385198" available="true" group_id="810000079">
+<offer id="3277385198" available="true" group_id="810000085">
     <url>https://fandr.prom.ua/p3277385198-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -42748,7 +42748,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="MC-H9-BRD-28" available="true" group_id="810000079">
+<offer id="MC-H9-BRD-28" available="true" group_id="810000085">
     <url>https://fandr.prom.ua/p3277385198-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -42759,7 +42759,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="3277385199" available="true" group_id="810000075">
+<offer id="3277385199" available="true" group_id="810000077">
     <url>https://fandr.prom.ua/p3277385199-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -42770,7 +42770,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="RM-B5-WHT-26" available="true" group_id="810000075">
+<offer id="RM-B5-WHT-26" available="true" group_id="810000077">
     <url>https://fandr.prom.ua/p3277385199-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -42803,7 +42803,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="3277385201" available="true" group_id="810000075">
+<offer id="3277385201" available="true" group_id="810000077">
     <url>https://fandr.prom.ua/p3277385201-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -42814,7 +42814,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="RM-B5-WHT-24" available="true" group_id="810000075">
+<offer id="RM-B5-WHT-24" available="true" group_id="810000077">
     <url>https://fandr.prom.ua/p3277385201-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -42825,7 +42825,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="3277385202" available="true" group_id="810000074">
+<offer id="3277385202" available="true" group_id="810000077">
     <url>https://fandr.prom.ua/p3277385202-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -42836,7 +42836,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="RM-B5-ORG-26" available="true" group_id="810000074">
+<offer id="RM-B5-ORG-26" available="true" group_id="810000077">
     <url>https://fandr.prom.ua/p3277385202-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -42957,7 +42957,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="3277385208" available="true" group_id="810000066">
+<offer id="3277385208" available="true" group_id="810000085">
     <url>https://fandr.prom.ua/p3277385208-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -42968,7 +42968,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="MC-H9-BLU-28" available="true" group_id="810000066">
+<offer id="MC-H9-BLU-28" available="true" group_id="810000085">
     <url>https://fandr.prom.ua/p3277385208-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
