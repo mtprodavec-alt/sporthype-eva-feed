@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-10 21:03">
+<yml_catalog date="2026-12-10 23:32">
   <shop>
     <name>SportHub</name>
     <company>SportHub</company>
@@ -227,6 +227,8 @@
       <category id="157792170">Садовая мебель</category>
       <category id="157792174">Спортивные костюмы для девочек</category>
       <category id="157792111">Аксессуары для перевозки и хранения мотоцикла</category>
+      <category id="159617884">Коньки</category>
+      <category id="159617885" parentId="158329797">Футбольные мячи</category>
     </categories>
   <offers>
 <offer id="3232863070" available="true" group_id="700000001">
@@ -29921,7 +29923,7 @@
     <vendorCode>KIDS-SKI-GLOVE-OLIVE-24</vendorCode>
     <quantity_in_stock>24</quantity_in_stock>
   </offer>
-<offer id="3258447942" available="true" group_id="770000001">
+<offer id="3258447942" available="false" group_id="770000001">
     <url>https://fandr.prom.ua/p3258447942-polotentse-sportivnoe-dlya.html</url>
     <price>329</price>
     <currencyId>UAH</currencyId>
@@ -29929,9 +29931,9 @@
     <picture>https://images.prom.ua/7851744653_polotentse-sportivnoe-dlya.jpg</picture>
     <name>Полотенце спортивное для тренажерного зала с угловым карманом 42×95 см, микрофибра, темно-серое</name>
     <name_ua>Рушник спортивний для тренажерного залу з кутовою кишенею 42×95 см, мікрофібра, темно-сірий</name_ua>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="152591783" available="true" group_id="770000001">
+<offer id="152591783" available="false" group_id="770000001">
     <url>https://fandr.prom.ua/p3258447942-polotentse-sportivnoe-dlya.html</url>
     <price>329</price>
     <currencyId>UAH</currencyId>
@@ -29939,7 +29941,7 @@
     <picture>https://images.prom.ua/7851744653_polotentse-sportivnoe-dlya.jpg</picture>
     <name>Полотенце спортивное для тренажерного зала с угловым карманом 42×95 см, микрофибра, темно-серое</name>
     <name_ua>Рушник спортивний для тренажерного залу з кутовою кишенею 42×95 см, мікрофібра, темно-сірий</name_ua>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3258462906" available="true" group_id="760000021">
     <url>https://fandr.prom.ua/p3258462906-krossovki-zhenskie-new.html</url>
@@ -61315,6 +61317,654 @@
     <name_ua>Захисний чохол для складного тенісного столу 165 × 70 × 185 см, Oxford 210D, чорний</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>00601-BLACK</vendorCode>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="3310863234" available="true" group_id="831151225">
+    <url>https://fandr.prom.ua/p3310863234-shapka-zimnyaya-flisovaya.html</url>
+    <price>290</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158819409</categoryId>
+    <picture>https://images.prom.ua/7972132128_shapka-zimnyaya-flisovaya.jpg</picture>
+    <name>Шапка зимняя флисовая унисекс спортивная теплая флис тедди 52-58 см Черная</name>
+    <name_ua>Шапка зимова флісова унісекс спортивна тепла фліс тедді 52-58 см Чорна</name_ua>
+    <vendor>FRE</vendor>
+    <vendorCode>TDR-YS-N-01</vendorCode>
+    <quantity_in_stock>20</quantity_in_stock>
+  </offer>
+<offer id="TDR-YS-N-01" available="true" group_id="831151225">
+    <url>https://fandr.prom.ua/p3310863234-shapka-zimnyaya-flisovaya.html</url>
+    <price>290</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158819409</categoryId>
+    <picture>https://images.prom.ua/7972132128_shapka-zimnyaya-flisovaya.jpg</picture>
+    <name>Шапка зимняя флисовая унисекс спортивная теплая флис тедди 52-58 см Черная</name>
+    <name_ua>Шапка зимова флісова унісекс спортивна тепла фліс тедді 52-58 см Чорна</name_ua>
+    <vendor>FRE</vendor>
+    <vendorCode>TDR-YS-N-01</vendorCode>
+    <quantity_in_stock>20</quantity_in_stock>
+  </offer>
+<offer id="3310863235" available="true" group_id="831151225">
+    <url>https://fandr.prom.ua/p3310863235-shapka-zimnyaya-flisovaya.html</url>
+    <price>290</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158819409</categoryId>
+    <picture>https://images.prom.ua/7972132137_shapka-zimnyaya-flisovaya.jpg</picture>
+    <name>Шапка зимняя флисовая унисекс спортивная теплая флис тедди 52-58 см Светло-серая</name>
+    <name_ua>Шапка зимова флісова унісекс спортивна тепла фліс тедді 52-58 см Світло-сіра</name_ua>
+    <vendor>FRE</vendor>
+    <vendorCode>TDR-YS-N-02</vendorCode>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="TDR-YS-N-02" available="true" group_id="831151225">
+    <url>https://fandr.prom.ua/p3310863235-shapka-zimnyaya-flisovaya.html</url>
+    <price>290</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158819409</categoryId>
+    <picture>https://images.prom.ua/7972132137_shapka-zimnyaya-flisovaya.jpg</picture>
+    <name>Шапка зимняя флисовая унисекс спортивная теплая флис тедди 52-58 см Светло-серая</name>
+    <name_ua>Шапка зимова флісова унісекс спортивна тепла фліс тедді 52-58 см Світло-сіра</name_ua>
+    <vendor>FRE</vendor>
+    <vendorCode>TDR-YS-N-02</vendorCode>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="3310863236" available="true" group_id="831151225">
+    <url>https://fandr.prom.ua/p3310863236-shapka-zimnyaya-flisovaya.html</url>
+    <price>290</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158819409</categoryId>
+    <picture>https://images.prom.ua/7972132147_shapka-zimnyaya-flisovaya.jpg</picture>
+    <name>Шапка зимняя флисовая унисекс спортивная теплая флис тедди 52-58 см Коричневая</name>
+    <name_ua>Шапка зимова флісова унісекс спортивна тепла фліс тедді 52-58 см Коричнева</name_ua>
+    <vendor>FRE</vendor>
+    <vendorCode>TDR-YS-N-03</vendorCode>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="TDR-YS-N-03" available="true" group_id="831151225">
+    <url>https://fandr.prom.ua/p3310863236-shapka-zimnyaya-flisovaya.html</url>
+    <price>290</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158819409</categoryId>
+    <picture>https://images.prom.ua/7972132147_shapka-zimnyaya-flisovaya.jpg</picture>
+    <name>Шапка зимняя флисовая унисекс спортивная теплая флис тедди 52-58 см Коричневая</name>
+    <name_ua>Шапка зимова флісова унісекс спортивна тепла фліс тедді 52-58 см Коричнева</name_ua>
+    <vendor>FRE</vendor>
+    <vendorCode>TDR-YS-N-03</vendorCode>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="3310863237" available="true">
+    <url>https://fandr.prom.ua/p3310863237-setka-dlya-nastolnogo.html</url>
+    <price>420</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158329829</categoryId>
+    <picture>https://images.prom.ua/7972132157_setka-dlya-nastolnogo.jpg</picture>
+    <name>Сетка для настольного тенниса F&amp;R 203 складная со стальными пружинными зажимами, синяя</name>
+    <name_ua>Сітка для настільного тенісу F&amp;R 203 складна зі сталевими пружинними затискачами, синя</name_ua>
+    <vendor>FRE</vendor>
+    <vendorCode>203</vendorCode>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="FR-TTNET-203" available="true">
+    <url>https://fandr.prom.ua/p3310863237-setka-dlya-nastolnogo.html</url>
+    <price>420</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158329829</categoryId>
+    <picture>https://images.prom.ua/7972132157_setka-dlya-nastolnogo.jpg</picture>
+    <name>Сетка для настольного тенниса F&amp;R 203 складная со стальными пружинными зажимами, синяя</name>
+    <name_ua>Сітка для настільного тенісу F&amp;R 203 складна зі сталевими пружинними затискачами, синя</name_ua>
+    <vendor>FRE</vendor>
+    <vendorCode>203</vendorCode>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="3310863238" available="true">
+    <url>https://fandr.prom.ua/p3310863238-setka-dlya-nastolnogo.html</url>
+    <price>950</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158329829</categoryId>
+    <picture>https://images.prom.ua/7972132166_setka-dlya-nastolnogo.jpg</picture>
+    <name>Сетка для настольного тенниса F&amp;R A104 с винтовыми струбцинами и регулировкой высоты, синяя</name>
+    <name_ua>Сітка для настільного тенісу F&amp;R A104 з гвинтовими струбцинами та регулюванням висоти, синя</name_ua>
+    <vendor>FRE</vendor>
+    <vendorCode>A104</vendorCode>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="FR-TTNET-A104" available="true">
+    <url>https://fandr.prom.ua/p3310863238-setka-dlya-nastolnogo.html</url>
+    <price>950</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158329829</categoryId>
+    <picture>https://images.prom.ua/7972132166_setka-dlya-nastolnogo.jpg</picture>
+    <name>Сетка для настольного тенниса F&amp;R A104 с винтовыми струбцинами и регулировкой высоты, синяя</name>
+    <name_ua>Сітка для настільного тенісу F&amp;R A104 з гвинтовими струбцинами та регулюванням висоти, синя</name_ua>
+    <vendor>FRE</vendor>
+    <vendorCode>A104</vendorCode>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="3310878179" available="true" group_id="832313837">
+    <url>https://fandr.prom.ua/p3310878179-chehly-zaschitnye-lezviya.html</url>
+    <price>300</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158329765</categoryId>
+    <picture>https://images.prom.ua/7972199910_chehly-zaschitnye-na.jpg</picture>
+    <name>Чехлы защитные на лезвия коньков универсальные 36 см (до 38 размера) с возможностью подрезки Белые</name>
+    <name_ua>Чохли захисні на леза ковзанів універсальні 36 см (до 38 розміру) з можливістю підрізання Білі</name_ua>
+    <vendor>FRE</vendor>
+    <vendorCode>FR-BLADE-WHITE-36</vendorCode>
+    <quantity_in_stock>20</quantity_in_stock>
+  </offer>
+<offer id="FR-BLADE-WHITE-36" available="true" group_id="832313837">
+    <url>https://fandr.prom.ua/p3310878179-chehly-zaschitnye-lezviya.html</url>
+    <price>300</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158329765</categoryId>
+    <picture>https://images.prom.ua/7972199910_chehly-zaschitnye-na.jpg</picture>
+    <name>Чехлы защитные на лезвия коньков универсальные 36 см (до 38 размера) с возможностью подрезки Белые</name>
+    <name_ua>Чохли захисні на леза ковзанів універсальні 36 см (до 38 розміру) з можливістю підрізання Білі</name_ua>
+    <vendor>FRE</vendor>
+    <vendorCode>FR-BLADE-WHITE-36</vendorCode>
+    <quantity_in_stock>20</quantity_in_stock>
+  </offer>
+<offer id="3310878180" available="true" group_id="832313837">
+    <url>https://fandr.prom.ua/p3310878180-chehly-zaschitnye-lezviya.html</url>
+    <price>350</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158329765</categoryId>
+    <picture>https://images.prom.ua/7972199926_chehly-zaschitnye-na.jpg</picture>
+    <name>Чехлы защитные на лезвия коньков универсальные 43 см (39–46 размер) с возможностью подрезки Белые</name>
+    <name_ua>Чохли захисні на леза ковзанів універсальні 43 см (39–46 розмір) з можливістю підрізання Білі</name_ua>
+    <vendor>FRE</vendor>
+    <vendorCode>FR-BLADE-WHITE-43</vendorCode>
+    <quantity_in_stock>20</quantity_in_stock>
+  </offer>
+<offer id="FR-BLADE-WHITE-43" available="true" group_id="832313837">
+    <url>https://fandr.prom.ua/p3310878180-chehly-zaschitnye-lezviya.html</url>
+    <price>350</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158329765</categoryId>
+    <picture>https://images.prom.ua/7972199926_chehly-zaschitnye-na.jpg</picture>
+    <name>Чехлы защитные на лезвия коньков универсальные 43 см (39–46 размер) с возможностью подрезки Белые</name>
+    <name_ua>Чохли захисні на леза ковзанів універсальні 43 см (39–46 розмір) з можливістю підрізання Білі</name_ua>
+    <vendor>FRE</vendor>
+    <vendorCode>FR-BLADE-WHITE-43</vendorCode>
+    <quantity_in_stock>20</quantity_in_stock>
+  </offer>
+<offer id="3310878181" available="true" group_id="832640002">
+    <url>https://fandr.prom.ua/p3310878181-konki-ledovye-razdvizhnye.html</url>
+    <price>2400</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>159617884</categoryId>
+    <picture>https://images.prom.ua/7972199940_konki-ledovye-razdvizhnye.jpg</picture>
+    <name>Коньки ледовые раздвижные утепленные мехом L (39-42) Черные (088-Black)</name>
+    <name_ua>Ковзани льодові розсувні утеплені хутром L (39-42) Чорні (088-Black)</name_ua>
+    <vendor>FRE</vendor>
+    <vendorCode>088-Black-L</vendorCode>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="088-Black-L" available="true" group_id="832640002">
+    <url>https://fandr.prom.ua/p3310878181-konki-ledovye-razdvizhnye.html</url>
+    <price>2400</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>159617884</categoryId>
+    <picture>https://images.prom.ua/7972199940_konki-ledovye-razdvizhnye.jpg</picture>
+    <name>Коньки ледовые раздвижные утепленные мехом L (39-42) Черные (088-Black)</name>
+    <name_ua>Ковзани льодові розсувні утеплені хутром L (39-42) Чорні (088-Black)</name_ua>
+    <vendor>FRE</vendor>
+    <vendorCode>088-Black-L</vendorCode>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="3310878182" available="true" group_id="832640002">
+    <url>https://fandr.prom.ua/p3310878182-konki-ledovye-razdvizhnye.html</url>
+    <price>2400</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>159617884</categoryId>
+    <picture>https://images.prom.ua/7972199957_konki-ledovye-razdvizhnye.jpg</picture>
+    <name>Коньки ледовые раздвижные утепленные мехом M (35-38) Черные (088-Black)</name>
+    <name_ua>Ковзани льодові розсувні утеплені хутром M (35-38) Чорні (088-Black)</name_ua>
+    <vendor>FRE</vendor>
+    <vendorCode>088-Black-M</vendorCode>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="088-Black-M" available="true" group_id="832640002">
+    <url>https://fandr.prom.ua/p3310878182-konki-ledovye-razdvizhnye.html</url>
+    <price>2400</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>159617884</categoryId>
+    <picture>https://images.prom.ua/7972199957_konki-ledovye-razdvizhnye.jpg</picture>
+    <name>Коньки ледовые раздвижные утепленные мехом M (35-38) Черные (088-Black)</name>
+    <name_ua>Ковзани льодові розсувні утеплені хутром M (35-38) Чорні (088-Black)</name_ua>
+    <vendor>FRE</vendor>
+    <vendorCode>088-Black-M</vendorCode>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="3310878183" available="true" group_id="832640002">
+    <url>https://fandr.prom.ua/p3310878183-konki-ledovye-razdvizhnye.html</url>
+    <price>2400</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>159617884</categoryId>
+    <picture>https://images.prom.ua/7972199969_konki-ledovye-razdvizhnye.jpg</picture>
+    <name>Коньки ледовые раздвижные утепленные мехом XL (43-46) Черные (088-Black)</name>
+    <name_ua>Ковзани льодові розсувні утеплені хутром XL (43-46) Чорні (088-Black)</name_ua>
+    <vendor>FRE</vendor>
+    <vendorCode>088-Black-XL</vendorCode>
+    <quantity_in_stock>5</quantity_in_stock>
+  </offer>
+<offer id="088-Black-XL" available="true" group_id="832640002">
+    <url>https://fandr.prom.ua/p3310878183-konki-ledovye-razdvizhnye.html</url>
+    <price>2400</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>159617884</categoryId>
+    <picture>https://images.prom.ua/7972199969_konki-ledovye-razdvizhnye.jpg</picture>
+    <name>Коньки ледовые раздвижные утепленные мехом XL (43-46) Черные (088-Black)</name>
+    <name_ua>Ковзани льодові розсувні утеплені хутром XL (43-46) Чорні (088-Black)</name_ua>
+    <vendor>FRE</vendor>
+    <vendorCode>088-Black-XL</vendorCode>
+    <quantity_in_stock>5</quantity_in_stock>
+  </offer>
+<offer id="3310878184" available="true" group_id="832313837">
+    <url>https://fandr.prom.ua/p3310878184-chehly-zaschitnye-lezviya.html</url>
+    <price>300</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158329765</categoryId>
+    <picture>https://images.prom.ua/7972199982_chehly-zaschitnye-na.jpg</picture>
+    <name>Чехлы защитные на лезвия коньков универсальные 36 см (до 38 размера) с возможностью подрезки Черные</name>
+    <name_ua>Чохли захисні на леза ковзанів універсальні 36 см (до 38 розміру) з можливістю підрізання Чорні</name_ua>
+    <vendor>FRE</vendor>
+    <vendorCode>FR-BLADE-BLACK-36</vendorCode>
+    <quantity_in_stock>50</quantity_in_stock>
+  </offer>
+<offer id="FR-BLADE-BLACK-36" available="true" group_id="832313837">
+    <url>https://fandr.prom.ua/p3310878184-chehly-zaschitnye-lezviya.html</url>
+    <price>300</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158329765</categoryId>
+    <picture>https://images.prom.ua/7972199982_chehly-zaschitnye-na.jpg</picture>
+    <name>Чехлы защитные на лезвия коньков универсальные 36 см (до 38 размера) с возможностью подрезки Черные</name>
+    <name_ua>Чохли захисні на леза ковзанів універсальні 36 см (до 38 розміру) з можливістю підрізання Чорні</name_ua>
+    <vendor>FRE</vendor>
+    <vendorCode>FR-BLADE-BLACK-36</vendorCode>
+    <quantity_in_stock>50</quantity_in_stock>
+  </offer>
+<offer id="3310878185" available="true" group_id="832313837">
+    <url>https://fandr.prom.ua/p3310878185-chehly-zaschitnye-lezviya.html</url>
+    <price>350</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158329765</categoryId>
+    <picture>https://images.prom.ua/7972199989_chehly-zaschitnye-na.jpg</picture>
+    <name>Чехлы защитные на лезвия коньков универсальные 43 см (39–46 размер) с возможностью подрезки Черные</name>
+    <name_ua>Чохли захисні на леза ковзанів універсальні 43 см (39–46 розмір) з можливістю підрізання Чорні</name_ua>
+    <vendor>FRE</vendor>
+    <vendorCode>FR-BLADE-BLACK-43</vendorCode>
+    <quantity_in_stock>50</quantity_in_stock>
+  </offer>
+<offer id="FR-BLADE-BLACK-43" available="true" group_id="832313837">
+    <url>https://fandr.prom.ua/p3310878185-chehly-zaschitnye-lezviya.html</url>
+    <price>350</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158329765</categoryId>
+    <picture>https://images.prom.ua/7972199989_chehly-zaschitnye-na.jpg</picture>
+    <name>Чехлы защитные на лезвия коньков универсальные 43 см (39–46 размер) с возможностью подрезки Черные</name>
+    <name_ua>Чохли захисні на леза ковзанів універсальні 43 см (39–46 розмір) з можливістю підрізання Чорні</name_ua>
+    <vendor>FRE</vendor>
+    <vendorCode>FR-BLADE-BLACK-43</vendorCode>
+    <quantity_in_stock>50</quantity_in_stock>
+  </offer>
+<offer id="3310878186" available="true" group_id="832640002">
+    <url>https://fandr.prom.ua/p3310878186-konki-ledovye-razdvizhnye.html</url>
+    <price>2400</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>159617884</categoryId>
+    <picture>https://images.prom.ua/7972199997_konki-ledovye-razdvizhnye.jpg</picture>
+    <name>Коньки ледовые раздвижные утепленные мехом L (39-42) Белые</name>
+    <name_ua>Ковзани льодові розсувні утеплені хутром L (39-42) Білі</name_ua>
+    <vendor>FRE</vendor>
+    <vendorCode>088-White-L</vendorCode>
+    <quantity_in_stock>5</quantity_in_stock>
+  </offer>
+<offer id="088-White-L" available="true" group_id="832640002">
+    <url>https://fandr.prom.ua/p3310878186-konki-ledovye-razdvizhnye.html</url>
+    <price>2400</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>159617884</categoryId>
+    <picture>https://images.prom.ua/7972199997_konki-ledovye-razdvizhnye.jpg</picture>
+    <name>Коньки ледовые раздвижные утепленные мехом L (39-42) Белые</name>
+    <name_ua>Ковзани льодові розсувні утеплені хутром L (39-42) Білі</name_ua>
+    <vendor>FRE</vendor>
+    <vendorCode>088-White-L</vendorCode>
+    <quantity_in_stock>5</quantity_in_stock>
+  </offer>
+<offer id="3310878187" available="true" group_id="832640002">
+    <url>https://fandr.prom.ua/p3310878187-konki-ledovye-razdvizhnye.html</url>
+    <price>2400</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>159617884</categoryId>
+    <picture>https://images.prom.ua/7972200008_konki-ledovye-razdvizhnye.jpg</picture>
+    <name>Коньки ледовые раздвижные утепленные мехом M (35-38) Белые</name>
+    <name_ua>Ковзани льодові розсувні утеплені хутром M (35-38) Білі</name_ua>
+    <vendor>FRE</vendor>
+    <vendorCode>088-White-M</vendorCode>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="088-White-M" available="true" group_id="832640002">
+    <url>https://fandr.prom.ua/p3310878187-konki-ledovye-razdvizhnye.html</url>
+    <price>2400</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>159617884</categoryId>
+    <picture>https://images.prom.ua/7972200008_konki-ledovye-razdvizhnye.jpg</picture>
+    <name>Коньки ледовые раздвижные утепленные мехом M (35-38) Белые</name>
+    <name_ua>Ковзани льодові розсувні утеплені хутром M (35-38) Білі</name_ua>
+    <vendor>FRE</vendor>
+    <vendorCode>088-White-M</vendorCode>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="3310878188" available="true" group_id="832313837">
+    <url>https://fandr.prom.ua/p3310878188-chehly-zaschitnye-lezviya.html</url>
+    <price>300</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158329765</categoryId>
+    <picture>https://images.prom.ua/7972200020_chehly-zaschitnye-na.jpg</picture>
+    <name>Чехлы защитные на лезвия коньков универсальные 36 см (до 38 размера) с возможностью подрезки Ярко-розовые</name>
+    <name_ua>Чохли захисні на леза ковзанів універсальні 36 см (до 38 розміру) з можливістю підрізання Яскраво-рожеві</name_ua>
+    <vendor>FRE</vendor>
+    <vendorCode>FR-BLADE-PINK-36</vendorCode>
+    <quantity_in_stock>20</quantity_in_stock>
+  </offer>
+<offer id="FR-BLADE-PINK-36" available="true" group_id="832313837">
+    <url>https://fandr.prom.ua/p3310878188-chehly-zaschitnye-lezviya.html</url>
+    <price>300</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>158329765</categoryId>
+    <picture>https://images.prom.ua/7972200020_chehly-zaschitnye-na.jpg</picture>
+    <name>Чехлы защитные на лезвия коньков универсальные 36 см (до 38 размера) с возможностью подрезки Ярко-розовые</name>
+    <name_ua>Чохли захисні на леза ковзанів універсальні 36 см (до 38 розміру) з можливістю підрізання Яскраво-рожеві</name_ua>
+    <vendor>FRE</vendor>
+    <vendorCode>FR-BLADE-PINK-36</vendorCode>
+    <quantity_in_stock>20</quantity_in_stock>
+  </offer>
+<offer id="3310878189" available="true">
+    <url>https://fandr.prom.ua/p3310878189-futbolnyj-myach-barcelona.html</url>
+    <price>990</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>159617885</categoryId>
+    <picture>https://images.prom.ua/7972203002_futbolnyj-myach-barcelona.jpg</picture>
+    <name>Футбольный мяч Barcelona Blaugrana Размер 5 бесшовный термосклейка PU сине-бордовый с золотым</name>
+    <name_ua>Футбольний м'яч Barcelona Blaugrana Розмір 5 безшовний термосклейка PU синьо-бордовий із золотим</name_ua>
+    <vendor>FRE</vendor>
+    <vendorCode>FR-FB5-BARCELONA</vendorCode>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="FR-FB5-BARCELONA" available="true">
+    <url>https://fandr.prom.ua/p3310878189-futbolnyj-myach-barcelona.html</url>
+    <price>990</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>159617885</categoryId>
+    <picture>https://images.prom.ua/7972203002_futbolnyj-myach-barcelona.jpg</picture>
+    <name>Футбольный мяч Barcelona Blaugrana Размер 5 бесшовный термосклейка PU сине-бордовый с золотым</name>
+    <name_ua>Футбольний м'яч Barcelona Blaugrana Розмір 5 безшовний термосклейка PU синьо-бордовий із золотим</name_ua>
+    <vendor>FRE</vendor>
+    <vendorCode>FR-FB5-BARCELONA</vendorCode>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="3310878190" available="true">
+    <url>https://fandr.prom.ua/p3310878190-futbolnyj-myach-dinamo.html</url>
+    <price>990</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>159617885</categoryId>
+    <picture>https://images.prom.ua/7972203009_futbolnyj-myach-dinamo.jpg</picture>
+    <name>Футбольный мяч Динамо Киев 100 лет Размер 5 бесшовный термосклейка PU бело-синий</name>
+    <name_ua>Футбольний м'яч Динамо Київ 100 років Розмір 5 безшовний термосклейка PU біло-синій</name_ua>
+    <vendor>FRE</vendor>
+    <vendorCode>FR-FB5-DYNAMO-100</vendorCode>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="FR-FB5-DYNAMO-100" available="true">
+    <url>https://fandr.prom.ua/p3310878190-futbolnyj-myach-dinamo.html</url>
+    <price>990</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>159617885</categoryId>
+    <picture>https://images.prom.ua/7972203009_futbolnyj-myach-dinamo.jpg</picture>
+    <name>Футбольный мяч Динамо Киев 100 лет Размер 5 бесшовный термосклейка PU бело-синий</name>
+    <name_ua>Футбольний м'яч Динамо Київ 100 років Розмір 5 безшовний термосклейка PU біло-синій</name_ua>
+    <vendor>FRE</vendor>
+    <vendorCode>FR-FB5-DYNAMO-100</vendorCode>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="3310878191" available="true">
+    <url>https://fandr.prom.ua/p3310878191-futbolnyj-myach-golden.html</url>
+    <price>990</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>159617885</categoryId>
+    <picture>https://images.prom.ua/7972203016_futbolnyj-myach-golden.jpg</picture>
+    <name>Футбольный мяч Golden 7 Cristiano Ronaldo Размер 5 бесшовный термосклейка PU темно-синий с золотым</name>
+    <name_ua>Футбольний м'яч Golden 7 Cristiano Ronaldo Розмір 5 безшовний термосклейка PU темно-синій із золотим</name_ua>
+    <vendor>FRE</vendor>
+    <vendorCode>FR-FB5-GOLDEN-7</vendorCode>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="FR-FB5-GOLDEN-7" available="true">
+    <url>https://fandr.prom.ua/p3310878191-futbolnyj-myach-golden.html</url>
+    <price>990</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>159617885</categoryId>
+    <picture>https://images.prom.ua/7972203016_futbolnyj-myach-golden.jpg</picture>
+    <name>Футбольный мяч Golden 7 Cristiano Ronaldo Размер 5 бесшовный термосклейка PU темно-синий с золотым</name>
+    <name_ua>Футбольний м'яч Golden 7 Cristiano Ronaldo Розмір 5 безшовний термосклейка PU темно-синій із золотим</name_ua>
+    <vendor>FRE</vendor>
+    <vendorCode>FR-FB5-GOLDEN-7</vendorCode>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="3310878192" available="true">
+    <url>https://fandr.prom.ua/p3310878192-futbolnyj-myach-legacy.html</url>
+    <price>990</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>159617885</categoryId>
+    <picture>https://images.prom.ua/7972203023_futbolnyj-myach-legacy.jpg</picture>
+    <name>Футбольный мяч Legacy 7 Cristiano Ronaldo Размер 5 бесшовный термосклейка PU белый с черным и золотым</name>
+    <name_ua>Футбольний м'яч Legacy 7 Cristiano Ronaldo Розмір 5 безшовний термосклейка PU білий із чорним та золотим</name_ua>
+    <vendor>FRE</vendor>
+    <vendorCode>FR-FB5-LEGACY-7</vendorCode>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="FR-FB5-LEGACY-7" available="true">
+    <url>https://fandr.prom.ua/p3310878192-futbolnyj-myach-legacy.html</url>
+    <price>990</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>159617885</categoryId>
+    <picture>https://images.prom.ua/7972203023_futbolnyj-myach-legacy.jpg</picture>
+    <name>Футбольный мяч Legacy 7 Cristiano Ronaldo Размер 5 бесшовный термосклейка PU белый с черным и золотым</name>
+    <name_ua>Футбольний м'яч Legacy 7 Cristiano Ronaldo Розмір 5 безшовний термосклейка PU білий із чорним та золотим</name_ua>
+    <vendor>FRE</vendor>
+    <vendorCode>FR-FB5-LEGACY-7</vendorCode>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="3310878193" available="true">
+    <url>https://fandr.prom.ua/p3310878193-futbolnyj-myach-kylian.html</url>
+    <price>990</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>159617885</categoryId>
+    <picture>https://images.prom.ua/7972203030_futbolnyj-myach-kylian.jpg</picture>
+    <name>Футбольный мяч Kylian Mbappe Real Madrid Royal Speed 10 Размер 5 бесшовный термосклейка PU белый</name>
+    <name_ua>Футбольний м'яч Kylian Mbappe Real Madrid Royal Speed 10 Розмір 5 безшовний термосклейка PU білий</name_ua>
+    <vendor>FRE</vendor>
+    <vendorCode>FR-FB5-MBAPPE-10</vendorCode>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="FR-FB5-MBAPPE-10" available="true">
+    <url>https://fandr.prom.ua/p3310878193-futbolnyj-myach-kylian.html</url>
+    <price>990</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>159617885</categoryId>
+    <picture>https://images.prom.ua/7972203030_futbolnyj-myach-kylian.jpg</picture>
+    <name>Футбольный мяч Kylian Mbappe Real Madrid Royal Speed 10 Размер 5 бесшовный термосклейка PU белый</name>
+    <name_ua>Футбольний м'яч Kylian Mbappe Real Madrid Royal Speed 10 Розмір 5 безшовний термосклейка PU білий</name_ua>
+    <vendor>FRE</vendor>
+    <vendorCode>FR-FB5-MBAPPE-10</vendorCode>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="3310878194" available="true">
+    <url>https://fandr.prom.ua/p3310878194-futbolnyj-myach-portugal.html</url>
+    <price>990</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>159617885</categoryId>
+    <picture>https://images.prom.ua/7972203037_futbolnyj-myach-portugal.jpg</picture>
+    <name>Футбольный мяч Portugal 7 Cristiano Ronaldo Размер 5 бесшовный термосклейка PU красно-зеленый</name>
+    <name_ua>Футбольний м'яч Portugal 7 Cristiano Ronaldo Розмір 5 безшовний термосклейка PU червоно-зелений</name_ua>
+    <vendor>FRE</vendor>
+    <vendorCode>FR-FB5-PORTUGAL-7</vendorCode>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="FR-FB5-PORTUGAL-7" available="true">
+    <url>https://fandr.prom.ua/p3310878194-futbolnyj-myach-portugal.html</url>
+    <price>990</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>159617885</categoryId>
+    <picture>https://images.prom.ua/7972203037_futbolnyj-myach-portugal.jpg</picture>
+    <name>Футбольный мяч Portugal 7 Cristiano Ronaldo Размер 5 бесшовный термосклейка PU красно-зеленый</name>
+    <name_ua>Футбольний м'яч Portugal 7 Cristiano Ronaldo Розмір 5 безшовний термосклейка PU червоно-зелений</name_ua>
+    <vendor>FRE</vendor>
+    <vendorCode>FR-FB5-PORTUGAL-7</vendorCode>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="3310878195" available="true">
+    <url>https://fandr.prom.ua/p3310878195-futbolnyj-myach-psg.html</url>
+    <price>990</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>159617885</categoryId>
+    <picture>https://images.prom.ua/7972203046_futbolnyj-myach-psg.jpg</picture>
+    <name>Футбольный мяч PSG Paris Saint-Germain Размер 5 бесшовный термосклейка PU темно-синий с красным</name>
+    <name_ua>Футбольний м'яч PSG Paris Saint-Germain Розмір 5 безшовний термосклейка PU темно-синій із червоним</name_ua>
+    <vendor>FRE</vendor>
+    <vendorCode>FR-FB5-PSG</vendorCode>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="FR-FB5-PSG" available="true">
+    <url>https://fandr.prom.ua/p3310878195-futbolnyj-myach-psg.html</url>
+    <price>990</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>159617885</categoryId>
+    <picture>https://images.prom.ua/7972203046_futbolnyj-myach-psg.jpg</picture>
+    <name>Футбольный мяч PSG Paris Saint-Germain Размер 5 бесшовный термосклейка PU темно-синий с красным</name>
+    <name_ua>Футбольний м'яч PSG Paris Saint-Germain Розмір 5 безшовний термосклейка PU темно-синій із червоним</name_ua>
+    <vendor>FRE</vendor>
+    <vendorCode>FR-FB5-PSG</vendorCode>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="3310878196" available="true">
+    <url>https://fandr.prom.ua/p3310878196-futbolnyj-myach-real.html</url>
+    <price>990</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>159617885</categoryId>
+    <picture>https://images.prom.ua/7972203052_futbolnyj-myach-real.jpg</picture>
+    <name>Футбольный мяч Real Madrid Royal White Размер 5 бесшовный термосклейка PU белый с золотым</name>
+    <name_ua>Футбольний м'яч Real Madrid Royal White Розмір 5 безшовний термосклейка PU білий із золотим</name_ua>
+    <vendor>FRE</vendor>
+    <vendorCode>FR-FB5-REAL-MADRID</vendorCode>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="FR-FB5-REAL-MADRID" available="true">
+    <url>https://fandr.prom.ua/p3310878196-futbolnyj-myach-real.html</url>
+    <price>990</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>159617885</categoryId>
+    <picture>https://images.prom.ua/7972203052_futbolnyj-myach-real.jpg</picture>
+    <name>Футбольный мяч Real Madrid Royal White Размер 5 бесшовный термосклейка PU белый с золотым</name>
+    <name_ua>Футбольний м'яч Real Madrid Royal White Розмір 5 безшовний термосклейка PU білий із золотим</name_ua>
+    <vendor>FRE</vendor>
+    <vendorCode>FR-FB5-REAL-MADRID</vendorCode>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="3310878197" available="true">
+    <url>https://fandr.prom.ua/p3310878197-futbolnyj-myach-shahter.html</url>
+    <price>990</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>159617885</categoryId>
+    <picture>https://images.prom.ua/7972203060_futbolnyj-myach-shahter.jpg</picture>
+    <name>Футбольный мяч Шахтер Донецк Размер 5 бесшовный термосклейка PU черно-оранжевый</name>
+    <name_ua>Футбольний м'яч Шахтар Донецьк Розмір 5 безшовний термосклейка PU чорно-помаранчевий</name_ua>
+    <vendor>FRE</vendor>
+    <vendorCode>FR-FB5-SHAKHTAR</vendorCode>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="FR-FB5-SHAKHTAR" available="true">
+    <url>https://fandr.prom.ua/p3310878197-futbolnyj-myach-shahter.html</url>
+    <price>990</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>159617885</categoryId>
+    <picture>https://images.prom.ua/7972203060_futbolnyj-myach-shahter.jpg</picture>
+    <name>Футбольный мяч Шахтер Донецк Размер 5 бесшовный термосклейка PU черно-оранжевый</name>
+    <name_ua>Футбольний м'яч Шахтар Донецьк Розмір 5 безшовний термосклейка PU чорно-помаранчевий</name_ua>
+    <vendor>FRE</vendor>
+    <vendorCode>FR-FB5-SHAKHTAR</vendorCode>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="3310878198" available="true">
+    <url>https://fandr.prom.ua/p3310878198-futbolnyj-myach-ukraina.html</url>
+    <price>990</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>159617885</categoryId>
+    <picture>https://images.prom.ua/7972203067_futbolnyj-myach-ukraina.jpg</picture>
+    <name>Футбольный мяч Украина Unity Тризуб Вышиванка Размер 5 бесшовный термосклейка PU белый сине-желтый</name>
+    <name_ua>Футбольний м'яч Україна Unity Тризуб Вишиванка Розмір 5 безшовний термосклейка PU білий синьо-жовтий</name_ua>
+    <vendor>FRE</vendor>
+    <vendorCode>FR-FB5-UNITY-UA</vendorCode>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="FR-FB5-UNITY-UA" available="true">
+    <url>https://fandr.prom.ua/p3310878198-futbolnyj-myach-ukraina.html</url>
+    <price>990</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>159617885</categoryId>
+    <picture>https://images.prom.ua/7972203067_futbolnyj-myach-ukraina.jpg</picture>
+    <name>Футбольный мяч Украина Unity Тризуб Вышиванка Размер 5 бесшовный термосклейка PU белый сине-желтый</name>
+    <name_ua>Футбольний м'яч Україна Unity Тризуб Вишиванка Розмір 5 безшовний термосклейка PU білий синьо-жовтий</name_ua>
+    <vendor>FRE</vendor>
+    <vendorCode>FR-FB5-UNITY-UA</vendorCode>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="3310878199" available="true">
+    <url>https://fandr.prom.ua/p3310878199-futbolnyj-myach-lamine.html</url>
+    <price>990</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>159617885</categoryId>
+    <picture>https://images.prom.ua/7972205314_futbolnyj-myach-lamine.jpg</picture>
+    <name>Футбольный мяч Lamine Yamal New Star 10 Lime Flash Размер 5 бесшовная термосклейка PU лаймово-синий</name>
+    <name_ua>Футбольний м'яч Lamine Yamal New Star 10 Lime Flash Розмір 5 безшовний термосклейка PU лаймово-синій</name_ua>
+    <vendor>FRE</vendor>
+    <vendorCode>FR-FB5-YAMAL-LIME</vendorCode>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="FR-FB5-YAMAL-LIME" available="true">
+    <url>https://fandr.prom.ua/p3310878199-futbolnyj-myach-lamine.html</url>
+    <price>990</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>159617885</categoryId>
+    <picture>https://images.prom.ua/7972205314_futbolnyj-myach-lamine.jpg</picture>
+    <name>Футбольный мяч Lamine Yamal New Star 10 Lime Flash Размер 5 бесшовная термосклейка PU лаймово-синий</name>
+    <name_ua>Футбольний м'яч Lamine Yamal New Star 10 Lime Flash Розмір 5 безшовний термосклейка PU лаймово-синій</name_ua>
+    <vendor>FRE</vendor>
+    <vendorCode>FR-FB5-YAMAL-LIME</vendorCode>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="3310878200" available="true">
+    <url>https://fandr.prom.ua/p3310878200-futbolnyj-myach-lamine.html</url>
+    <price>990</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>159617885</categoryId>
+    <picture>https://images.prom.ua/7972205322_futbolnyj-myach-lamine.jpg</picture>
+    <name>Футбольный мяч Lamine Yamal New Star 10 Blaugrana Размер 5 бесшовный термосклейка PU сине-бордовый</name>
+    <name_ua>Футбольний м'яч Lamine Yamal New Star 10 Blaugrana Розмір 5 безшовний термосклейка PU синьо-бордовий</name_ua>
+    <vendor>FRE</vendor>
+    <vendorCode>FR-FB5-YAMAL-STAR</vendorCode>
+    <quantity_in_stock>10</quantity_in_stock>
+  </offer>
+<offer id="FR-FB5-YAMAL-STAR" available="true">
+    <url>https://fandr.prom.ua/p3310878200-futbolnyj-myach-lamine.html</url>
+    <price>990</price>
+    <currencyId>UAH</currencyId>
+    <categoryId>159617885</categoryId>
+    <picture>https://images.prom.ua/7972205322_futbolnyj-myach-lamine.jpg</picture>
+    <name>Футбольный мяч Lamine Yamal New Star 10 Blaugrana Размер 5 бесшовный термосклейка PU сине-бордовый</name>
+    <name_ua>Футбольний м'яч Lamine Yamal New Star 10 Blaugrana Розмір 5 безшовний термосклейка PU синьо-бордовий</name_ua>
+    <vendor>FRE</vendor>
+    <vendorCode>FR-FB5-YAMAL-STAR</vendorCode>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
 </offers>
