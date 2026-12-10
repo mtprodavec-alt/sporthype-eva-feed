@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-09 23:32">
+<yml_catalog date="2026-12-10 07:32">
   <shop>
     <name>SportHub</name>
     <company>SportHub</company>
@@ -13645,7 +13645,7 @@
     <name_ua>Боксерські бинти TWN BO-7976, довжина 5 м, колір Червоний, набір із 2 комплектів по 2 шт</name_ua>
     <quantity_in_stock>2</quantity_in_stock>
   </offer>
-<offer id="3232864781" available="true" group_id="700000089">
+<offer id="3232864781" available="false" group_id="700000089">
     <url>https://fandr.prom.ua/p3232864781-balaklava-detskaya-flisovaya.html</url>
     <price>299</price>
     <currencyId>UAH</currencyId>
@@ -13654,9 +13654,9 @@
     <name>Балаклава детская флисовая зимняя RT-TT с регулировкой, черная</name>
     <name_ua>Балаклава дитяча флісова зимова RT-TT з регулюванням, чорна</name_ua>
     <vendorCode>FR-RTTT-01</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="149409183" available="true" group_id="700000089">
+<offer id="149409183" available="false" group_id="700000089">
     <url>https://fandr.prom.ua/p3232864781-balaklava-detskaya-flisovaya.html</url>
     <price>299</price>
     <currencyId>UAH</currencyId>
@@ -13665,7 +13665,7 @@
     <name>Балаклава детская флисовая зимняя RT-TT с регулировкой, черная</name>
     <name_ua>Балаклава дитяча флісова зимова RT-TT з регулюванням, чорна</name_ua>
     <vendorCode>FR-RTTT-01</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3232864782" available="true" group_id="750000006">
     <url>https://fandr.prom.ua/p3232864782-kostyum-sportivnyj-detskij.html</url>
