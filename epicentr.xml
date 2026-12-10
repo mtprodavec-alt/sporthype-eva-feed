@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-10 07:32">
+<yml_catalog date="2026-12-10 11:32">
   <shop>
     <name>SportHub</name>
     <company>SportHub</company>
@@ -11012,7 +11012,7 @@
     <name>Балаклава детская флисовая зимняя RT-TT с регулировкой, фиолетовая</name>
     <name_ua>Балаклава дитяча флісова зимова RT-TT з регулюванням, фіолетова</name_ua>
     <vendorCode>FR-RTTT-08</vendorCode>
-    <quantity_in_stock>25</quantity_in_stock>
+    <quantity_in_stock>10</quantity_in_stock>
   </offer>
 <offer id="149408837" available="true" group_id="700000089">
     <url>https://fandr.prom.ua/p3232864553-balaklava-detskaya-flisovaya.html</url>
@@ -11023,7 +11023,7 @@
     <name>Балаклава детская флисовая зимняя RT-TT с регулировкой, фиолетовая</name>
     <name_ua>Балаклава дитяча флісова зимова RT-TT з регулюванням, фіолетова</name_ua>
     <vendorCode>FR-RTTT-08</vendorCode>
-    <quantity_in_stock>25</quantity_in_stock>
+    <quantity_in_stock>10</quantity_in_stock>
   </offer>
 <offer id="3232864554" available="true" group_id="700000005">
     <url>https://fandr.prom.ua/p3232864554-detskie-demisezonnye-krossovki.html</url>
@@ -11378,7 +11378,7 @@
     <name>Балаклава детская флисовая зимняя RT-TT с регулировкой, оливковая</name>
     <name_ua>Балаклава дитяча флісова зимова RT-TT з регулюванням, оливкова</name_ua>
     <vendorCode>FR-RTTT-06</vendorCode>
-    <quantity_in_stock>25</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="149408850" available="true" group_id="700000089">
     <url>https://fandr.prom.ua/p3232864569-balaklava-detskaya-flisovaya.html</url>
@@ -11389,7 +11389,7 @@
     <name>Балаклава детская флисовая зимняя RT-TT с регулировкой, оливковая</name>
     <name_ua>Балаклава дитяча флісова зимова RT-TT з регулюванням, оливкова</name_ua>
     <vendorCode>FR-RTTT-06</vendorCode>
-    <quantity_in_stock>25</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="3232864570" available="true" group_id="700000006">
     <url>https://fandr.prom.ua/p3232864570-uggi-dityachi-zimovi.html</url>
@@ -11461,7 +11461,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="3232864573" available="true" group_id="700000089">
+<offer id="3232864573" available="false" group_id="700000089">
     <url>https://fandr.prom.ua/p3232864573-balaklava-detskaya-flisovaya.html</url>
     <price>299</price>
     <currencyId>UAH</currencyId>
@@ -11470,9 +11470,9 @@
     <name>Балаклава детская флисовая зимняя RT-TT с регулировкой, темно-синяя</name>
     <name_ua>Балаклава дитяча флісова зимова RT-TT з регулюванням, темно-синя</name_ua>
     <vendorCode>FR-RTTT-03</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="149408840" available="true" group_id="700000089">
+<offer id="149408840" available="false" group_id="700000089">
     <url>https://fandr.prom.ua/p3232864573-balaklava-detskaya-flisovaya.html</url>
     <price>299</price>
     <currencyId>UAH</currencyId>
@@ -11481,7 +11481,7 @@
     <name>Балаклава детская флисовая зимняя RT-TT с регулировкой, темно-синяя</name>
     <name_ua>Балаклава дитяча флісова зимова RT-TT з регулюванням, темно-синя</name_ua>
     <vendorCode>FR-RTTT-03</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3232864574" available="true" group_id="700000091">
     <url>https://fandr.prom.ua/p3232864574-ledostupy-dlya-obuvi.html</url>
@@ -16965,7 +16965,7 @@
     <name_ua>Кроссовки высокие детские для мальчика на липучке и шнурках бежево-белые, размеры 29</name_ua>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3232865254" available="true" group_id="700000089">
+<offer id="3232865254" available="false" group_id="700000089">
     <url>https://fandr.prom.ua/p3232865254-balaklava-detskaya-flisovaya.html</url>
     <price>299</price>
     <currencyId>UAH</currencyId>
@@ -16974,9 +16974,9 @@
     <name>Балаклава детская флисовая зимняя RT-TT с регулировкой, серая</name>
     <name_ua>Балаклава дитяча флісова зимова RT-TT з регулюванням, сіра</name_ua>
     <vendorCode>FR-RTTT-02</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="149408848" available="true" group_id="700000089">
+<offer id="149408848" available="false" group_id="700000089">
     <url>https://fandr.prom.ua/p3232865254-balaklava-detskaya-flisovaya.html</url>
     <price>299</price>
     <currencyId>UAH</currencyId>
@@ -16985,7 +16985,7 @@
     <name>Балаклава детская флисовая зимняя RT-TT с регулировкой, серая</name>
     <name_ua>Балаклава дитяча флісова зимова RT-TT з регулюванням, сіра</name_ua>
     <vendorCode>FR-RTTT-02</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3232865255" available="false" group_id="750000004">
     <url>https://fandr.prom.ua/p3232865255-balaklava-uteplennaya-nachesom.html</url>
