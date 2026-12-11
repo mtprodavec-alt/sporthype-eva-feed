@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-11 11:31">
+<yml_catalog date="2026-12-11 15:32">
   <shop>
     <name>SportHub</name>
     <company>SportHub</company>
@@ -3980,7 +3980,7 @@
     <name_ua>Льодоступи для взуття з 10 металевими шипами XL (44–47), чорні, 1 пара</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SH-ICE-10-XL-BK</vendorCode>
-    <quantity_in_stock>100</quantity_in_stock>
+    <quantity_in_stock>99</quantity_in_stock>
   </offer>
 <offer id="150297895" available="true" group_id="750000007">
     <url>https://fandr.prom.ua/p3232863459-ledostupy-dlya-obuvi.html</url>
@@ -3993,7 +3993,7 @@
     <name_ua>Льодоступи для взуття з 10 металевими шипами XL (44–47), чорні, 1 пара</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SH-ICE-10-XL-BK</vendorCode>
-    <quantity_in_stock>100</quantity_in_stock>
+    <quantity_in_stock>99</quantity_in_stock>
   </offer>
 <offer id="3232863460" available="false" group_id="760000029">
     <url>https://fandr.prom.ua/p3232863460-balaklava-zimnyaya-flisovaya.html</url>
@@ -7625,7 +7625,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3232864054" available="true" group_id="9900051">
+<offer id="3232864054" available="false" group_id="9900051">
     <url>https://fandr.prom.ua/p3232864054-razogrevochnye-sapozhki-dlya.html</url>
     <price>1100</price>
     <currencyId>UAH</currencyId>
@@ -7634,9 +7634,9 @@
     <name>Разогревочные сапожки для танцев и балета Tiejian XS (32–35) утепленные розовые</name>
     <name_ua>Розігрівальні чобітки для танців і балету Tiejian XS (32–35) утеплені рожеві</name_ua>
     <vendorCode>DB-TJ-PK-XS</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="148675134" available="true" group_id="9900051">
+<offer id="148675134" available="false" group_id="9900051">
     <url>https://fandr.prom.ua/p3232864054-razogrevochnye-sapozhki-dlya.html</url>
     <price>1100</price>
     <currencyId>UAH</currencyId>
@@ -7645,7 +7645,7 @@
     <name>Разогревочные сапожки для танцев и балета Tiejian XS (32–35) утепленные розовые</name>
     <name_ua>Розігрівальні чобітки для танців і балету Tiejian XS (32–35) утеплені рожеві</name_ua>
     <vendorCode>DB-TJ-PK-XS</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3232864055" available="true">
     <url>https://fandr.prom.ua/p3232864055-bokserski-binti-fistrage.html</url>
@@ -13297,7 +13297,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3232864766" available="true" group_id="750000005">
+<offer id="3232864766" available="false" group_id="750000005">
     <url>https://fandr.prom.ua/p3232864766-balaklava-detskaya-nachesom.html</url>
     <price>340</price>
     <currencyId>UAH</currencyId>
@@ -13306,9 +13306,9 @@
     <name>Балаклава детская RT-FH-B с начесом для лыж и прогулок, черная</name>
     <name_ua>Балаклава дитяча RT-FH-B з начосом для лиж і прогулянок, чорна</name_ua>
     <vendorCode>FR-RT-FH-B-01</vendorCode>
-    <quantity_in_stock>20</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="149458982" available="true" group_id="750000005">
+<offer id="149458982" available="false" group_id="750000005">
     <url>https://fandr.prom.ua/p3232864766-balaklava-detskaya-nachesom.html</url>
     <price>340</price>
     <currencyId>UAH</currencyId>
@@ -13317,7 +13317,7 @@
     <name>Балаклава детская RT-FH-B с начесом для лыж и прогулок, черная</name>
     <name_ua>Балаклава дитяча RT-FH-B з начосом для лиж і прогулянок, чорна</name_ua>
     <vendorCode>FR-RT-FH-B-01</vendorCode>
-    <quantity_in_stock>20</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3232864767" available="true" group_id="700000038">
     <url>https://fandr.prom.ua/p3232864767-krossovki-detskie-demisezonnye.html</url>
@@ -13763,7 +13763,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="3232864786" available="true" group_id="760000030">
+<offer id="3232864786" available="false" group_id="760000030">
     <url>https://fandr.prom.ua/p3232864786-shapka-bini-legkaya.html</url>
     <price>239</price>
     <currencyId>UAH</currencyId>
@@ -13772,9 +13772,9 @@
     <name>Шапка бини легкая 26028-BBM-B для бега и туризма унисекс, неоново-салатовая</name>
     <name_ua>Шапка біні легка 26028-BBM-B для бігу та туризму унісекс, неоново-салатова</name_ua>
     <vendorCode>FR-26028-BBM-B-07</vendorCode>
-    <quantity_in_stock>15</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="149460184" available="true" group_id="760000030">
+<offer id="149460184" available="false" group_id="760000030">
     <url>https://fandr.prom.ua/p3232864786-shapka-bini-legkaya.html</url>
     <price>239</price>
     <currencyId>UAH</currencyId>
@@ -13783,7 +13783,7 @@
     <name>Шапка бини легкая 26028-BBM-B для бега и туризма унисекс, неоново-салатовая</name>
     <name_ua>Шапка біні легка 26028-BBM-B для бігу та туризму унісекс, неоново-салатова</name_ua>
     <vendorCode>FR-26028-BBM-B-07</vendorCode>
-    <quantity_in_stock>15</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3232864787" available="true" group_id="700000020">
     <url>https://fandr.prom.ua/p3232864787-detskie-krossovki-dlya.html</url>
@@ -28994,7 +28994,7 @@
     <picture>https://images.prom.ua/7850483206_getri-futbolni-dityachi.jpg</picture>
     <name>Гетри футбольні дитячі LINGTU Two Stripe 28-33, салатові з чорними смугами</name>
     <name_ua>Гетри футбольні дитячі LINGTU Two Stripe 28-33, салатові з чорними смугами</name_ua>
-    <quantity_in_stock>12</quantity_in_stock>
+    <quantity_in_stock>11</quantity_in_stock>
   </offer>
 <offer id="152621727" available="true" group_id="720000010">
     <url>https://fandr.prom.ua/p3257875478-getri-futbolni-dityachi.html</url>
@@ -29005,7 +29005,7 @@
     <picture>https://images.prom.ua/7850483206_getri-futbolni-dityachi.jpg</picture>
     <name>Гетри футбольні дитячі LINGTU Two Stripe 28-33, салатові з чорними смугами</name>
     <name_ua>Гетри футбольні дитячі LINGTU Two Stripe 28-33, салатові з чорними смугами</name_ua>
-    <quantity_in_stock>12</quantity_in_stock>
+    <quantity_in_stock>11</quantity_in_stock>
   </offer>
 <offer id="3257875479" available="true" group_id="720000010">
     <url>https://fandr.prom.ua/p3257875479-getri-futbolni-dityachi.html</url>
@@ -58475,10 +58475,9 @@
     <vendorCode>HS-LX-FL</vendorCode>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3284852337" available="true">
+<offer id="3284852337" available="false">
     <url>https://fandr.prom.ua/p3284852337-raketka-dlya-nastolnogo.html</url>
-    <oldprice>700</oldprice>
-    <price>380</price>
+    <price>700</price>
     <currencyId>UAH</currencyId>
     <categoryId>158329817</categoryId>
     <picture>https://images.prom.ua/7910780274_raketka-dlya-nastolnogo.jpg</picture>
@@ -58486,12 +58485,11 @@
     <name_ua>Ракетка для настільного тенісу HUIESON 3 Star HS-3X FL з чохлом</name_ua>
     <vendor>Huieson</vendor>
     <vendorCode>HS-3X-FL</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="154927535" available="true">
+<offer id="154927535" available="false">
     <url>https://fandr.prom.ua/p3284852337-raketka-dlya-nastolnogo.html</url>
-    <oldprice>700</oldprice>
-    <price>380</price>
+    <price>700</price>
     <currencyId>UAH</currencyId>
     <categoryId>158329817</categoryId>
     <picture>https://images.prom.ua/7910780274_raketka-dlya-nastolnogo.jpg</picture>
@@ -58499,7 +58497,7 @@
     <name_ua>Ракетка для настільного тенісу HUIESON 3 Star HS-3X FL з чохлом</name_ua>
     <vendor>Huieson</vendor>
     <vendorCode>HS-3X-FL</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3284852720" available="true" group_id="820000002">
     <url>https://fandr.prom.ua/p3284852720-chehol-dlya-generatora.html</url>
@@ -58965,10 +58963,9 @@
     <vendorCode>RM-M10-LIME-NL-28</vendorCode>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="3284853505" available="true" group_id="820000005">
+<offer id="3284853505" available="false" group_id="820000005">
     <url>https://fandr.prom.ua/p3284853505-detskaya-futbolnaya-forma.html</url>
-    <oldprice>700</oldprice>
-    <price>350</price>
+    <price>700</price>
     <currencyId>UAH</currencyId>
     <categoryId>158819392</categoryId>
     <picture>https://images.prom.ua/7910780312_detskaya-futbolnaya-forma.jpg</picture>
@@ -58976,12 +58973,11 @@
     <name_ua>Дитяча футбольна форма Реал Мадрид (Real Madrid) Мбаппе №10, салатова, без лого, комплект 2 в 1, розмір 24</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>RM-M10-LIME-NL-24</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="RM-M10-LIME-NL-24" available="true" group_id="820000005">
+<offer id="RM-M10-LIME-NL-24" available="false" group_id="820000005">
     <url>https://fandr.prom.ua/p3284853505-detskaya-futbolnaya-forma.html</url>
-    <oldprice>700</oldprice>
-    <price>350</price>
+    <price>700</price>
     <currencyId>UAH</currencyId>
     <categoryId>158819392</categoryId>
     <picture>https://images.prom.ua/7910780312_detskaya-futbolnaya-forma.jpg</picture>
@@ -58989,7 +58985,7 @@
     <name_ua>Дитяча футбольна форма Реал Мадрид (Real Madrid) Мбаппе №10, салатова, без лого, комплект 2 в 1, розмір 24</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>RM-M10-LIME-NL-24</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3284853508" available="true" group_id="820000005">
     <url>https://fandr.prom.ua/p3284853508-detskaya-futbolnaya-forma.html</url>
@@ -61679,7 +61675,7 @@
     <vendorCode>FR-BLADE-PINK-36</vendorCode>
     <quantity_in_stock>20</quantity_in_stock>
   </offer>
-<offer id="3310878189" available="true">
+<offer id="3310878189" available="false">
     <url>https://fandr.prom.ua/p3310878189-futbolnyj-myach-barcelona.html</url>
     <price>990</price>
     <currencyId>UAH</currencyId>
@@ -61689,9 +61685,9 @@
     <name_ua>Футбольний м'яч Barcelona Blaugrana Розмір 5 безшовний термосклейка PU синьо-бордовий із золотим</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-FB5-BARCELONA</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock></quantity_in_stock>
   </offer>
-<offer id="FR-FB5-BARCELONA" available="true">
+<offer id="FR-FB5-BARCELONA" available="false">
     <url>https://fandr.prom.ua/p3310878189-futbolnyj-myach-barcelona.html</url>
     <price>990</price>
     <currencyId>UAH</currencyId>
@@ -61701,9 +61697,9 @@
     <name_ua>Футбольний м'яч Barcelona Blaugrana Розмір 5 безшовний термосклейка PU синьо-бордовий із золотим</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-FB5-BARCELONA</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock></quantity_in_stock>
   </offer>
-<offer id="3310878190" available="true">
+<offer id="3310878190" available="false">
     <url>https://fandr.prom.ua/p3310878190-futbolnyj-myach-dinamo.html</url>
     <price>990</price>
     <currencyId>UAH</currencyId>
@@ -61713,9 +61709,9 @@
     <name_ua>Футбольний м'яч Динамо Київ 100 років Розмір 5 безшовний термосклейка PU біло-синій</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-FB5-DYNAMO-100</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock></quantity_in_stock>
   </offer>
-<offer id="FR-FB5-DYNAMO-100" available="true">
+<offer id="FR-FB5-DYNAMO-100" available="false">
     <url>https://fandr.prom.ua/p3310878190-futbolnyj-myach-dinamo.html</url>
     <price>990</price>
     <currencyId>UAH</currencyId>
@@ -61725,9 +61721,9 @@
     <name_ua>Футбольний м'яч Динамо Київ 100 років Розмір 5 безшовний термосклейка PU біло-синій</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-FB5-DYNAMO-100</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock></quantity_in_stock>
   </offer>
-<offer id="3310878191" available="true">
+<offer id="3310878191" available="false">
     <url>https://fandr.prom.ua/p3310878191-futbolnyj-myach-golden.html</url>
     <price>990</price>
     <currencyId>UAH</currencyId>
@@ -61737,9 +61733,9 @@
     <name_ua>Футбольний м'яч Golden 7 Cristiano Ronaldo Розмір 5 безшовний термосклейка PU темно-синій із золотим</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-FB5-GOLDEN-7</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock></quantity_in_stock>
   </offer>
-<offer id="FR-FB5-GOLDEN-7" available="true">
+<offer id="FR-FB5-GOLDEN-7" available="false">
     <url>https://fandr.prom.ua/p3310878191-futbolnyj-myach-golden.html</url>
     <price>990</price>
     <currencyId>UAH</currencyId>
@@ -61749,9 +61745,9 @@
     <name_ua>Футбольний м'яч Golden 7 Cristiano Ronaldo Розмір 5 безшовний термосклейка PU темно-синій із золотим</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-FB5-GOLDEN-7</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock></quantity_in_stock>
   </offer>
-<offer id="3310878192" available="true">
+<offer id="3310878192" available="false">
     <url>https://fandr.prom.ua/p3310878192-futbolnyj-myach-legacy.html</url>
     <price>990</price>
     <currencyId>UAH</currencyId>
@@ -61761,9 +61757,9 @@
     <name_ua>Футбольний м'яч Legacy 7 Cristiano Ronaldo Розмір 5 безшовний термосклейка PU білий із чорним та золотим</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-FB5-LEGACY-7</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock></quantity_in_stock>
   </offer>
-<offer id="FR-FB5-LEGACY-7" available="true">
+<offer id="FR-FB5-LEGACY-7" available="false">
     <url>https://fandr.prom.ua/p3310878192-futbolnyj-myach-legacy.html</url>
     <price>990</price>
     <currencyId>UAH</currencyId>
@@ -61773,9 +61769,9 @@
     <name_ua>Футбольний м'яч Legacy 7 Cristiano Ronaldo Розмір 5 безшовний термосклейка PU білий із чорним та золотим</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-FB5-LEGACY-7</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock></quantity_in_stock>
   </offer>
-<offer id="3310878193" available="true">
+<offer id="3310878193" available="false">
     <url>https://fandr.prom.ua/p3310878193-futbolnyj-myach-kylian.html</url>
     <price>990</price>
     <currencyId>UAH</currencyId>
@@ -61785,9 +61781,9 @@
     <name_ua>Футбольний м'яч Kylian Mbappe Real Madrid Royal Speed 10 Розмір 5 безшовний термосклейка PU білий</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-FB5-MBAPPE-10</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock></quantity_in_stock>
   </offer>
-<offer id="FR-FB5-MBAPPE-10" available="true">
+<offer id="FR-FB5-MBAPPE-10" available="false">
     <url>https://fandr.prom.ua/p3310878193-futbolnyj-myach-kylian.html</url>
     <price>990</price>
     <currencyId>UAH</currencyId>
@@ -61797,9 +61793,9 @@
     <name_ua>Футбольний м'яч Kylian Mbappe Real Madrid Royal Speed 10 Розмір 5 безшовний термосклейка PU білий</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-FB5-MBAPPE-10</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock></quantity_in_stock>
   </offer>
-<offer id="3310878194" available="true">
+<offer id="3310878194" available="false">
     <url>https://fandr.prom.ua/p3310878194-futbolnyj-myach-portugal.html</url>
     <price>990</price>
     <currencyId>UAH</currencyId>
@@ -61809,9 +61805,9 @@
     <name_ua>Футбольний м'яч Portugal 7 Cristiano Ronaldo Розмір 5 безшовний термосклейка PU червоно-зелений</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-FB5-PORTUGAL-7</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock></quantity_in_stock>
   </offer>
-<offer id="FR-FB5-PORTUGAL-7" available="true">
+<offer id="FR-FB5-PORTUGAL-7" available="false">
     <url>https://fandr.prom.ua/p3310878194-futbolnyj-myach-portugal.html</url>
     <price>990</price>
     <currencyId>UAH</currencyId>
@@ -61821,9 +61817,9 @@
     <name_ua>Футбольний м'яч Portugal 7 Cristiano Ronaldo Розмір 5 безшовний термосклейка PU червоно-зелений</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-FB5-PORTUGAL-7</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock></quantity_in_stock>
   </offer>
-<offer id="3310878195" available="true">
+<offer id="3310878195" available="false">
     <url>https://fandr.prom.ua/p3310878195-futbolnyj-myach-psg.html</url>
     <price>990</price>
     <currencyId>UAH</currencyId>
@@ -61833,9 +61829,9 @@
     <name_ua>Футбольний м'яч PSG Paris Saint-Germain Розмір 5 безшовний термосклейка PU темно-синій із червоним</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-FB5-PSG</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock></quantity_in_stock>
   </offer>
-<offer id="FR-FB5-PSG" available="true">
+<offer id="FR-FB5-PSG" available="false">
     <url>https://fandr.prom.ua/p3310878195-futbolnyj-myach-psg.html</url>
     <price>990</price>
     <currencyId>UAH</currencyId>
@@ -61845,9 +61841,9 @@
     <name_ua>Футбольний м'яч PSG Paris Saint-Germain Розмір 5 безшовний термосклейка PU темно-синій із червоним</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-FB5-PSG</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock></quantity_in_stock>
   </offer>
-<offer id="3310878196" available="true">
+<offer id="3310878196" available="false">
     <url>https://fandr.prom.ua/p3310878196-futbolnyj-myach-real.html</url>
     <price>990</price>
     <currencyId>UAH</currencyId>
@@ -61857,9 +61853,9 @@
     <name_ua>Футбольний м'яч Real Madrid Royal White Розмір 5 безшовний термосклейка PU білий із золотим</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-FB5-REAL-MADRID</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock></quantity_in_stock>
   </offer>
-<offer id="FR-FB5-REAL-MADRID" available="true">
+<offer id="FR-FB5-REAL-MADRID" available="false">
     <url>https://fandr.prom.ua/p3310878196-futbolnyj-myach-real.html</url>
     <price>990</price>
     <currencyId>UAH</currencyId>
@@ -61869,9 +61865,9 @@
     <name_ua>Футбольний м'яч Real Madrid Royal White Розмір 5 безшовний термосклейка PU білий із золотим</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-FB5-REAL-MADRID</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock></quantity_in_stock>
   </offer>
-<offer id="3310878197" available="true">
+<offer id="3310878197" available="false">
     <url>https://fandr.prom.ua/p3310878197-futbolnyj-myach-shahter.html</url>
     <price>990</price>
     <currencyId>UAH</currencyId>
@@ -61881,9 +61877,9 @@
     <name_ua>Футбольний м'яч Шахтар Донецьк Розмір 5 безшовний термосклейка PU чорно-помаранчевий</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-FB5-SHAKHTAR</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock></quantity_in_stock>
   </offer>
-<offer id="FR-FB5-SHAKHTAR" available="true">
+<offer id="FR-FB5-SHAKHTAR" available="false">
     <url>https://fandr.prom.ua/p3310878197-futbolnyj-myach-shahter.html</url>
     <price>990</price>
     <currencyId>UAH</currencyId>
@@ -61893,9 +61889,9 @@
     <name_ua>Футбольний м'яч Шахтар Донецьк Розмір 5 безшовний термосклейка PU чорно-помаранчевий</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-FB5-SHAKHTAR</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock></quantity_in_stock>
   </offer>
-<offer id="3310878198" available="true">
+<offer id="3310878198" available="false">
     <url>https://fandr.prom.ua/p3310878198-futbolnyj-myach-ukraina.html</url>
     <price>990</price>
     <currencyId>UAH</currencyId>
@@ -61905,9 +61901,9 @@
     <name_ua>Футбольний м'яч Україна Unity Тризуб Вишиванка Розмір 5 безшовний термосклейка PU білий синьо-жовтий</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-FB5-UNITY-UA</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock></quantity_in_stock>
   </offer>
-<offer id="FR-FB5-UNITY-UA" available="true">
+<offer id="FR-FB5-UNITY-UA" available="false">
     <url>https://fandr.prom.ua/p3310878198-futbolnyj-myach-ukraina.html</url>
     <price>990</price>
     <currencyId>UAH</currencyId>
@@ -61917,9 +61913,9 @@
     <name_ua>Футбольний м'яч Україна Unity Тризуб Вишиванка Розмір 5 безшовний термосклейка PU білий синьо-жовтий</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-FB5-UNITY-UA</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock></quantity_in_stock>
   </offer>
-<offer id="3310878199" available="true">
+<offer id="3310878199" available="false">
     <url>https://fandr.prom.ua/p3310878199-futbolnyj-myach-lamine.html</url>
     <price>990</price>
     <currencyId>UAH</currencyId>
@@ -61929,9 +61925,9 @@
     <name_ua>Футбольний м'яч Lamine Yamal New Star 10 Lime Flash Розмір 5 безшовний термосклейка PU лаймово-синій</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-FB5-YAMAL-LIME</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock></quantity_in_stock>
   </offer>
-<offer id="FR-FB5-YAMAL-LIME" available="true">
+<offer id="FR-FB5-YAMAL-LIME" available="false">
     <url>https://fandr.prom.ua/p3310878199-futbolnyj-myach-lamine.html</url>
     <price>990</price>
     <currencyId>UAH</currencyId>
@@ -61941,9 +61937,9 @@
     <name_ua>Футбольний м'яч Lamine Yamal New Star 10 Lime Flash Розмір 5 безшовний термосклейка PU лаймово-синій</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-FB5-YAMAL-LIME</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock></quantity_in_stock>
   </offer>
-<offer id="3310878200" available="true">
+<offer id="3310878200" available="false">
     <url>https://fandr.prom.ua/p3310878200-futbolnyj-myach-lamine.html</url>
     <price>990</price>
     <currencyId>UAH</currencyId>
@@ -61953,9 +61949,9 @@
     <name_ua>Футбольний м'яч Lamine Yamal New Star 10 Blaugrana Розмір 5 безшовний термосклейка PU синьо-бордовий</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-FB5-YAMAL-STAR</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock></quantity_in_stock>
   </offer>
-<offer id="FR-FB5-YAMAL-STAR" available="true">
+<offer id="FR-FB5-YAMAL-STAR" available="false">
     <url>https://fandr.prom.ua/p3310878200-futbolnyj-myach-lamine.html</url>
     <price>990</price>
     <currencyId>UAH</currencyId>
@@ -61965,7 +61961,7 @@
     <name_ua>Футбольний м'яч Lamine Yamal New Star 10 Blaugrana Розмір 5 безшовний термосклейка PU синьо-бордовий</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-FB5-YAMAL-STAR</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock></quantity_in_stock>
   </offer>
 </offers>
 </shop>
