@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-11 15:32">
+<yml_catalog date="2026-12-11 22:28">
   <shop>
     <name>SportHub</name>
     <company>SportHub</company>
@@ -1387,7 +1387,7 @@
     <vendorCode>GB1416100</vendorCode>
     <quantity_in_stock>20</quantity_in_stock>
   </offer>
-<offer id="3232863122" available="true" group_id="760000030">
+<offer id="3232863122" available="false" group_id="760000030">
     <url>https://fandr.prom.ua/p3232863122-shapka-bini-legkaya.html</url>
     <price>239</price>
     <currencyId>UAH</currencyId>
@@ -1396,9 +1396,9 @@
     <name>Шапка бини легкая 26028-BBM-B для бега и туризма унисекс, оранжевая</name>
     <name_ua>Шапка біні легка 26028-BBM-B для бігу та туризму унісекс, помаранчева</name_ua>
     <vendorCode>FR-26028-BBM-B-08</vendorCode>
-    <quantity_in_stock>15</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="149460185" available="true" group_id="760000030">
+<offer id="149460185" available="false" group_id="760000030">
     <url>https://fandr.prom.ua/p3232863122-shapka-bini-legkaya.html</url>
     <price>239</price>
     <currencyId>UAH</currencyId>
@@ -1407,7 +1407,7 @@
     <name>Шапка бини легкая 26028-BBM-B для бега и туризма унисекс, оранжевая</name>
     <name_ua>Шапка біні легка 26028-BBM-B для бігу та туризму унісекс, помаранчева</name_ua>
     <vendorCode>FR-26028-BBM-B-08</vendorCode>
-    <quantity_in_stock>15</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3232863123" available="true" group_id="760000009">
     <url>https://fandr.prom.ua/p3232863123-meshok-dlya-vyraschivaniya.html</url>
@@ -3731,29 +3731,27 @@
     <vendorCode>FR-310AT-01</vendorCode>
     <quantity_in_stock>20</quantity_in_stock>
   </offer>
-<offer id="3232863449" available="true" group_id="9900051">
+<offer id="3232863449" available="false" group_id="9900051">
     <url>https://fandr.prom.ua/p3232863449-razogrevochnye-sapozhki-dlya.html</url>
-    <oldprice>1900</oldprice>
-    <price>1100</price>
+    <price>1900</price>
     <currencyId>UAH</currencyId>
     <categoryId>158329781</categoryId>
     <picture>https://images.prom.ua/7788722697_razogrevochnye-sapozhki-dlya.jpg</picture>
     <name>Разогревочные сапожки для танцев и балета Tiejian XS (32–35) утепленные акварельные</name>
     <name_ua>Розігрівальні чобітки для танців і балету Tiejian XS (32–35) утеплені акварельні</name_ua>
     <vendorCode>DB-TJ-WC-XS</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="148675174" available="true" group_id="9900051">
+<offer id="148675174" available="false" group_id="9900051">
     <url>https://fandr.prom.ua/p3232863449-razogrevochnye-sapozhki-dlya.html</url>
-    <oldprice>1900</oldprice>
-    <price>1100</price>
+    <price>1900</price>
     <currencyId>UAH</currencyId>
     <categoryId>158329781</categoryId>
     <picture>https://images.prom.ua/7788722697_razogrevochnye-sapozhki-dlya.jpg</picture>
     <name>Разогревочные сапожки для танцев и балета Tiejian XS (32–35) утепленные акварельные</name>
     <name_ua>Розігрівальні чобітки для танців і балету Tiejian XS (32–35) утеплені акварельні</name_ua>
     <vendorCode>DB-TJ-WC-XS</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3232863450" available="true">
     <url>https://fandr.prom.ua/p3232863450-shvidki-bokserski-binti.html</url>
@@ -3980,7 +3978,7 @@
     <name_ua>Льодоступи для взуття з 10 металевими шипами XL (44–47), чорні, 1 пара</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SH-ICE-10-XL-BK</vendorCode>
-    <quantity_in_stock>99</quantity_in_stock>
+    <quantity_in_stock>100</quantity_in_stock>
   </offer>
 <offer id="150297895" available="true" group_id="750000007">
     <url>https://fandr.prom.ua/p3232863459-ledostupy-dlya-obuvi.html</url>
@@ -3993,7 +3991,7 @@
     <name_ua>Льодоступи для взуття з 10 металевими шипами XL (44–47), чорні, 1 пара</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SH-ICE-10-XL-BK</vendorCode>
-    <quantity_in_stock>99</quantity_in_stock>
+    <quantity_in_stock>100</quantity_in_stock>
   </offer>
 <offer id="3232863460" available="false" group_id="760000029">
     <url>https://fandr.prom.ua/p3232863460-balaklava-zimnyaya-flisovaya.html</url>
@@ -28994,7 +28992,7 @@
     <picture>https://images.prom.ua/7850483206_getri-futbolni-dityachi.jpg</picture>
     <name>Гетри футбольні дитячі LINGTU Two Stripe 28-33, салатові з чорними смугами</name>
     <name_ua>Гетри футбольні дитячі LINGTU Two Stripe 28-33, салатові з чорними смугами</name_ua>
-    <quantity_in_stock>11</quantity_in_stock>
+    <quantity_in_stock>12</quantity_in_stock>
   </offer>
 <offer id="152621727" available="true" group_id="720000010">
     <url>https://fandr.prom.ua/p3257875478-getri-futbolni-dityachi.html</url>
@@ -29005,7 +29003,7 @@
     <picture>https://images.prom.ua/7850483206_getri-futbolni-dityachi.jpg</picture>
     <name>Гетри футбольні дитячі LINGTU Two Stripe 28-33, салатові з чорними смугами</name>
     <name_ua>Гетри футбольні дитячі LINGTU Two Stripe 28-33, салатові з чорними смугами</name_ua>
-    <quantity_in_stock>11</quantity_in_stock>
+    <quantity_in_stock>12</quantity_in_stock>
   </offer>
 <offer id="3257875479" available="true" group_id="720000010">
     <url>https://fandr.prom.ua/p3257875479-getri-futbolni-dityachi.html</url>
