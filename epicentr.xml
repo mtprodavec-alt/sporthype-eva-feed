@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-11 07:31">
+<yml_catalog date="2026-12-11 11:31">
   <shop>
     <name>SportHub</name>
     <company>SportHub</company>
@@ -22581,7 +22581,7 @@
     <name>Наколенники спортивные F&amp;R с сегментированной защитой EVA, пара, черные, размер S</name>
     <name_ua>Наколінники спортивні F&amp;R із сегментованим захистом EVA, пара, чорні, розмір S</name_ua>
     <vendor>FRE</vendor>
-    <quantity_in_stock>19</quantity_in_stock>
+    <quantity_in_stock>20</quantity_in_stock>
   </offer>
 <offer id="153043585" available="true" group_id="700000107">
     <url>https://fandr.prom.ua/p3257873481-nakolenniki-sportivnye-and.html</url>
@@ -22593,7 +22593,7 @@
     <name>Наколенники спортивные F&amp;R с сегментированной защитой EVA, пара, черные, размер S</name>
     <name_ua>Наколінники спортивні F&amp;R із сегментованим захистом EVA, пара, чорні, розмір S</name_ua>
     <vendor>FRE</vendor>
-    <quantity_in_stock>19</quantity_in_stock>
+    <quantity_in_stock>20</quantity_in_stock>
   </offer>
 <offer id="3257873482" available="true" group_id="700000107">
     <url>https://fandr.prom.ua/p3257873482-nakolenniki-sportivnye-and.html</url>
