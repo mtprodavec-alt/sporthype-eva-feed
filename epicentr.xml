@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-11 22:28">
+<yml_catalog date="2026-12-12 07:31">
   <shop>
     <name>SportHub</name>
     <company>SportHub</company>
@@ -18189,7 +18189,7 @@
     <name>Разогревочные сапожки для танцев и балета Tiejian M (39–40) утепленные розовые</name>
     <name_ua>Розігрівальні чобітки для танців і балету Tiejian M (39–40) утеплені рожеві</name_ua>
     <vendorCode>DB-TJ-PK-M</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>9</quantity_in_stock>
   </offer>
 <offer id="148674880" available="true" group_id="9900051">
     <url>https://fandr.prom.ua/p3232865532-razogrevochnye-sapozhki-dlya.html</url>
@@ -18201,7 +18201,7 @@
     <name>Разогревочные сапожки для танцев и балета Tiejian M (39–40) утепленные розовые</name>
     <name_ua>Розігрівальні чобітки для танців і балету Tiejian M (39–40) утеплені рожеві</name_ua>
     <vendorCode>DB-TJ-PK-M</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>9</quantity_in_stock>
   </offer>
 <offer id="3232865533" available="true" group_id="700000021">
     <url>https://fandr.prom.ua/p3232865533-muzhskie-shorty-dlya.html</url>
