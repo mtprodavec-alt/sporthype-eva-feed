@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-12 11:31">
+<yml_catalog date="2026-12-12 15:31">
   <shop>
     <name>SportHub</name>
     <company>SportHub</company>
@@ -18179,29 +18179,27 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3232865532" available="true" group_id="9900051">
+<offer id="3232865532" available="false" group_id="9900051">
     <url>https://fandr.prom.ua/p3232865532-razogrevochnye-sapozhki-dlya.html</url>
-    <oldprice>1900</oldprice>
-    <price>1100</price>
+    <price>1900</price>
     <currencyId>UAH</currencyId>
     <categoryId>158329781</categoryId>
     <picture>https://images.prom.ua/7788730340_razogrevochnye-sapozhki-dlya.jpg</picture>
     <name>Разогревочные сапожки для танцев и балета Tiejian M (39–40) утепленные розовые</name>
     <name_ua>Розігрівальні чобітки для танців і балету Tiejian M (39–40) утеплені рожеві</name_ua>
     <vendorCode>DB-TJ-PK-M</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="148674880" available="true" group_id="9900051">
+<offer id="148674880" available="false" group_id="9900051">
     <url>https://fandr.prom.ua/p3232865532-razogrevochnye-sapozhki-dlya.html</url>
-    <oldprice>1900</oldprice>
-    <price>1100</price>
+    <price>1900</price>
     <currencyId>UAH</currencyId>
     <categoryId>158329781</categoryId>
     <picture>https://images.prom.ua/7788730340_razogrevochnye-sapozhki-dlya.jpg</picture>
     <name>Разогревочные сапожки для танцев и балета Tiejian M (39–40) утепленные розовые</name>
     <name_ua>Розігрівальні чобітки для танців і балету Tiejian M (39–40) утеплені рожеві</name_ua>
     <vendorCode>DB-TJ-PK-M</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3232865533" available="true" group_id="700000021">
     <url>https://fandr.prom.ua/p3232865533-muzhskie-shorty-dlya.html</url>
@@ -60247,10 +60245,9 @@
     <vendorCode>FR2627-02-24</vendorCode>
     <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="3284853567" available="true" group_id="820000016">
+<offer id="3284853567" available="false" group_id="820000016">
     <url>https://fandr.prom.ua/p3284853567-detskaya-futbolnaya-forma.html</url>
-    <oldprice>1000</oldprice>
-    <price>650</price>
+    <price>1000</price>
     <currencyId>UAH</currencyId>
     <categoryId>158819392</categoryId>
     <picture>https://images.prom.ua/7910784007_detskaya-futbolnaya-forma.jpg</picture>
@@ -60262,10 +60259,9 @@
     <vendorCode>FR2627-04-26</vendorCode>
     <quantity_in_stock></quantity_in_stock>
   </offer>
-<offer id="FR2627-04-26" available="true" group_id="820000016">
+<offer id="FR2627-04-26" available="false" group_id="820000016">
     <url>https://fandr.prom.ua/p3284853567-detskaya-futbolnaya-forma.html</url>
-    <oldprice>1000</oldprice>
-    <price>650</price>
+    <price>1000</price>
     <currencyId>UAH</currencyId>
     <categoryId>158819392</categoryId>
     <picture>https://images.prom.ua/7910784007_detskaya-futbolnaya-forma.jpg</picture>

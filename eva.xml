@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-12 11:31">
+<yml_catalog date="2026-12-12 15:31">
 <shop>
 <name>Sporthype</name>
 <company>Sporthype</company>
@@ -81376,8 +81376,7 @@ XXL122109.5
 <param name="Країна виробництва">Китай</param>
 </offer>
 <offer id="3284853567" available="false" group_id="820000016">
-<price>650</price>
-<price_old>1000</price_old>
+<price>1000</price>
 <stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>122072</categoryId>
