@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-13 20:13">
+<yml_catalog date="2026-12-13 23:31">
   <shop>
     <name>SportHub</name>
     <company>SportHub</company>
@@ -11369,7 +11369,7 @@
     <name_ua>Чоловічі плавальні шорти для басейну та моря – швидковисихаючі спортивні шорти з кишенями (р. XL (ua -50) колір синій)</name_ua>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="3232864569" available="true" group_id="700000089">
+<offer id="3232864569" available="false" group_id="700000089">
     <url>https://fandr.prom.ua/p3232864569-balaklava-detskaya-flisovaya.html</url>
     <price>299</price>
     <currencyId>UAH</currencyId>
@@ -11378,9 +11378,9 @@
     <name>Балаклава детская флисовая зимняя RT-TT с регулировкой, оливковая</name>
     <name_ua>Балаклава дитяча флісова зимова RT-TT з регулюванням, оливкова</name_ua>
     <vendorCode>FR-RTTT-06</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="149408850" available="true" group_id="700000089">
+<offer id="149408850" available="false" group_id="700000089">
     <url>https://fandr.prom.ua/p3232864569-balaklava-detskaya-flisovaya.html</url>
     <price>299</price>
     <currencyId>UAH</currencyId>
@@ -11389,7 +11389,7 @@
     <name>Балаклава детская флисовая зимняя RT-TT с регулировкой, оливковая</name>
     <name_ua>Балаклава дитяча флісова зимова RT-TT з регулюванням, оливкова</name_ua>
     <vendorCode>FR-RTTT-06</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3232864570" available="true" group_id="700000006">
     <url>https://fandr.prom.ua/p3232864570-uggi-dityachi-zimovi.html</url>
