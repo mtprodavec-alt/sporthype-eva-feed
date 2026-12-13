@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-13 10:01">
+<yml_catalog date="2026-12-13 11:32">
   <shop>
     <name>SportHub</name>
     <company>SportHub</company>
@@ -184,18 +184,13 @@
       <category id="157792105">Автомобильные тенты</category>
       <category id="158991562">Футбол</category>
       <category id="157792138">Кеды для мальчиков</category>
-      <category id="157792158">Очки для плавания</category>
       <category id="157792160">Пляжные шорты и плавки</category>
-      <category id="157792163">Фитосветильники для растений</category>
       <category id="157792175">Спортивные костюмы для мальчиков</category>
       <category id="157792136">Игровая форма и экипировка</category>
       <category id="157792137">Карнавальные костюмы</category>
       <category id="157792155">Настольные лампы</category>
       <category id="157792106">Аксессуары для бассейна и аквафитнеса</category>
       <category id="157792161">Повязки на голову</category>
-      <category id="157792109">Аксессуары для зимнего спорта</category>
-      <category id="157792179">Тапочки для девочек</category>
-      <category id="157792184">Туристические рюкзаки и гермомешки</category>
       <category id="157792180">Теплицы</category>
       <category id="157792181">Термобелье</category>
       <category id="157792183">Туристический инструмент и аксессуары</category>
@@ -203,18 +198,11 @@
       <category id="157792186">Угги для мальчиков</category>
       <category id="157792187">Форма для бокса и единоборств</category>
       <category id="157792190">Мужские носки</category>
-      <category id="157792113">Аксессуары для садовой техники</category>
       <category id="157792115">Балаклавы</category>
       <category id="157792125">Женские домашние тапочки</category>
-      <category id="157792191">Шапки</category>
       <category id="157792193">Шахматы, шашки, нарды</category>
       <category id="157792154">Палатки и аксессуары</category>
       <category id="157792169">Мешки для выращивания растений и рассады</category>
-      <category id="157792126">Жіночі кросівки</category>
-      <category id="157792127">Жіночі спортивні костюми</category>
-      <category id="157792128">Жіночі спортивні кофти</category>
-      <category id="157792129">Жіночі спортивні легінси</category>
-      <category id="157792130">Жіночі спортивні топи</category>
       <category id="157792132">Жіночі спортивні шорти</category>
       <category id="157792134">Захист</category>
       <category id="157792135">Захист для боксу та єдиноборств</category>
@@ -229,6 +217,18 @@
       <category id="157792111">Аксессуары для перевозки и хранения мотоцикла</category>
       <category id="159617884">Коньки</category>
       <category id="159617885" parentId="158329797">Футбольные мячи</category>
+      <category id="157792158">Очки для плавания</category>
+      <category id="157792163">Фитосветильники для растений</category>
+      <category id="157792109">Аксессуары для зимнего спорта</category>
+      <category id="157792179">Тапочки для девочек</category>
+      <category id="157792184">Туристические рюкзаки и гермомешки</category>
+      <category id="157792113">Аксессуары для садовой техники</category>
+      <category id="157792191">Шапки</category>
+      <category id="157792126">Жіночі кросівки</category>
+      <category id="157792127">Жіночі спортивні костюми</category>
+      <category id="157792128">Жіночі спортивні кофти</category>
+      <category id="157792129">Жіночі спортивні легінси</category>
+      <category id="157792130">Жіночі спортивні топи</category>
     </categories>
   <offers>
 <offer id="3232863070" available="true" group_id="700000001">
