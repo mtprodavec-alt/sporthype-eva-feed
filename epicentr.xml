@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-13 11:32">
+<yml_catalog date="2026-12-13 15:31">
   <shop>
     <name>SportHub</name>
     <company>SportHub</company>
@@ -184,13 +184,18 @@
       <category id="157792105">Автомобильные тенты</category>
       <category id="158991562">Футбол</category>
       <category id="157792138">Кеды для мальчиков</category>
+      <category id="157792158">Очки для плавания</category>
       <category id="157792160">Пляжные шорты и плавки</category>
+      <category id="157792163">Фитосветильники для растений</category>
       <category id="157792175">Спортивные костюмы для мальчиков</category>
       <category id="157792136">Игровая форма и экипировка</category>
       <category id="157792137">Карнавальные костюмы</category>
       <category id="157792155">Настольные лампы</category>
       <category id="157792106">Аксессуары для бассейна и аквафитнеса</category>
       <category id="157792161">Повязки на голову</category>
+      <category id="157792109">Аксессуары для зимнего спорта</category>
+      <category id="157792179">Тапочки для девочек</category>
+      <category id="157792184">Туристические рюкзаки и гермомешки</category>
       <category id="157792180">Теплицы</category>
       <category id="157792181">Термобелье</category>
       <category id="157792183">Туристический инструмент и аксессуары</category>
@@ -198,11 +203,18 @@
       <category id="157792186">Угги для мальчиков</category>
       <category id="157792187">Форма для бокса и единоборств</category>
       <category id="157792190">Мужские носки</category>
+      <category id="157792113">Аксессуары для садовой техники</category>
       <category id="157792115">Балаклавы</category>
       <category id="157792125">Женские домашние тапочки</category>
+      <category id="157792191">Шапки</category>
       <category id="157792193">Шахматы, шашки, нарды</category>
       <category id="157792154">Палатки и аксессуары</category>
       <category id="157792169">Мешки для выращивания растений и рассады</category>
+      <category id="157792126">Жіночі кросівки</category>
+      <category id="157792127">Жіночі спортивні костюми</category>
+      <category id="157792128">Жіночі спортивні кофти</category>
+      <category id="157792129">Жіночі спортивні легінси</category>
+      <category id="157792130">Жіночі спортивні топи</category>
       <category id="157792132">Жіночі спортивні шорти</category>
       <category id="157792134">Захист</category>
       <category id="157792135">Захист для боксу та єдиноборств</category>
@@ -217,18 +229,6 @@
       <category id="157792111">Аксессуары для перевозки и хранения мотоцикла</category>
       <category id="159617884">Коньки</category>
       <category id="159617885" parentId="158329797">Футбольные мячи</category>
-      <category id="157792158">Очки для плавания</category>
-      <category id="157792163">Фитосветильники для растений</category>
-      <category id="157792109">Аксессуары для зимнего спорта</category>
-      <category id="157792179">Тапочки для девочек</category>
-      <category id="157792184">Туристические рюкзаки и гермомешки</category>
-      <category id="157792113">Аксессуары для садовой техники</category>
-      <category id="157792191">Шапки</category>
-      <category id="157792126">Жіночі кросівки</category>
-      <category id="157792127">Жіночі спортивні костюми</category>
-      <category id="157792128">Жіночі спортивні кофти</category>
-      <category id="157792129">Жіночі спортивні легінси</category>
-      <category id="157792130">Жіночі спортивні топи</category>
     </categories>
   <offers>
 <offer id="3232863070" available="true" group_id="700000001">
@@ -1969,7 +1969,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="3232863145" available="true" group_id="700000034">
+<offer id="3232863145" available="false" group_id="700000034">
     <url>https://fandr.prom.ua/p3232863145-muzhskie-plavatelnye-shorty.html</url>
     <price>390</price>
     <currencyId>UAH</currencyId>
@@ -1977,9 +1977,9 @@
     <picture>https://images.prom.ua/7788712263_muzhskie-plavatelnye-shorty.jpg</picture>
     <name>Мужские плавательные шорты для бассейна и моря – быстросохнущие спортивные шорты с карманами (р. L (ua -48) цвет серый)</name>
     <name_ua>Чоловічі плавальні шорти для басейну та моря – швидковисихаючі спортивні шорти з кишенями (р. L (ua -48) колір сірий)</name_ua>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="114336025" available="true" group_id="700000034">
+<offer id="114336025" available="false" group_id="700000034">
     <url>https://fandr.prom.ua/p3232863145-muzhskie-plavatelnye-shorty.html</url>
     <price>390</price>
     <currencyId>UAH</currencyId>
@@ -1987,7 +1987,7 @@
     <picture>https://images.prom.ua/7788712263_muzhskie-plavatelnye-shorty.jpg</picture>
     <name>Мужские плавательные шорты для бассейна и моря – быстросохнущие спортивные шорты с карманами (р. L (ua -48) цвет серый)</name>
     <name_ua>Чоловічі плавальні шорти для басейну та моря – швидковисихаючі спортивні шорти з кишенями (р. L (ua -48) колір сірий)</name_ua>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3232863146" available="true" group_id="700000020">
     <url>https://fandr.prom.ua/p3232863146-detskie-krossovki-dlya.html</url>
@@ -16159,10 +16159,9 @@
     <vendorCode>DB-TJ-PK-S</vendorCode>
     <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="3232865220" available="true" group_id="700000091">
+<offer id="3232865220" available="false" group_id="700000091">
     <url>https://fandr.prom.ua/p3232865220-ledostupy-dlya-obuvi.html</url>
-    <oldprice>381</oldprice>
-    <price>202</price>
+    <price>381</price>
     <currencyId>UAH</currencyId>
     <categoryId>158819386</categoryId>
     <picture>https://images.prom.ua/7850488504_ledostupy-dlya-obuvi.jpg</picture>
@@ -16170,12 +16169,11 @@
     <name_ua>Льодоступи для взуття з 5 металевими шипами M, чорні, 1 пара</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SH-ICE-5-M-BK</vendorCode>
-    <quantity_in_stock>100</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="150296288" available="true" group_id="700000091">
+<offer id="150296288" available="false" group_id="700000091">
     <url>https://fandr.prom.ua/p3232865220-ledostupy-dlya-obuvi.html</url>
-    <oldprice>381</oldprice>
-    <price>202</price>
+    <price>381</price>
     <currencyId>UAH</currencyId>
     <categoryId>158819386</categoryId>
     <picture>https://images.prom.ua/7850488504_ledostupy-dlya-obuvi.jpg</picture>
@@ -16183,7 +16181,7 @@
     <name_ua>Льодоступи для взуття з 5 металевими шипами M, чорні, 1 пара</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SH-ICE-5-M-BK</vendorCode>
-    <quantity_in_stock>100</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3232865221" available="true" group_id="730000003">
     <url>https://fandr.prom.ua/p3232865221-shvidki-bokserski-binti.html</url>
@@ -19519,10 +19517,9 @@
     <vendorCode>FR-SKI-C8</vendorCode>
     <quantity_in_stock>5</quantity_in_stock>
   </offer>
-<offer id="3257872337" available="true" group_id="760000035">
+<offer id="3257872337" available="false" group_id="760000035">
     <url>https://fandr.prom.ua/p3257872337-girskolizhna-maska-and.html</url>
-    <oldprice>1700</oldprice>
-    <price>890</price>
+    <price>1700</price>
     <currencyId>UAH</currencyId>
     <categoryId>158329799</categoryId>
     <picture>https://images.prom.ua/7850473074_girskolizhna-maska-f-and-r.jpg</picture>
@@ -19530,12 +19527,11 @@
     <name_ua>Гірськолижна маска F&amp;R C12 Anti-Fog, біла з рожево-фіолетовою лінзою</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-SKI-C12</vendorCode>
-    <quantity_in_stock>5</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="152519451" available="true" group_id="760000035">
+<offer id="152519451" available="false" group_id="760000035">
     <url>https://fandr.prom.ua/p3257872337-girskolizhna-maska-and.html</url>
-    <oldprice>1700</oldprice>
-    <price>890</price>
+    <price>1700</price>
     <currencyId>UAH</currencyId>
     <categoryId>158329799</categoryId>
     <picture>https://images.prom.ua/7850473074_girskolizhna-maska-f-and-r.jpg</picture>
@@ -19543,7 +19539,7 @@
     <name_ua>Гірськолижна маска F&amp;R C12 Anti-Fog, біла з рожево-фіолетовою лінзою</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-SKI-C12</vendorCode>
-    <quantity_in_stock>5</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3257872338" available="true" group_id="760000036">
     <url>https://fandr.prom.ua/p3257872338-girskolizhna-maska-and.html</url>
@@ -19723,10 +19719,9 @@
     <vendorCode>FR-SG2-BS</vendorCode>
     <quantity_in_stock>15</quantity_in_stock>
   </offer>
-<offer id="3257872345" available="true" group_id="800000001">
+<offer id="3257872345" available="false" group_id="800000001">
     <url>https://fandr.prom.ua/p3257872345-gornolyzhnaya-maska-and.html</url>
-    <oldprice>2000</oldprice>
-    <price>790</price>
+    <price>2000</price>
     <currencyId>UAH</currencyId>
     <categoryId>158329799</categoryId>
     <picture>https://images.prom.ua/7850475046_gornolyzhnaya-maska-f-and-r.jpg</picture>
@@ -19734,12 +19729,11 @@
     <name_ua>Гірськолижна маска F&amp;R SG2-WP Anti-Fog UV400 OTG, біла з рожево-фіолетовою лінзою</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-SG2-WP</vendorCode>
-    <quantity_in_stock>15</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="152586056" available="true" group_id="800000001">
+<offer id="152586056" available="false" group_id="800000001">
     <url>https://fandr.prom.ua/p3257872345-gornolyzhnaya-maska-and.html</url>
-    <oldprice>2000</oldprice>
-    <price>790</price>
+    <price>2000</price>
     <currencyId>UAH</currencyId>
     <categoryId>158329799</categoryId>
     <picture>https://images.prom.ua/7850475046_gornolyzhnaya-maska-f-and-r.jpg</picture>
@@ -19747,7 +19741,7 @@
     <name_ua>Гірськолижна маска F&amp;R SG2-WP Anti-Fog UV400 OTG, біла з рожево-фіолетовою лінзою</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-SG2-WP</vendorCode>
-    <quantity_in_stock>15</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3257872346" available="false" group_id="800000001">
     <url>https://fandr.prom.ua/p3257872346-gornolyzhnaya-maska-and.html</url>
@@ -21261,10 +21255,9 @@
     <vendorCode>FR-SG2-BS-CASE</vendorCode>
     <quantity_in_stock>15</quantity_in_stock>
   </offer>
-<offer id="3257872408" available="true" group_id="800000016">
+<offer id="3257872408" available="false" group_id="800000016">
     <url>https://fandr.prom.ua/p3257872408-gornolyzhnaya-maska-and.html</url>
-    <oldprice>2200</oldprice>
-    <price>990</price>
+    <price>2200</price>
     <currencyId>UAH</currencyId>
     <categoryId>158329799</categoryId>
     <picture>https://images.prom.ua/7850485117_gornolyzhnaya-maska-f-and-r.jpg</picture>
@@ -21272,12 +21265,11 @@
     <name_ua>Гірськолижна маска F&amp;R SG2-WP Anti-Fog UV400 OTG, біла з рожево-фіолетовою лінзою, з кейсом</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-SG2-WP-CASE</vendorCode>
-    <quantity_in_stock>15</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="152942449" available="true" group_id="800000016">
+<offer id="152942449" available="false" group_id="800000016">
     <url>https://fandr.prom.ua/p3257872408-gornolyzhnaya-maska-and.html</url>
-    <oldprice>2200</oldprice>
-    <price>990</price>
+    <price>2200</price>
     <currencyId>UAH</currencyId>
     <categoryId>158329799</categoryId>
     <picture>https://images.prom.ua/7850485117_gornolyzhnaya-maska-f-and-r.jpg</picture>
@@ -21285,7 +21277,7 @@
     <name_ua>Гірськолижна маска F&amp;R SG2-WP Anti-Fog UV400 OTG, біла з рожево-фіолетовою лінзою, з кейсом</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-SG2-WP-CASE</vendorCode>
-    <quantity_in_stock>15</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3257872409" available="false" group_id="800000016">
     <url>https://fandr.prom.ua/p3257872409-gornolyzhnaya-maska-and.html</url>
@@ -21519,10 +21511,9 @@
     <vendorCode>FR-KSG-C2-CASE</vendorCode>
     <quantity_in_stock>5</quantity_in_stock>
   </offer>
-<offer id="3257872418" available="true" group_id="800000018">
+<offer id="3257872418" available="false" group_id="800000018">
     <url>https://fandr.prom.ua/p3257872418-detskaya-gornolyzhnaya-maska.html</url>
-    <oldprice>1900</oldprice>
-    <price>890</price>
+    <price>1900</price>
     <currencyId>UAH</currencyId>
     <categoryId>158329799</categoryId>
     <picture>https://images.prom.ua/7850486711_detskaya-gornolyzhnaya-maska.jpg</picture>
@@ -21530,12 +21521,11 @@
     <name_ua>Дитяча гірськолижна маска F&amp;R KSG-C3 фотохромна Anti-Fog, рожева / прозора-сіра, з кейсом</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-KSG-C3-CASE</vendorCode>
-    <quantity_in_stock>5</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="152942474" available="true" group_id="800000018">
+<offer id="152942474" available="false" group_id="800000018">
     <url>https://fandr.prom.ua/p3257872418-detskaya-gornolyzhnaya-maska.html</url>
-    <oldprice>1900</oldprice>
-    <price>890</price>
+    <price>1900</price>
     <currencyId>UAH</currencyId>
     <categoryId>158329799</categoryId>
     <picture>https://images.prom.ua/7850486711_detskaya-gornolyzhnaya-maska.jpg</picture>
@@ -21543,7 +21533,7 @@
     <name_ua>Дитяча гірськолижна маска F&amp;R KSG-C3 фотохромна Anti-Fog, рожева / прозора-сіра, з кейсом</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-KSG-C3-CASE</vendorCode>
-    <quantity_in_stock>5</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3257872419" available="true" group_id="800000018">
     <url>https://fandr.prom.ua/p3257872419-detskaya-gornolyzhnaya-maska.html</url>
@@ -21673,10 +21663,9 @@
     <vendorCode>FR-SKI-C8-CASE</vendorCode>
     <quantity_in_stock>5</quantity_in_stock>
   </offer>
-<offer id="3257872424" available="true" group_id="760000035">
+<offer id="3257872424" available="false" group_id="760000035">
     <url>https://fandr.prom.ua/p3257872424-girskolizhna-maska-and.html</url>
-    <oldprice>1900</oldprice>
-    <price>1090</price>
+    <price>1900</price>
     <currencyId>UAH</currencyId>
     <categoryId>158329799</categoryId>
     <picture>https://images.prom.ua/7850488483_girskolizhna-maska-f-and-r.jpg</picture>
@@ -21684,12 +21673,11 @@
     <name_ua>Гірськолижна маска F&amp;R C12 Anti-Fog, біла з рожево-фіолетовою лінзою, з чохлом</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-SKI-C12-CASE</vendorCode>
-    <quantity_in_stock>5</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="152942545" available="true" group_id="760000035">
+<offer id="152942545" available="false" group_id="760000035">
     <url>https://fandr.prom.ua/p3257872424-girskolizhna-maska-and.html</url>
-    <oldprice>1900</oldprice>
-    <price>1090</price>
+    <price>1900</price>
     <currencyId>UAH</currencyId>
     <categoryId>158329799</categoryId>
     <picture>https://images.prom.ua/7850488483_girskolizhna-maska-f-and-r.jpg</picture>
@@ -21697,7 +21685,7 @@
     <name_ua>Гірськолижна маска F&amp;R C12 Anti-Fog, біла з рожево-фіолетовою лінзою, з чохлом</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-SKI-C12-CASE</vendorCode>
-    <quantity_in_stock>5</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3257872425" available="true" group_id="760000036">
     <url>https://fandr.prom.ua/p3257872425-girskolizhna-maska-and.html</url>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-13 11:32">
+<yml_catalog date="2026-12-13 15:31">
 <shop>
 <name>Sporthype</name>
 <company>Sporthype</company>
@@ -12600,10 +12600,9 @@ PC
 <param name="Колір лінз" paramid="104303">Різнобарвний</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3257872337" available="true" group_id="76000003501">
-<price>890</price>
-<price_old>1700</price_old>
-<stock_quantity>5</stock_quantity>
+<offer id="3257872337" available="false" group_id="76000003501">
+<price>1700</price>
+<stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>115811</categoryId>
 <picture>https://images.prom.ua/7850473074_girskolizhna-maska-f-and-r.jpg</picture>
@@ -12773,10 +12772,9 @@ PC
 <param name="Колір лінз" paramid="104303">Димчастий</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3257872345" available="true" group_id="80000000104">
-<price>790</price>
-<price_old>2000</price_old>
-<stock_quantity>15</stock_quantity>
+<offer id="3257872345" available="false" group_id="80000000104">
+<price>2000</price>
+<stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>115811</categoryId>
 <picture>https://images.prom.ua/7850475046_gornolyzhnaya-maska-f-and-r.jpg</picture>
@@ -14306,10 +14304,9 @@ PC
 <param name="Колір лінз" paramid="104303">Димчастий</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3257872408" available="true" group_id="80000001604">
-<price>990</price>
-<price_old>2200</price_old>
-<stock_quantity>15</stock_quantity>
+<offer id="3257872408" available="false" group_id="80000001604">
+<price>2200</price>
+<stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>115811</categoryId>
 <picture>https://images.prom.ua/7850485117_gornolyzhnaya-maska-f-and-r.jpg</picture>
@@ -14566,10 +14563,9 @@ PC
 <param name="Колір лінз" paramid="104303">Хамелеон (фотохромний)</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3257872418" available="true" group_id="80000001803">
-<price>890</price>
-<price_old>1900</price_old>
-<stock_quantity>5</stock_quantity>
+<offer id="3257872418" available="false" group_id="80000001803">
+<price>1900</price>
+<stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>115811</categoryId>
 <picture>https://images.prom.ua/7850486711_detskaya-gornolyzhnaya-maska.jpg</picture>
@@ -14706,10 +14702,9 @@ PC
 <param name="Колір лінз" paramid="104303">Різнобарвний</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3257872424" available="true" group_id="76000003502">
-<price>1090</price>
-<price_old>1900</price_old>
-<stock_quantity>5</stock_quantity>
+<offer id="3257872424" available="false" group_id="76000003502">
+<price>1900</price>
+<stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>115811</categoryId>
 <picture>https://images.prom.ua/7850488483_girskolizhna-maska-f-and-r.jpg</picture>
