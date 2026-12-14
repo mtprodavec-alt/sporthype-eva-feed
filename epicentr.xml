@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-14 19:32">
+<yml_catalog date="2026-12-14 23:32">
   <shop>
     <name>SportHub</name>
     <company>SportHub</company>
@@ -8320,7 +8320,7 @@
     <name>Балаклава детская RT-FH-B с начесом для лыж и прогулок, черный меланж</name>
     <name_ua>Балаклава дитяча RT-FH-B з начосом для лиж і прогулянок, чорний меланж</name_ua>
     <vendorCode>FR-RT-FH-B-02</vendorCode>
-    <quantity_in_stock>20</quantity_in_stock>
+    <quantity_in_stock>19</quantity_in_stock>
   </offer>
 <offer id="149458983" available="true" group_id="750000005">
     <url>https://fandr.prom.ua/p3232864085-balaklava-detskaya-nachesom.html</url>
@@ -8331,7 +8331,7 @@
     <name>Балаклава детская RT-FH-B с начесом для лыж и прогулок, черный меланж</name>
     <name_ua>Балаклава дитяча RT-FH-B з начосом для лиж і прогулянок, чорний меланж</name_ua>
     <vendorCode>FR-RT-FH-B-02</vendorCode>
-    <quantity_in_stock>20</quantity_in_stock>
+    <quantity_in_stock>19</quantity_in_stock>
   </offer>
 <offer id="3232864086" available="true" group_id="750000003">
     <url>https://fandr.prom.ua/p3232864086-balaklava-flisovaya-zimnyaya.html</url>
