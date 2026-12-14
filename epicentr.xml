@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-14 15:32">
+<yml_catalog date="2026-12-14 19:32">
   <shop>
     <name>SportHub</name>
     <company>SportHub</company>
@@ -48561,29 +48561,27 @@
     <vendorCode>A34-TQ-L-BLACK</vendorCode>
     <quantity_in_stock>50</quantity_in_stock>
   </offer>
-<offer id="3277385482" available="true" group_id="810000116">
+<offer id="3277385482" available="false" group_id="810000116">
     <url>https://fandr.prom.ua/p3277385482-razogrevochnye-sapozhki-dlya.html</url>
-    <oldprice>1900</oldprice>
-    <price>1100</price>
+    <price>1900</price>
     <currencyId>UAH</currencyId>
     <categoryId>158329831</categoryId>
     <picture>https://images.prom.ua/7788730340_razogrevochnye-sapozhki-dlya.jpg</picture>
     <name>Разогревочные сапожки для танцев и балета Tiejian XXS (28–31) утепленные розовые</name>
     <name_ua>Розігрівальні чобітки для танців і балету Tiejian XXS (28–31) утеплені рожеві</name_ua>
     <vendorCode>DB-TJ-PK-XXS</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="148674900" available="true" group_id="810000116">
+<offer id="148674900" available="false" group_id="810000116">
     <url>https://fandr.prom.ua/p3277385482-razogrevochnye-sapozhki-dlya.html</url>
-    <oldprice>1900</oldprice>
-    <price>1100</price>
+    <price>1900</price>
     <currencyId>UAH</currencyId>
     <categoryId>158329831</categoryId>
     <picture>https://images.prom.ua/7788730340_razogrevochnye-sapozhki-dlya.jpg</picture>
     <name>Разогревочные сапожки для танцев и балета Tiejian XXS (28–31) утепленные розовые</name>
     <name_ua>Розігрівальні чобітки для танців і балету Tiejian XXS (28–31) утеплені рожеві</name_ua>
     <vendorCode>DB-TJ-PK-XXS</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3277385481" available="true" group_id="810000116">
     <url>https://fandr.prom.ua/p3277385481-razogrevochnye-sapozhki-dlya.html</url>
