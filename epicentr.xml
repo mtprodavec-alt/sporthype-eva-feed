@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-15 15:31">
+<yml_catalog date="2026-12-15 19:32">
   <shop>
     <name>SportHub</name>
     <company>SportHub</company>
@@ -3969,8 +3969,7 @@
   </offer>
 <offer id="3232863459" available="false" group_id="750000007">
     <url>https://fandr.prom.ua/p3232863459-ledostupy-dlya-obuvi.html</url>
-    <oldprice>790</oldprice>
-    <price>370</price>
+    <price>790</price>
     <currencyId>UAH</currencyId>
     <categoryId>158819386</categoryId>
     <picture>https://images.prom.ua/7788728691_ledostupy-dlya-obuvi.jpg</picture>
@@ -3982,8 +3981,7 @@
   </offer>
 <offer id="150297895" available="false" group_id="750000007">
     <url>https://fandr.prom.ua/p3232863459-ledostupy-dlya-obuvi.html</url>
-    <oldprice>790</oldprice>
-    <price>370</price>
+    <price>790</price>
     <currencyId>UAH</currencyId>
     <categoryId>158819386</categoryId>
     <picture>https://images.prom.ua/7788728691_ledostupy-dlya-obuvi.jpg</picture>
@@ -58409,7 +58407,7 @@
     <vendorCode>HUI-X3-FL-SET</vendorCode>
     <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="3284852335" available="false">
+<offer id="3284852335" available="true">
     <url>https://fandr.prom.ua/p3284852335-raketka-dlya-nastolnogo.html</url>
     <oldprice>2000</oldprice>
     <price>790</price>
@@ -58420,9 +58418,9 @@
     <name_ua>Ракетка для настільного тенісу HUIESON 5 Star HS-WX карбонова з довгою ручкою та чохлом</name_ua>
     <vendor>Huieson</vendor>
     <vendorCode>HS-WX-FL</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="154927104" available="false">
+<offer id="154927104" available="true">
     <url>https://fandr.prom.ua/p3284852335-raketka-dlya-nastolnogo.html</url>
     <oldprice>2000</oldprice>
     <price>790</price>
@@ -58433,7 +58431,7 @@
     <name_ua>Ракетка для настільного тенісу HUIESON 5 Star HS-WX карбонова з довгою ручкою та чохлом</name_ua>
     <vendor>Huieson</vendor>
     <vendorCode>HS-WX-FL</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="3284852336" available="true">
     <url>https://fandr.prom.ua/p3284852336-raketka-dlya-nastolnogo.html</url>
@@ -61573,7 +61571,7 @@
     <name_ua>Чохли захисні на леза ковзанів універсальні 43 см (39–46 розмір) з можливістю підрізання Чорні</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-BLADE-BLACK-43</vendorCode>
-    <quantity_in_stock>49</quantity_in_stock>
+    <quantity_in_stock>50</quantity_in_stock>
   </offer>
 <offer id="FR-BLADE-BLACK-43" available="true" group_id="832313837">
     <url>https://fandr.prom.ua/p3310878185-chehly-zaschitnye-lezviya.html</url>
@@ -61585,7 +61583,7 @@
     <name_ua>Чохли захисні на леза ковзанів універсальні 43 см (39–46 розмір) з можливістю підрізання Чорні</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-BLADE-BLACK-43</vendorCode>
-    <quantity_in_stock>49</quantity_in_stock>
+    <quantity_in_stock>50</quantity_in_stock>
   </offer>
 <offer id="3310878186" available="true" group_id="832640002">
     <url>https://fandr.prom.ua/p3310878186-konki-ledovye-razdvizhnye.html</url>
@@ -61645,7 +61643,7 @@
     <name_ua>Чохли захисні на леза ковзанів універсальні 36 см (до 38 розміру) з можливістю підрізання Яскраво-рожеві</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-BLADE-PINK-36</vendorCode>
-    <quantity_in_stock>19</quantity_in_stock>
+    <quantity_in_stock>20</quantity_in_stock>
   </offer>
 <offer id="FR-BLADE-PINK-36" available="true" group_id="832313837">
     <url>https://fandr.prom.ua/p3310878188-chehly-zaschitnye-lezviya.html</url>
@@ -61657,7 +61655,7 @@
     <name_ua>Чохли захисні на леза ковзанів універсальні 36 см (до 38 розміру) з можливістю підрізання Яскраво-рожеві</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-BLADE-PINK-36</vendorCode>
-    <quantity_in_stock>19</quantity_in_stock>
+    <quantity_in_stock>20</quantity_in_stock>
   </offer>
 <offer id="3310878189" available="false">
     <url>https://fandr.prom.ua/p3310878189-futbolnyj-myach-barcelona.html</url>
