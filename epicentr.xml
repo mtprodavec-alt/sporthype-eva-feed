@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE yml_catalog SYSTEM "shops.dtd">
-<yml_catalog date="2026-12-15 08:31">
+<yml_catalog date="2026-12-15 11:32">
   <shop>
     <name>SportHub</name>
     <company>SportHub</company>
@@ -61573,7 +61573,7 @@
     <name_ua>Чохли захисні на леза ковзанів універсальні 43 см (39–46 розмір) з можливістю підрізання Чорні</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-BLADE-BLACK-43</vendorCode>
-    <quantity_in_stock>50</quantity_in_stock>
+    <quantity_in_stock>49</quantity_in_stock>
   </offer>
 <offer id="FR-BLADE-BLACK-43" available="true" group_id="832313837">
     <url>https://fandr.prom.ua/p3310878185-chehly-zaschitnye-lezviya.html</url>
@@ -61585,7 +61585,7 @@
     <name_ua>Чохли захисні на леза ковзанів універсальні 43 см (39–46 розмір) з можливістю підрізання Чорні</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-BLADE-BLACK-43</vendorCode>
-    <quantity_in_stock>50</quantity_in_stock>
+    <quantity_in_stock>49</quantity_in_stock>
   </offer>
 <offer id="3310878186" available="true" group_id="832640002">
     <url>https://fandr.prom.ua/p3310878186-konki-ledovye-razdvizhnye.html</url>
@@ -61645,7 +61645,7 @@
     <name_ua>Чохли захисні на леза ковзанів універсальні 36 см (до 38 розміру) з можливістю підрізання Яскраво-рожеві</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-BLADE-PINK-36</vendorCode>
-    <quantity_in_stock>20</quantity_in_stock>
+    <quantity_in_stock>19</quantity_in_stock>
   </offer>
 <offer id="FR-BLADE-PINK-36" available="true" group_id="832313837">
     <url>https://fandr.prom.ua/p3310878188-chehly-zaschitnye-lezviya.html</url>
@@ -61657,7 +61657,7 @@
     <name_ua>Чохли захисні на леза ковзанів універсальні 36 см (до 38 розміру) з можливістю підрізання Яскраво-рожеві</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-BLADE-PINK-36</vendorCode>
-    <quantity_in_stock>20</quantity_in_stock>
+    <quantity_in_stock>19</quantity_in_stock>
   </offer>
 <offer id="3310878189" available="false">
     <url>https://fandr.prom.ua/p3310878189-futbolnyj-myach-barcelona.html</url>
