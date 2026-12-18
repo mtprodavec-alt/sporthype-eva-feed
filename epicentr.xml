@@ -6681,7 +6681,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3232863834" available="true" group_id="9900051">
+<offer id="3232863834" available="false" group_id="9900051">
     <url>https://fandr.prom.ua/p3232863834-razogrevochnye-sapozhki-dlya.html</url>
     <oldprice>1900</oldprice>
     <price>1100</price>
@@ -6691,9 +6691,9 @@
     <name>Разогревочные сапожки для танцев и балета Tiejian XS (32–35) утепленные черные</name>
     <name_ua>Розігрівальні чобітки для танців і балету Tiejian XS (32–35) утеплені чорні</name_ua>
     <vendorCode>DB-TJ-BK-XS</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="148674848" available="true" group_id="9900051">
+<offer id="148674848" available="false" group_id="9900051">
     <url>https://fandr.prom.ua/p3232863834-razogrevochnye-sapozhki-dlya.html</url>
     <oldprice>1900</oldprice>
     <price>1100</price>
@@ -6703,7 +6703,7 @@
     <name>Разогревочные сапожки для танцев и балета Tiejian XS (32–35) утепленные черные</name>
     <name_ua>Розігрівальні чобітки для танців і балету Tiejian XS (32–35) утеплені чорні</name_ua>
     <vendorCode>DB-TJ-BK-XS</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3232863835" available="true" group_id="700000070">
     <url>https://fandr.prom.ua/p3232863835-bokserski-binti-twn.html</url>
@@ -7621,7 +7621,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3232864054" available="false" group_id="9900051">
+<offer id="3232864054" available="true" group_id="9900051">
     <url>https://fandr.prom.ua/p3232864054-razogrevochnye-sapozhki-dlya.html</url>
     <price>1100</price>
     <currencyId>UAH</currencyId>
@@ -7630,9 +7630,9 @@
     <name>Разогревочные сапожки для танцев и балета Tiejian XS (32–35) утепленные розовые</name>
     <name_ua>Розігрівальні чобітки для танців і балету Tiejian XS (32–35) утеплені рожеві</name_ua>
     <vendorCode>DB-TJ-PK-XS</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="148675134" available="false" group_id="9900051">
+<offer id="148675134" available="true" group_id="9900051">
     <url>https://fandr.prom.ua/p3232864054-razogrevochnye-sapozhki-dlya.html</url>
     <price>1100</price>
     <currencyId>UAH</currencyId>
@@ -7641,7 +7641,7 @@
     <name>Разогревочные сапожки для танцев и балета Tiejian XS (32–35) утепленные розовые</name>
     <name_ua>Розігрівальні чобітки для танців і балету Tiejian XS (32–35) утеплені рожеві</name_ua>
     <vendorCode>DB-TJ-PK-XS</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="3232864055" available="true">
     <url>https://fandr.prom.ua/p3232864055-bokserski-binti-fistrage.html</url>
@@ -19769,7 +19769,7 @@
     <vendorCode>FR-SG2-BM</vendorCode>
     <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="3257872347" available="true" group_id="800000002">
+<offer id="3257872347" available="false" group_id="800000002">
     <url>https://fandr.prom.ua/p3257872347-detskaya-gornolyzhnaya-maska.html</url>
     <oldprice>1700</oldprice>
     <price>690</price>
@@ -19780,9 +19780,9 @@
     <name_ua>Дитяча гірськолижна маска F&amp;R KSG-C1 фотохромна Anti-Fog, чорна / срібляста</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-KSG-C1</vendorCode>
-    <quantity_in_stock>5</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="152589337" available="true" group_id="800000002">
+<offer id="152589337" available="false" group_id="800000002">
     <url>https://fandr.prom.ua/p3257872347-detskaya-gornolyzhnaya-maska.html</url>
     <oldprice>1700</oldprice>
     <price>690</price>
@@ -19793,7 +19793,7 @@
     <name_ua>Дитяча гірськолижна маска F&amp;R KSG-C1 фотохромна Anti-Fog, чорна / срібляста</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-KSG-C1</vendorCode>
-    <quantity_in_stock>5</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3257872348" available="false" group_id="800000002">
     <url>https://fandr.prom.ua/p3257872348-detskaya-gornolyzhnaya-maska.html</url>
@@ -21461,7 +21461,7 @@
     <vendorCode>FR-KSG2-C6-CASE</vendorCode>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="3257872416" available="true" group_id="800000018">
+<offer id="3257872416" available="false" group_id="800000018">
     <url>https://fandr.prom.ua/p3257872416-detskaya-gornolyzhnaya-maska.html</url>
     <oldprice>1900</oldprice>
     <price>890</price>
@@ -21472,9 +21472,9 @@
     <name_ua>Дитяча гірськолижна маска F&amp;R KSG-C1 фотохромна Anti-Fog, чорна / срібляста, з кейсом</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-KSG-C1-CASE</vendorCode>
-    <quantity_in_stock>5</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="152942471" available="true" group_id="800000018">
+<offer id="152942471" available="false" group_id="800000018">
     <url>https://fandr.prom.ua/p3257872416-detskaya-gornolyzhnaya-maska.html</url>
     <oldprice>1900</oldprice>
     <price>890</price>
@@ -21485,7 +21485,7 @@
     <name_ua>Дитяча гірськолижна маска F&amp;R KSG-C1 фотохромна Anti-Fog, чорна / срібляста, з кейсом</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-KSG-C1-CASE</vendorCode>
-    <quantity_in_stock>5</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3257872417" available="true" group_id="800000018">
     <url>https://fandr.prom.ua/p3257872417-detskaya-gornolyzhnaya-maska.html</url>
