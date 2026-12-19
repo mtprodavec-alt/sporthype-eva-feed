@@ -47405,7 +47405,7 @@
     <vendorCode>SG-OX-BK-L</vendorCode>
     <quantity_in_stock>60</quantity_in_stock>
   </offer>
-<offer id="3277385431" available="true" group_id="810020800">
+<offer id="3277385431" available="false" group_id="810020800">
     <url>https://fandr.prom.ua/p3277385431-perchatki-lyzhnye-zimnie.html</url>
     <price>390</price>
     <currencyId>UAH</currencyId>
@@ -47415,9 +47415,9 @@
     <name_ua>Рукавички лижні зимові сенсорні SKMW07 M утеплені чорні</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SKMW07-BK-M</vendorCode>
-    <quantity_in_stock>12</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="154193604" available="true" group_id="810020800">
+<offer id="154193604" available="false" group_id="810020800">
     <url>https://fandr.prom.ua/p3277385431-perchatki-lyzhnye-zimnie.html</url>
     <price>390</price>
     <currencyId>UAH</currencyId>
@@ -47427,7 +47427,7 @@
     <name_ua>Рукавички лижні зимові сенсорні SKMW07 M утеплені чорні</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SKMW07-BK-M</vendorCode>
-    <quantity_in_stock>12</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3277385432" available="true">
     <url>https://fandr.prom.ua/p3277385432-perchatki-lyzhnye-zimnie.html</url>
@@ -59663,7 +59663,7 @@
     <vendorCode>FR2627-04-30</vendorCode>
     <quantity_in_stock>6</quantity_in_stock>
   </offer>
-<offer id="3284853553" available="true" group_id="820000013">
+<offer id="3284853553" available="false" group_id="820000013">
     <url>https://fandr.prom.ua/p3284853553-detskaya-futbolnaya-forma.html</url>
     <oldprice>1000</oldprice>
     <price>650</price>
@@ -59674,9 +59674,9 @@
     <name_ua>Дитяча футбольна форма збірної Португалії Ronaldo №7 2026/2027 червоно-зелена (футболка + шорти) 2-в-1 Portugal Кріштіану</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR2627-06-24</vendorCode>
-    <quantity_in_stock>15</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="FR2627-06-24" available="true" group_id="820000013">
+<offer id="FR2627-06-24" available="false" group_id="820000013">
     <url>https://fandr.prom.ua/p3284853553-detskaya-futbolnaya-forma.html</url>
     <oldprice>1000</oldprice>
     <price>650</price>
@@ -59687,7 +59687,7 @@
     <name_ua>Дитяча футбольна форма збірної Португалії Ronaldo №7 2026/2027 червоно-зелена (футболка + шорти) 2-в-1 Portugal Кріштіану</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR2627-06-24</vendorCode>
-    <quantity_in_stock>15</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3284853555" available="false" group_id="820000016">
     <url>https://fandr.prom.ua/p3284853555-detskaya-futbolnaya-forma.html</url>
