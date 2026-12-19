@@ -13457,7 +13457,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3232864773" available="true" group_id="750000002">
+<offer id="3232864773" available="false" group_id="750000002">
     <url>https://fandr.prom.ua/p3232864773-balaklava-flisovaya-zimnyaya.html</url>
     <price>201</price>
     <currencyId>UAH</currencyId>
@@ -13466,9 +13466,9 @@
     <name>Балаклава флисовая зимняя DM-AA для полевых выходов и туризма One Size оливковая</name>
     <name_ua>Балаклава флісова зимова DM-AA для польових виходів і туризму One Size оливкова</name_ua>
     <vendorCode>FR-DMAA-04</vendorCode>
-    <quantity_in_stock>50</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="149414095" available="true" group_id="750000002">
+<offer id="149414095" available="false" group_id="750000002">
     <url>https://fandr.prom.ua/p3232864773-balaklava-flisovaya-zimnyaya.html</url>
     <price>201</price>
     <currencyId>UAH</currencyId>
@@ -13477,7 +13477,7 @@
     <name>Балаклава флисовая зимняя DM-AA для полевых выходов и туризма One Size оливковая</name>
     <name_ua>Балаклава флісова зимова DM-AA для польових виходів і туризму One Size оливкова</name_ua>
     <vendorCode>FR-DMAA-04</vendorCode>
-    <quantity_in_stock>50</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3232864774" available="true" group_id="700000018">
     <url>https://fandr.prom.ua/p3232864774-detskie-demisezonnye-krossovki.html</url>
@@ -47309,7 +47309,7 @@
     <name_ua>Компас планшетний професійний з візиром, дзеркалом та масштабною лінійкою для походів та виживання (армійський тип)</name_ua>
     <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="3277385425" available="true" group_id="810000104">
+<offer id="3277385425" available="false" group_id="810000104">
     <url>https://fandr.prom.ua/p3277385425-perchatki-lyzhnye-uteplennye.html</url>
     <price>440</price>
     <currencyId>UAH</currencyId>
@@ -47319,9 +47319,9 @@
     <name_ua>Рукавички лижні утеплені сенсорні M 26×10,5 см білі</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SG-OX-WH-M</vendorCode>
-    <quantity_in_stock>24</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="154163962" available="true" group_id="810000104">
+<offer id="154163962" available="false" group_id="810000104">
     <url>https://fandr.prom.ua/p3277385425-perchatki-lyzhnye-uteplennye.html</url>
     <price>440</price>
     <currencyId>UAH</currencyId>
@@ -47331,7 +47331,7 @@
     <name_ua>Рукавички лижні утеплені сенсорні M 26×10,5 см білі</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SG-OX-WH-M</vendorCode>
-    <quantity_in_stock>24</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3277385426" available="true" group_id="810000105">
     <url>https://fandr.prom.ua/p3277385426-perchatki-lyzhnye-uteplennye.html</url>
