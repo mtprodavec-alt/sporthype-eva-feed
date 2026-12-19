@@ -19921,7 +19921,7 @@
     <vendorCode>FR-KSG-C6</vendorCode>
     <quantity_in_stock>5</quantity_in_stock>
   </offer>
-<offer id="3257872353" available="true" group_id="800000003">
+<offer id="3257872353" available="false" group_id="800000003">
     <url>https://fandr.prom.ua/p3257872353-gornolyzhnaya-maska-and.html</url>
     <oldprice>2100</oldprice>
     <price>760</price>
@@ -19932,9 +19932,9 @@
     <name_ua>Гірськолижна маска F&amp;R KSG2-C1 OTG Anti-Fog UV400 унісекс, чорна / срібляста</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-KSG2-C1</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="152590527" available="true" group_id="800000003">
+<offer id="152590527" available="false" group_id="800000003">
     <url>https://fandr.prom.ua/p3257872353-gornolyzhnaya-maska-and.html</url>
     <oldprice>2100</oldprice>
     <price>760</price>
@@ -19945,7 +19945,7 @@
     <name_ua>Гірськолижна маска F&amp;R KSG2-C1 OTG Anti-Fog UV400 унісекс, чорна / срібляста</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-KSG2-C1</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3257872354" available="true" group_id="800000003">
     <url>https://fandr.prom.ua/p3257872354-gornolyzhnaya-maska-and.html</url>
@@ -21305,7 +21305,7 @@
     <vendorCode>FR-SG2-BM-CASE</vendorCode>
     <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="3257872410" available="true" group_id="800000017">
+<offer id="3257872410" available="false" group_id="800000017">
     <url>https://fandr.prom.ua/p3257872410-gornolyzhnaya-maska-and.html</url>
     <oldprice>2300</oldprice>
     <price>960</price>
@@ -21316,9 +21316,9 @@
     <name_ua>Гірськолижна маска F&amp;R KSG2-C1 OTG Anti-Fog UV400 унісекс, чорна / срібляста, з кейсом</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-KSG2-C1-CASE</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="152942457" available="true" group_id="800000017">
+<offer id="152942457" available="false" group_id="800000017">
     <url>https://fandr.prom.ua/p3257872410-gornolyzhnaya-maska-and.html</url>
     <oldprice>2300</oldprice>
     <price>960</price>
@@ -21329,7 +21329,7 @@
     <name_ua>Гірськолижна маска F&amp;R KSG2-C1 OTG Anti-Fog UV400 унісекс, чорна / срібляста, з кейсом</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-KSG2-C1-CASE</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3257872411" available="true" group_id="800000017">
     <url>https://fandr.prom.ua/p3257872411-gornolyzhnaya-maska-and.html</url>
@@ -47549,7 +47549,7 @@
     <vendorCode>SKMW07-GY-L</vendorCode>
     <quantity_in_stock>24</quantity_in_stock>
   </offer>
-<offer id="3277385435" available="true">
+<offer id="3277385435" available="false">
     <url>https://fandr.prom.ua/p3277385435-perchatki-lyzhnye-zimnie.html</url>
     <price>390</price>
     <currencyId>UAH</currencyId>
@@ -47559,9 +47559,9 @@
     <name_ua>Рукавички лижні зимові сенсорні SKMW07 M утеплені молочні</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SKMW07-IV-M</vendorCode>
-    <quantity_in_stock>24</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="154194694" available="true">
+<offer id="154194694" available="false">
     <url>https://fandr.prom.ua/p3277385435-perchatki-lyzhnye-zimnie.html</url>
     <price>390</price>
     <currencyId>UAH</currencyId>
@@ -47571,7 +47571,7 @@
     <name_ua>Рукавички лижні зимові сенсорні SKMW07 M утеплені молочні</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SKMW07-IV-M</vendorCode>
-    <quantity_in_stock>24</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3277385436" available="true">
     <url>https://fandr.prom.ua/p3277385436-perchatki-lyzhnye-zimnie.html</url>
@@ -47669,7 +47669,7 @@
     <vendorCode>SKMW07-PK-M</vendorCode>
     <quantity_in_stock>12</quantity_in_stock>
   </offer>
-<offer id="3277385440" available="true">
+<offer id="3277385440" available="false">
     <url>https://fandr.prom.ua/p3277385440-perchatki-lyzhnye-zimnie.html</url>
     <price>390</price>
     <currencyId>UAH</currencyId>
@@ -47679,9 +47679,9 @@
     <name_ua>Рукавички лижні зимові сенсорні SKMW07 M утеплені чорно-рожеві</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SKMW07-BP-M</vendorCode>
-    <quantity_in_stock>24</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="154196180" available="true">
+<offer id="154196180" available="false">
     <url>https://fandr.prom.ua/p3277385440-perchatki-lyzhnye-zimnie.html</url>
     <price>390</price>
     <currencyId>UAH</currencyId>
@@ -47691,7 +47691,7 @@
     <name_ua>Рукавички лижні зимові сенсорні SKMW07 M утеплені чорно-рожеві</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SKMW07-BP-M</vendorCode>
-    <quantity_in_stock>24</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3277385442" available="false" group_id="810000109">
     <url>https://fandr.prom.ua/p3277385442-zhenskij-gorodskoj-ryukzak.html</url>
