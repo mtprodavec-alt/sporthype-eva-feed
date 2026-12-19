@@ -8149,7 +8149,7 @@
     <vendor>Velo</vendor>
     <quantity_in_stock>2</quantity_in_stock>
   </offer>
-<offer id="3232864078" available="true" group_id="700000034">
+<offer id="3232864078" available="false" group_id="700000034">
     <url>https://fandr.prom.ua/p3232864078-muzhskie-plavatelnye-shorty.html</url>
     <price>450</price>
     <currencyId>UAH</currencyId>
@@ -8157,9 +8157,9 @@
     <picture>https://images.prom.ua/7788718785_muzhskie-plavatelnye-shorty.jpg</picture>
     <name>Мужские плавательные шорты для бассейна и моря – быстросохнущие спортивные шорты с карманами (р. 4XL (ua -56) цвет черный )</name>
     <name_ua>Чоловічі плавальні шорти для басейну та моря – швидковисихаючі спортивні шорти з кишенями (р. 4XL (ua -56) колір чорний )</name_ua>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="114333499" available="true" group_id="700000034">
+<offer id="114333499" available="false" group_id="700000034">
     <url>https://fandr.prom.ua/p3232864078-muzhskie-plavatelnye-shorty.html</url>
     <price>450</price>
     <currencyId>UAH</currencyId>
@@ -8167,7 +8167,7 @@
     <picture>https://images.prom.ua/7788718785_muzhskie-plavatelnye-shorty.jpg</picture>
     <name>Мужские плавательные шорты для бассейна и моря – быстросохнущие спортивные шорты с карманами (р. 4XL (ua -56) цвет черный )</name>
     <name_ua>Чоловічі плавальні шорти для басейну та моря – швидковисихаючі спортивні шорти з кишенями (р. 4XL (ua -56) колір чорний )</name_ua>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3232864079" available="true" group_id="700000008">
     <url>https://fandr.prom.ua/p3232864079-shvidki-bokserski-binti.html</url>
