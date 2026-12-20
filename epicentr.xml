@@ -11492,7 +11492,7 @@
     <name_ua>Льодоступи для взуття з 5 металевими шипами L, чорні, 1 пара</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SH-ICE-5-L-BK</vendorCode>
-    <quantity_in_stock>200</quantity_in_stock>
+    <quantity_in_stock>3</quantity_in_stock>
   </offer>
 <offer id="150296337" available="true" group_id="700000091">
     <url>https://fandr.prom.ua/p3232864574-ledostupy-dlya-obuvi.html</url>
@@ -11505,7 +11505,7 @@
     <name_ua>Льодоступи для взуття з 5 металевими шипами L, чорні, 1 пара</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SH-ICE-5-L-BK</vendorCode>
-    <quantity_in_stock>200</quantity_in_stock>
+    <quantity_in_stock>3</quantity_in_stock>
   </offer>
 <offer id="3232864575" available="true" group_id="700000018">
     <url>https://fandr.prom.ua/p3232864575-detskie-demisezonnye-krossovki.html</url>
@@ -17099,7 +17099,7 @@
     <vendorCode>FR-WF-XM-04</vendorCode>
     <quantity_in_stock>20</quantity_in_stock>
   </offer>
-<offer id="3232865260" available="false" group_id="750000007">
+<offer id="3232865260" available="true" group_id="750000007">
     <url>https://fandr.prom.ua/p3232865260-ledostupy-dlya-obuvi.html</url>
     <price>790</price>
     <currencyId>UAH</currencyId>
@@ -17109,9 +17109,9 @@
     <name_ua>Льодоступи для взуття з 10 металевими шипами L (40–43), чорні, 1 пара</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SH-ICE-10-L-BK</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>3</quantity_in_stock>
   </offer>
-<offer id="150297890" available="false" group_id="750000007">
+<offer id="150297890" available="true" group_id="750000007">
     <url>https://fandr.prom.ua/p3232865260-ledostupy-dlya-obuvi.html</url>
     <price>790</price>
     <currencyId>UAH</currencyId>
@@ -17121,7 +17121,7 @@
     <name_ua>Льодоступи для взуття з 10 металевими шипами L (40–43), чорні, 1 пара</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SH-ICE-10-L-BK</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>3</quantity_in_stock>
   </offer>
 <offer id="3232865261" available="true" group_id="700000056">
     <url>https://fandr.prom.ua/p3232865261-krosivki-visoki-dityachi.html</url>
