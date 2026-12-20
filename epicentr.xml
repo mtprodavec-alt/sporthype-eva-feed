@@ -16161,7 +16161,7 @@
     <vendorCode>DB-TJ-PK-S</vendorCode>
     <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="3232865220" available="false" group_id="700000091">
+<offer id="3232865220" available="true" group_id="700000091">
     <url>https://fandr.prom.ua/p3232865220-ledostupy-dlya-obuvi.html</url>
     <price>381</price>
     <currencyId>UAH</currencyId>
@@ -16171,9 +16171,9 @@
     <name_ua>Льодоступи для взуття з 5 металевими шипами M, чорні, 1 пара</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SH-ICE-5-M-BK</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>2</quantity_in_stock>
   </offer>
-<offer id="150296288" available="false" group_id="700000091">
+<offer id="150296288" available="true" group_id="700000091">
     <url>https://fandr.prom.ua/p3232865220-ledostupy-dlya-obuvi.html</url>
     <price>381</price>
     <currencyId>UAH</currencyId>
@@ -16183,7 +16183,7 @@
     <name_ua>Льодоступи для взуття з 5 металевими шипами M, чорні, 1 пара</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SH-ICE-5-M-BK</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>2</quantity_in_stock>
   </offer>
 <offer id="3232865221" available="true" group_id="730000003">
     <url>https://fandr.prom.ua/p3232865221-shvidki-bokserski-binti.html</url>
