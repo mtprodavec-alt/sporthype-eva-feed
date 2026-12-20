@@ -41401,7 +41401,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="3277385149" available="true" group_id="810000071">
+<offer id="3277385149" available="false" group_id="810000071">
     <url>https://fandr.prom.ua/p3277385149-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -41410,9 +41410,9 @@
     <name>Детская футбольная форма Аль-Наср (Al-Nassr) Роналду №7 (Ronaldo 7), желто-синяя, комплект 2 в 1 (футболка + ш</name>
     <name_ua>Дитяча форма Аль-Наср Роналду №7, жовто-синя, 2 в 1, 24 (130-140 см)</name_ua>
     <vendor>FRE</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="AN-R7-YLW-24" available="true" group_id="810000071">
+<offer id="AN-R7-YLW-24" available="false" group_id="810000071">
     <url>https://fandr.prom.ua/p3277385149-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -41421,7 +41421,7 @@
     <name>Детская футбольная форма Аль-Наср (Al-Nassr) Роналду №7 (Ronaldo 7), желто-синяя, комплект 2 в 1 (футболка + ш</name>
     <name_ua>Дитяча форма Аль-Наср Роналду №7, жовто-синя, 2 в 1, 24 (130-140 см)</name_ua>
     <vendor>FRE</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3277385150" available="true" group_id="810000071">
     <url>https://fandr.prom.ua/p3277385150-detskaya-futbolnaya-forma.html</url>
