@@ -47357,7 +47357,7 @@
     <vendorCode>SG-OX-WH-L</vendorCode>
     <quantity_in_stock>12</quantity_in_stock>
   </offer>
-<offer id="3277385427" available="true" group_id="810000104">
+<offer id="3277385427" available="false" group_id="810000104">
     <url>https://fandr.prom.ua/p3277385427-perchatki-lyzhnye-uteplennye.html</url>
     <price>440</price>
     <currencyId>UAH</currencyId>
@@ -47367,9 +47367,9 @@
     <name_ua>Рукавички лижні утеплені сенсорні M 26×10,5 см чорні</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SG-OX-BK-M</vendorCode>
-    <quantity_in_stock>24</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="154163987" available="true" group_id="810000104">
+<offer id="154163987" available="false" group_id="810000104">
     <url>https://fandr.prom.ua/p3277385427-perchatki-lyzhnye-uteplennye.html</url>
     <price>440</price>
     <currencyId>UAH</currencyId>
@@ -47379,7 +47379,7 @@
     <name_ua>Рукавички лижні утеплені сенсорні M 26×10,5 см чорні</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SG-OX-BK-M</vendorCode>
-    <quantity_in_stock>24</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3277385428" available="true" group_id="810000105">
     <url>https://fandr.prom.ua/p3277385428-perchatki-lyzhnye-uteplennye.html</url>
