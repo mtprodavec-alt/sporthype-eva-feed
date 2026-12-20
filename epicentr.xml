@@ -18867,7 +18867,7 @@
     <vendorCode>FGB-GY-12-H</vendorCode>
     <quantity_in_stock>20</quantity_in_stock>
   </offer>
-<offer id="3257872308" available="true" group_id="720000002">
+<offer id="3257872308" available="false" group_id="720000002">
     <url>https://fandr.prom.ua/p3257872308-lyzhnye-noski-vysokie.html</url>
     <oldprice>390</oldprice>
     <price>189</price>
@@ -18877,9 +18877,9 @@
     <name>Лыжные носки высокие с махровой стопой 39–45 черно-серые</name>
     <name_ua>Лижні шкарпетки високі з махровою стопою 39–45 чорно-сірі</name_ua>
     <vendor>FRE</vendor>
-    <quantity_in_stock>4</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="122449554" available="true" group_id="720000002">
+<offer id="122449554" available="false" group_id="720000002">
     <url>https://fandr.prom.ua/p3257872308-lyzhnye-noski-vysokie.html</url>
     <oldprice>390</oldprice>
     <price>189</price>
@@ -18889,7 +18889,7 @@
     <name>Лыжные носки высокие с махровой стопой 39–45 черно-серые</name>
     <name_ua>Лижні шкарпетки високі з махровою стопою 39–45 чорно-сірі</name_ua>
     <vendor>FRE</vendor>
-    <quantity_in_stock>4</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3257872309" available="true" group_id="720000002">
     <url>https://fandr.prom.ua/p3257872309-lyzhnye-noski-vysokie.html</url>
