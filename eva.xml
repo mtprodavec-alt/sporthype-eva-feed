@@ -12732,10 +12732,10 @@ PC
 <param name="Колір лінз" paramid="104303">Сріблястий</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3257872343" available="true" group_id="80000000102">
+<offer id="3257872343" available="false" group_id="80000000102">
 <price>790</price>
 <price_old>2000</price_old>
-<stock_quantity>10</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>115811</categoryId>
 <picture>https://images.prom.ua/7850473111_gornolyzhnaya-maska-f-and-r.jpg</picture>
@@ -12961,10 +12961,10 @@ PC
 <param name="Колір лінз" paramid="104303">Сріблястий</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3257872354" available="true" group_id="80000000302">
+<offer id="3257872354" available="false" group_id="80000000302">
 <price>760</price>
 <price_old>2100</price_old>
-<stock_quantity>10</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>115811</categoryId>
 <picture>https://images.prom.ua/7850477057_gornolyzhnaya-maska-f-and-r.jpg</picture>
