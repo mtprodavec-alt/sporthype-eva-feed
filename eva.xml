@@ -77903,9 +77903,9 @@ XXL122109.5
 <param name="Матеріал основи" paramid="105043">Дерево</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3284852334" available="false">
+<offer id="3284852334" available="true">
 <price>1100</price>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>121874</categoryId>
 <picture>https://images.prom.ua/7910778873_nabor-dlya-nastolnogo.jpg</picture>
