@@ -60527,7 +60527,7 @@
     <vendorCode>FR2627-08-22</vendorCode>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="3284853576" available="true" group_id="820000012">
+<offer id="3284853576" available="false" group_id="820000012">
     <url>https://fandr.prom.ua/p3284853576-detskaya-futbolnaya-forma.html</url>
     <oldprice>1000</oldprice>
     <price>650</price>
@@ -60538,9 +60538,9 @@
     <name_ua>Дитяча футбольна форма FC Barcelona Lamine Yamal №10 2026/2027 чорно-фіолетова (футболка + шорти) 2-в-1 Барселона Ламін Ямаль,</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR2627-03-18</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="FR2627-03-18" available="true" group_id="820000012">
+<offer id="FR2627-03-18" available="false" group_id="820000012">
     <url>https://fandr.prom.ua/p3284853576-detskaya-futbolnaya-forma.html</url>
     <oldprice>1000</oldprice>
     <price>650</price>
@@ -60551,7 +60551,7 @@
     <name_ua>Дитяча футбольна форма FC Barcelona Lamine Yamal №10 2026/2027 чорно-фіолетова (футболка + шорти) 2-в-1 Барселона Ламін Ямаль,</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR2627-03-18</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3284853525" available="true" group_id="820000012">
     <url>https://fandr.prom.ua/p3284853525-detskaya-futbolnaya-forma.html</url>
@@ -60968,7 +60968,7 @@
     <name_ua>Ворота футбольні дитячі складані 2 в 1 з мішенню 120×80×80 см чорно-сині із сумкою</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>FG-120-BB</vendorCode>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>9</quantity_in_stock>
   </offer>
 <offer id="154927029" available="true" group_id="820000018">
     <url>https://fandr.prom.ua/p3284857072-vorota-futbolnye-detskie.html</url>
@@ -60981,7 +60981,7 @@
     <name_ua>Ворота футбольні дитячі складані 2 в 1 з мішенню 120×80×80 см чорно-сині із сумкою</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>FG-120-BB</vendorCode>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>9</quantity_in_stock>
   </offer>
 <offer id="3284857071" available="true" group_id="820000018">
     <url>https://fandr.prom.ua/p3284857071-vorota-futbolnye-detskie.html</url>
