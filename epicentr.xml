@@ -9271,7 +9271,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3232864126" available="true" group_id="700000034">
+<offer id="3232864126" available="false" group_id="700000034">
     <url>https://fandr.prom.ua/p3232864126-muzhskie-plavatelnye-shorty.html</url>
     <price>490</price>
     <currencyId>UAH</currencyId>
@@ -9279,9 +9279,9 @@
     <picture>https://images.prom.ua/7788718785_muzhskie-plavatelnye-shorty.jpg</picture>
     <name>Мужские плавательные шорты для бассейна и моря – быстросохнущие спортивные шорты с карманами (р. 5XL (ua -58) цвет черный )</name>
     <name_ua>Чоловічі плавальні шорти для басейну та моря – швидковисихаючі спортивні шорти з кишенями (р. 5XL (ua -58) колір чорний )</name_ua>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="114333505" available="true" group_id="700000034">
+<offer id="114333505" available="false" group_id="700000034">
     <url>https://fandr.prom.ua/p3232864126-muzhskie-plavatelnye-shorty.html</url>
     <price>490</price>
     <currencyId>UAH</currencyId>
@@ -9289,7 +9289,7 @@
     <picture>https://images.prom.ua/7788718785_muzhskie-plavatelnye-shorty.jpg</picture>
     <name>Мужские плавательные шорты для бассейна и моря – быстросохнущие спортивные шорты с карманами (р. 5XL (ua -58) цвет черный )</name>
     <name_ua>Чоловічі плавальні шорти для басейну та моря – швидковисихаючі спортивні шорти з кишенями (р. 5XL (ua -58) колір чорний )</name_ua>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3232864127" available="true" group_id="700000002">
     <url>https://fandr.prom.ua/p3232864127-detskie-demisezonnye-krossovki.html</url>
@@ -19947,7 +19947,7 @@
     <vendorCode>FR-KSG2-C1</vendorCode>
     <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="3257872354" available="true" group_id="800000003">
+<offer id="3257872354" available="false" group_id="800000003">
     <url>https://fandr.prom.ua/p3257872354-gornolyzhnaya-maska-and.html</url>
     <oldprice>2100</oldprice>
     <price>760</price>
@@ -19958,9 +19958,9 @@
     <name_ua>Гірськолижна маска F&amp;R KSG2-C2 OTG Anti-Fog UV400 унісекс, чорна / сіра</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-KSG2-C2</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="152590530" available="true" group_id="800000003">
+<offer id="152590530" available="false" group_id="800000003">
     <url>https://fandr.prom.ua/p3257872354-gornolyzhnaya-maska-and.html</url>
     <oldprice>2100</oldprice>
     <price>760</price>
@@ -19971,7 +19971,7 @@
     <name_ua>Гірськолижна маска F&amp;R KSG2-C2 OTG Anti-Fog UV400 унісекс, чорна / сіра</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-KSG2-C2</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3257872355" available="true" group_id="800000003">
     <url>https://fandr.prom.ua/p3257872355-gornolyzhnaya-maska-and.html</url>
