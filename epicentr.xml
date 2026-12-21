@@ -419,7 +419,7 @@
     <name_ua>Боксерські бинти MIKETYSON BO-7977, довжина 3 м, колір Фіолетовий, набір із 3 комплектів по 2 шт</name_ua>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3232863078" available="true">
+<offer id="3232863078" available="false">
     <url>https://fandr.prom.ua/p3232863078-bokserski-binti-zelart.html</url>
     <oldprice>2405</oldprice>
     <price>481</price>
@@ -430,9 +430,9 @@
     <name_ua>Боксерські бинти Zelart 4456R-118, довжина 3 м, колір Чорно-білий, набір із 3 комплектів по 2 шт</name_ua>
     <vendor>Zelart</vendor>
     <vendorCode>PLN-OPT-SET3-4456R-118</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="PLN8BFC2ADAC75884C02800" available="true">
+<offer id="PLN8BFC2ADAC75884C02800" available="false">
     <url>https://fandr.prom.ua/p3232863078-bokserski-binti-zelart.html</url>
     <oldprice>2405</oldprice>
     <price>481</price>
@@ -443,7 +443,7 @@
     <name_ua>Боксерські бинти Zelart 4456R-118, довжина 3 м, колір Чорно-білий, набір із 3 комплектів по 2 шт</name_ua>
     <vendor>Zelart</vendor>
     <vendorCode>PLN-OPT-SET3-4456R-118</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3232863079" available="true" group_id="700000006">
     <url>https://fandr.prom.ua/p3232863079-uggi-dityachi-zimovi.html</url>
@@ -61513,7 +61513,7 @@
     <vendorCode>088-Black-M</vendorCode>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="3310878183" available="true" group_id="832640002">
+<offer id="3310878183" available="false" group_id="832640002">
     <url>https://fandr.prom.ua/p3310878183-konki-ledovye-razdvizhnye.html</url>
     <price>2400</price>
     <currencyId>UAH</currencyId>
@@ -61523,9 +61523,9 @@
     <name_ua>Ковзани льодові розсувні утеплені хутром XL (43-46) Чорні (088-Black)</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>088-Black-XL</vendorCode>
-    <quantity_in_stock>5</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="088-Black-XL" available="true" group_id="832640002">
+<offer id="088-Black-XL" available="false" group_id="832640002">
     <url>https://fandr.prom.ua/p3310878183-konki-ledovye-razdvizhnye.html</url>
     <price>2400</price>
     <currencyId>UAH</currencyId>
@@ -61535,7 +61535,7 @@
     <name_ua>Ковзани льодові розсувні утеплені хутром XL (43-46) Чорні (088-Black)</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>088-Black-XL</vendorCode>
-    <quantity_in_stock>5</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3310878184" available="true" group_id="832313837">
     <url>https://fandr.prom.ua/p3310878184-chehly-zaschitnye-lezviya.html</url>
