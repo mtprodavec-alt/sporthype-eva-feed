@@ -12635,7 +12635,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3232864738" available="true" group_id="770000043">
+<offer id="3232864738" available="false" group_id="770000043">
     <url>https://fandr.prom.ua/p3232864738-kapa-dlya-boksa.html</url>
     <oldprice>500</oldprice>
     <price>290</price>
@@ -12645,9 +12645,9 @@
     <name>Капа для бокса и ММА Predator трёхслойная с гелевым слоем, усиленная защита челюсти, канал для дыхания, футляр в комплекте,</name>
     <name_ua>Капа для боксу та ММА Predator тришарова з гелевим шаром, посилений захист щелепи, канал для дихання, футляр у комплекті,</name_ua>
     <vendor>Venum</vendor>
-    <quantity_in_stock>4</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="126335107" available="true" group_id="770000043">
+<offer id="126335107" available="false" group_id="770000043">
     <url>https://fandr.prom.ua/p3232864738-kapa-dlya-boksa.html</url>
     <oldprice>500</oldprice>
     <price>290</price>
@@ -12657,7 +12657,7 @@
     <name>Капа для бокса и ММА Predator трёхслойная с гелевым слоем, усиленная защита челюсти, канал для дыхания, футляр в комплекте,</name>
     <name_ua>Капа для боксу та ММА Predator тришарова з гелевим шаром, посилений захист щелепи, канал для дихання, футляр у комплекті,</name_ua>
     <vendor>Venum</vendor>
-    <quantity_in_stock>4</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3232864739" available="true" group_id="700000005">
     <url>https://fandr.prom.ua/p3232864739-detskie-demisezonnye-krossovki.html</url>
