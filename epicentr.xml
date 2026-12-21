@@ -18387,7 +18387,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="3232865541" available="true" group_id="780000053">
+<offer id="3232865541" available="false" group_id="780000053">
     <url>https://fandr.prom.ua/p3232865541-muzhskie-plavatelnye-shorty.html</url>
     <oldprice>950</oldprice>
     <price>450</price>
@@ -18396,9 +18396,9 @@
     <picture>https://images.prom.ua/7788730581_muzhskie-plavatelnye-shorty.jpg</picture>
     <name>Мужские плавательные шорты для купания и пляжа черные с неоновым поясом быстросохнущие (р. XL)</name>
     <name_ua>Чоловічі плавальні шорти для купання та пляжу чорні з неоновим поясом швидковисихаючі (р. XL)</name_ua>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="128422538" available="true" group_id="780000053">
+<offer id="128422538" available="false" group_id="780000053">
     <url>https://fandr.prom.ua/p3232865541-muzhskie-plavatelnye-shorty.html</url>
     <oldprice>950</oldprice>
     <price>450</price>
@@ -18407,7 +18407,7 @@
     <picture>https://images.prom.ua/7788730581_muzhskie-plavatelnye-shorty.jpg</picture>
     <name>Мужские плавательные шорты для купания и пляжа черные с неоновым поясом быстросохнущие (р. XL)</name>
     <name_ua>Чоловічі плавальні шорти для купання та пляжу чорні з неоновим поясом швидковисихаючі (р. XL)</name_ua>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3232865542" available="true" group_id="760000027">
     <url>https://fandr.prom.ua/p3232865542-meshki-dlya-rassady.html</url>
