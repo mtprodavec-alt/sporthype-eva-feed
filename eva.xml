@@ -12295,9 +12295,9 @@ PC
 <param name="Особливості" paramid="100090">У чохлі</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3257872321" available="true" group_id="76000003104">
+<offer id="3257872321" available="false" group_id="76000003104">
 <price>269</price>
-<stock_quantity>10</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>109405</categoryId>
 <picture>https://images.prom.ua/7850467300_rushnik-sportivnij-z.jpg</picture>
