@@ -58383,7 +58383,7 @@
     <vendorCode>LOKI-K3000-FL</vendorCode>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3284852334" available="true">
+<offer id="3284852334" available="false">
     <url>https://fandr.prom.ua/p3284852334-nabor-dlya-nastolnogo.html</url>
     <price>1100</price>
     <currencyId>UAH</currencyId>
@@ -58393,9 +58393,9 @@
     <name_ua>Набір для настільного тенісу HUIESON X3 3 Star 2 ракетки FL 3 м’ячі та чохол</name_ua>
     <vendor>Huieson</vendor>
     <vendorCode>HUI-X3-FL-SET</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="154927074" available="true">
+<offer id="154927074" available="false">
     <url>https://fandr.prom.ua/p3284852334-nabor-dlya-nastolnogo.html</url>
     <price>1100</price>
     <currencyId>UAH</currencyId>
@@ -58405,7 +58405,7 @@
     <name_ua>Набір для настільного тенісу HUIESON X3 3 Star 2 ракетки FL 3 м’ячі та чохол</name_ua>
     <vendor>Huieson</vendor>
     <vendorCode>HUI-X3-FL-SET</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3284852335" available="false">
     <url>https://fandr.prom.ua/p3284852335-raketka-dlya-nastolnogo.html</url>
