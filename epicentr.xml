@@ -58407,7 +58407,7 @@
     <vendorCode>HUI-X3-FL-SET</vendorCode>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3284852335" available="true">
+<offer id="3284852335" available="false">
     <url>https://fandr.prom.ua/p3284852335-raketka-dlya-nastolnogo.html</url>
     <oldprice>2000</oldprice>
     <price>790</price>
@@ -58418,9 +58418,9 @@
     <name_ua>Ракетка для настільного тенісу HUIESON 5 Star HS-WX карбонова з довгою ручкою та чохлом</name_ua>
     <vendor>Huieson</vendor>
     <vendorCode>HS-WX-FL</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="154927104" available="true">
+<offer id="154927104" available="false">
     <url>https://fandr.prom.ua/p3284852335-raketka-dlya-nastolnogo.html</url>
     <oldprice>2000</oldprice>
     <price>790</price>
@@ -58431,7 +58431,7 @@
     <name_ua>Ракетка для настільного тенісу HUIESON 5 Star HS-WX карбонова з довгою ручкою та чохлом</name_ua>
     <vendor>Huieson</vendor>
     <vendorCode>HS-WX-FL</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3284852336" available="true">
     <url>https://fandr.prom.ua/p3284852336-raketka-dlya-nastolnogo.html</url>
