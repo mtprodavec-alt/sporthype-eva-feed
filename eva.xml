@@ -83367,6 +83367,15 @@ XXL122109.5
 <param name="Особливості" paramid="100090">Регульовані</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
+<offer id="LC7df1da2df064b287dc8007" available="true"><price>1303</price><stock_quantity>5</stock_quantity><currencyId>UAH</currencyId><categoryId>122071</categoryId><article>Juk-7F4FBB40A04A80</article><vendor>Baili</vendor><country_of_origin>Китай</country_of_origin><name>Набор для дартса Baili BL-27118 с магнитными дротиками двух цветов</name><description>Для игры вдвоём в наборе Baili BL-27118 есть по три дротика каждого цвета. Один игрок может взять красные, другой — жёлтые. По цвету оперения видно, кому принадлежит каждое попадание.
+
+Для первой партии можно выбрать поле с цветными кольцами. На нём количество очков растёт от единицы на внешней белой полосе до десятки в центре. Для игры по секторам достаточно повернуть мишень другой стороной и снова закрепить её на стене.
+
+В набор входят одна двусторонняя мишень номинальным диаметром 18 дюймов и шесть дротиков с магнитными наконечниками. Всё упаковано в цветную картонную коробку.</description><name_ua>Набір для дартсу Baili BL-27118 з магнітними дротиками двох кольорів (Juk-7F4FBB40A04A80)</name_ua><description_ua>Для гри вдвох у наборі Baili BL-27118 є по три дротики кожного кольору. Один гравець може взяти червоні, інший — жовті. За кольором оперення видно, кому належить кожне влучання.
+
+Для першої партії можна вибрати поле з кольоровими кільцями. На ньому очки зростають від одиниці на зовнішній білій смузі до десятки в центрі. Для гри за секторами достатньо повернути мішень іншим боком і знову закріпити її на стіні.
+
+До набору входять одна двостороння мішень номінальним діаметром 18 дюймів і шість дротиків із магнітними наконечниками. Усе упаковано в кольорову картонну коробку.</description_ua><picture>https://46.62.221.21/catalog-photo.jpg?id=h_rTP7TyEeyNR7qjfcKCYcIZweJLOvfps-Mka1B_2qM&amp;square=1</picture><picture>https://46.62.221.21/catalog-photo.jpg?id=dSKa4234OZ_zF979lUL5vX3q58WjElE6lj-mAtyMa0M&amp;square=1</picture><picture>https://46.62.221.21/catalog-photo.jpg?id=qLSC1ezvAtf6M4BUd-Xdl15VJG0-ZJeXKWWrvXG7P84&amp;square=1</picture><picture>https://46.62.221.21/catalog-photo.jpg?id=BMtOUUsTX2JCV_QhMqmqRRBDkY4CdTqDt8Gf2N0TtNU&amp;square=1</picture><picture>https://46.62.221.21/catalog-photo.jpg?id=76baZLOs93XLsqggemXQzAx5yIRxarRLAnDw-nHGwQE&amp;square=1</picture><picture>https://46.62.221.21/catalog-photo.jpg?id=zSceOigrty27Ois_jJslC54ZDCBoIA2bNnRuh53zoYY&amp;square=1</picture><picture>https://46.62.221.21/catalog-photo.jpg?id=hj0_fkptJ6StgUR-jv47i_FCT6y397SblHLb8-rPS5M&amp;square=1</picture><param name="Тип">Набір із двосторонньою мішенню</param><param name="Вид">Магнітний дартс</param><param name="Діаметр">18 дюймів (45,72 см)</param><param name="Кількість в упаковці">1 набір (1 мішень і 6 дротиків)</param><param name="Матеріал мішені">Пластик із магнітною накладкою</param><param name="Матеріал дротика">Хвостовик із поліетилену (PE), магнітний наконечник</param><param name="Призначення">Гра в дартс і тренування влучності</param></offer>
 </offers>
 </shop>
 </yml_catalog>
