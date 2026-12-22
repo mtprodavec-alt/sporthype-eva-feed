@@ -41973,7 +41973,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="3277385183" available="true" group_id="810000083">
+<offer id="3277385183" available="false" group_id="810000083">
     <url>https://fandr.prom.ua/p3277385183-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -41982,9 +41982,9 @@
     <name>Детская футбольная форма сборной Аргентины (Argentina) Месси №10 (Messi 10), бело-голубая с черными шортами, к</name>
     <name_ua>Дитяча форма збірної Аргентини Мессі №10, біло-блакитна з чорними шортами, 2 в 1, 26 (140-150 см)</name_ua>
     <vendor>FRE</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="AR-M10-WHT-26" available="true" group_id="810000083">
+<offer id="AR-M10-WHT-26" available="false" group_id="810000083">
     <url>https://fandr.prom.ua/p3277385183-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -41993,7 +41993,7 @@
     <name>Детская футбольная форма сборной Аргентины (Argentina) Месси №10 (Messi 10), бело-голубая с черными шортами, к</name>
     <name_ua>Дитяча форма збірної Аргентини Мессі №10, біло-блакитна з чорними шортами, 2 в 1, 26 (140-150 см)</name_ua>
     <vendor>FRE</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3277385185" available="true" group_id="810000084">
     <url>https://fandr.prom.ua/p3277385185-detskaya-futbolnaya-forma.html</url>
