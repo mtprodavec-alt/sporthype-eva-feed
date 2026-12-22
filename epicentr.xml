@@ -19157,7 +19157,7 @@
     <vendorCode>SH-MFT002-LILAC-76X152</vendorCode>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="3257872321" available="true" group_id="760000031">
+<offer id="3257872321" available="false" group_id="760000031">
     <url>https://fandr.prom.ua/p3257872321-rushnik-sportivnij-mikrofibri.html</url>
     <price>269</price>
     <currencyId>UAH</currencyId>
@@ -19166,9 +19166,9 @@
     <name>Рушник спортивний з мікрофібри швидковисихаючий у чохлі 40×80 см, рожевий</name>
     <name_ua>Рушник спортивний з мікрофібри швидковисихаючий у чохлі 40×80 см, рожевий</name_ua>
     <vendorCode>SH-MFT002-PINK-40X80</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="152589594" available="true" group_id="760000031">
+<offer id="152589594" available="false" group_id="760000031">
     <url>https://fandr.prom.ua/p3257872321-rushnik-sportivnij-mikrofibri.html</url>
     <price>269</price>
     <currencyId>UAH</currencyId>
@@ -19177,7 +19177,7 @@
     <name>Рушник спортивний з мікрофібри швидковисихаючий у чохлі 40×80 см, рожевий</name>
     <name_ua>Рушник спортивний з мікрофібри швидковисихаючий у чохлі 40×80 см, рожевий</name_ua>
     <vendorCode>SH-MFT002-PINK-40X80</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3257872322" available="true" group_id="770000000">
     <url>https://fandr.prom.ua/p3257872322-rushnik-sportivnij-mikrofibri.html</url>
