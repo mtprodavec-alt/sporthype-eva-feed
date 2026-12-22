@@ -14542,10 +14542,10 @@ PC
 <param name="Колір лінз" paramid="104303">Хамелеон (фотохромний)</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3257872417" available="true" group_id="80000001802">
+<offer id="3257872417" available="false" group_id="80000001802">
 <price>890</price>
 <price_old>1900</price_old>
-<stock_quantity>5</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>115811</categoryId>
 <picture>https://images.prom.ua/7850486708_detskaya-gornolyzhnaya-maska.jpg</picture>
