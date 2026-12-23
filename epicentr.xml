@@ -13297,7 +13297,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3232864766" available="false" group_id="750000005">
+<offer id="3232864766" available="true" group_id="750000005">
     <url>https://fandr.prom.ua/p3232864766-balaklava-detskaya-nachesom.html</url>
     <price>340</price>
     <currencyId>UAH</currencyId>
@@ -13306,9 +13306,9 @@
     <name>Балаклава детская RT-FH-B с начесом для лыж и прогулок, черная</name>
     <name_ua>Балаклава дитяча RT-FH-B з начосом для лиж і прогулянок, чорна</name_ua>
     <vendorCode>FR-RT-FH-B-01</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="149458982" available="false" group_id="750000005">
+<offer id="149458982" available="true" group_id="750000005">
     <url>https://fandr.prom.ua/p3232864766-balaklava-detskaya-nachesom.html</url>
     <price>340</price>
     <currencyId>UAH</currencyId>
@@ -13317,7 +13317,7 @@
     <name>Балаклава детская RT-FH-B с начесом для лыж и прогулок, черная</name>
     <name_ua>Балаклава дитяча RT-FH-B з начосом для лиж і прогулянок, чорна</name_ua>
     <vendorCode>FR-RT-FH-B-01</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="3232864767" available="true" group_id="700000038">
     <url>https://fandr.prom.ua/p3232864767-krossovki-detskie-demisezonnye.html</url>
@@ -29799,7 +29799,7 @@
     <name>Рукавички лижні дитячі зимові Ski Gloves для сноуборду та прогулянок, салатові, 22 см</name>
     <name_ua>Рукавички лижні дитячі зимові Ski Gloves для сноуборду та прогулянок, салатові, 22 см</name_ua>
     <vendorCode>KIDS-SKI-GLOVE-LIME-22</vendorCode>
-    <quantity_in_stock>12</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="152938624" available="true" group_id="700000141">
     <url>https://fandr.prom.ua/p3257875513-rukavichki-lizhni-dityachi.html</url>
@@ -29811,7 +29811,7 @@
     <name>Рукавички лижні дитячі зимові Ski Gloves для сноуборду та прогулянок, салатові, 22 см</name>
     <name_ua>Рукавички лижні дитячі зимові Ski Gloves для сноуборду та прогулянок, салатові, 22 см</name_ua>
     <vendorCode>KIDS-SKI-GLOVE-LIME-22</vendorCode>
-    <quantity_in_stock>12</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="3257875514" available="true" group_id="700000141">
     <url>https://fandr.prom.ua/p3257875514-rukavichki-lizhni-dityachi.html</url>
