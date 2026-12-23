@@ -5875,7 +5875,7 @@
     <name_ua>Кроссовки высокие детские для мальчика на липучке и шнурках бежево-белые, размеры 34</name_ua>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3232863799" available="false" group_id="750000008">
+<offer id="3232863799" available="true" group_id="750000008">
     <url>https://fandr.prom.ua/p3232863799-ledostupy-dlya-obuvi.html</url>
     <price>490</price>
     <currencyId>UAH</currencyId>
@@ -5885,9 +5885,9 @@
     <name_ua>Льодоступи для взуття з 8 металевими шипами M (34–40), чорні, 1 пара</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SH-ICE-8-M-BK</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="150297273" available="false" group_id="750000008">
+<offer id="150297273" available="true" group_id="750000008">
     <url>https://fandr.prom.ua/p3232863799-ledostupy-dlya-obuvi.html</url>
     <price>490</price>
     <currencyId>UAH</currencyId>
@@ -5897,7 +5897,7 @@
     <name_ua>Льодоступи для взуття з 8 металевими шипами M (34–40), чорні, 1 пара</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SH-ICE-8-M-BK</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="3232863800" available="true" group_id="700000006">
     <url>https://fandr.prom.ua/p3232863800-uggi-dityachi-zimovi.html</url>
