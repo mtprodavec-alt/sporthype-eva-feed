@@ -11492,7 +11492,7 @@
     <name_ua>Льодоступи для взуття з 5 металевими шипами L, чорні, 1 пара</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SH-ICE-5-L-BK</vendorCode>
-    <quantity_in_stock>3</quantity_in_stock>
+    <quantity_in_stock>5</quantity_in_stock>
   </offer>
 <offer id="150296337" available="true" group_id="700000091">
     <url>https://fandr.prom.ua/p3232864574-ledostupy-dlya-obuvi.html</url>
@@ -11505,7 +11505,7 @@
     <name_ua>Льодоступи для взуття з 5 металевими шипами L, чорні, 1 пара</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SH-ICE-5-L-BK</vendorCode>
-    <quantity_in_stock>3</quantity_in_stock>
+    <quantity_in_stock>5</quantity_in_stock>
   </offer>
 <offer id="3232864575" available="true" group_id="700000018">
     <url>https://fandr.prom.ua/p3232864575-detskie-demisezonnye-krossovki.html</url>
@@ -16171,7 +16171,7 @@
     <name_ua>Льодоступи для взуття з 5 металевими шипами M, чорні, 1 пара</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SH-ICE-5-M-BK</vendorCode>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>7</quantity_in_stock>
   </offer>
 <offer id="150296288" available="true" group_id="700000091">
     <url>https://fandr.prom.ua/p3232865220-ledostupy-dlya-obuvi.html</url>
@@ -16183,7 +16183,7 @@
     <name_ua>Льодоступи для взуття з 5 металевими шипами M, чорні, 1 пара</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SH-ICE-5-M-BK</vendorCode>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>7</quantity_in_stock>
   </offer>
 <offer id="3232865221" available="true" group_id="730000003">
     <url>https://fandr.prom.ua/p3232865221-shvidki-bokserski-binti.html</url>
@@ -31587,7 +31587,7 @@
     <vendor>Mikasa</vendor>
     <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="3260306626" available="false">
+<offer id="3260306626" available="true">
     <url>https://fandr.prom.ua/p3260306626-volejbolnyj-myach-mikasa.html</url>
     <price>4200</price>
     <currencyId>UAH</currencyId>
@@ -31596,9 +31596,9 @@
     <name>Волейбольный мяч Mikasa V200W, размер 5, сертифицирован FIVB</name>
     <name_ua>Волейбольний м’яч Mikasa V200W, розмір 5, сертифікований FIVB</name_ua>
     <vendor>Mikasa</vendor>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="114511023" available="false">
+<offer id="114511023" available="true">
     <url>https://fandr.prom.ua/p3260306626-volejbolnyj-myach-mikasa.html</url>
     <price>4200</price>
     <currencyId>UAH</currencyId>
@@ -31607,7 +31607,7 @@
     <name>Волейбольный мяч Mikasa V200W, размер 5, сертифицирован FIVB</name>
     <name_ua>Волейбольний м’яч Mikasa V200W, розмір 5, сертифікований FIVB</name_ua>
     <vendor>Mikasa</vendor>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="3260306627" available="true">
     <url>https://fandr.prom.ua/p3260306627-professionalnyj-volejbolnyj-myach.html</url>
@@ -47645,7 +47645,7 @@
     <vendorCode>SKMW07-WP-M</vendorCode>
     <quantity_in_stock>24</quantity_in_stock>
   </offer>
-<offer id="3277385439" available="false" group_id="810020800">
+<offer id="3277385439" available="true" group_id="810020800">
     <url>https://fandr.prom.ua/p3277385439-perchatki-lyzhnye-zimnie.html</url>
     <price>390</price>
     <currencyId>UAH</currencyId>
@@ -47655,9 +47655,9 @@
     <name_ua>Рукавички лижні зимові сенсорні SKMW07 M утеплені рожеві</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SKMW07-PK-M</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="154196172" available="false" group_id="810020800">
+<offer id="154196172" available="true" group_id="810020800">
     <url>https://fandr.prom.ua/p3277385439-perchatki-lyzhnye-zimnie.html</url>
     <price>390</price>
     <currencyId>UAH</currencyId>
@@ -47667,7 +47667,7 @@
     <name_ua>Рукавички лижні зимові сенсорні SKMW07 M утеплені рожеві</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SKMW07-PK-M</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="3277385440" available="false">
     <url>https://fandr.prom.ua/p3277385440-perchatki-lyzhnye-zimnie.html</url>
@@ -59562,7 +59562,7 @@
     <name_ua>Дитяча футбольна форма збірної Іспанії Lamine Yamal №19 2026/2027 кремово-бордова (футболка + шорти) 2-в-1 Spain Ламін Ямаль,</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR2627-04-18</vendorCode>
-    <quantity_in_stock>3</quantity_in_stock>
+    <quantity_in_stock>2</quantity_in_stock>
   </offer>
 <offer id="FR2627-04-18" available="true" group_id="820000016">
     <url>https://fandr.prom.ua/p3284853551-detskaya-futbolnaya-forma.html</url>
@@ -59575,7 +59575,7 @@
     <name_ua>Дитяча футбольна форма збірної Іспанії Lamine Yamal №19 2026/2027 кремово-бордова (футболка + шорти) 2-в-1 Spain Ламін Ямаль,</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR2627-04-18</vendorCode>
-    <quantity_in_stock>3</quantity_in_stock>
+    <quantity_in_stock>2</quantity_in_stock>
   </offer>
 <offer id="3284853533" available="false" group_id="820000016">
     <url>https://fandr.prom.ua/p3284853533-detskaya-futbolnaya-forma.html</url>
@@ -60018,7 +60018,7 @@
     <name_ua>Дитяча футбольна форма FC Barcelona Lamine Yamal №10 2026/2027 синьо-червона (футболка + шорти) 2-в-1 Барселона Ламін Ямаль,</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR2627-02-18</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>2</quantity_in_stock>
   </offer>
 <offer id="FR2627-02-18" available="true" group_id="820000017">
     <url>https://fandr.prom.ua/p3284853562-detskaya-futbolnaya-forma.html</url>
@@ -60031,7 +60031,7 @@
     <name_ua>Дитяча футбольна форма FC Barcelona Lamine Yamal №10 2026/2027 синьо-червона (футболка + шорти) 2-в-1 Барселона Ламін Ямаль,</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR2627-02-18</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>2</quantity_in_stock>
   </offer>
 <offer id="3284853539" available="false" group_id="820000017">
     <url>https://fandr.prom.ua/p3284853539-detskaya-futbolnaya-forma.html</url>
