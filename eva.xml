@@ -18157,10 +18157,10 @@ Everlast
 <param name="Розмір" paramid="100038">39-44</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3257875421" available="true" group_id="73000000401">
+<offer id="3257875421" available="false" group_id="73000000401">
 <price>280</price>
 <price_old>650</price_old>
-<stock_quantity>24</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>100349</categoryId>
 <picture>https://images.prom.ua/7850529359_lizhni-termogolfi-z.jpg</picture>
