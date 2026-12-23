@@ -6276,7 +6276,7 @@
     <name>Шапка бини легкая 26028-BBM-B для бега и туризма унисекс, светло-серая</name>
     <name_ua>Шапка біні легка 26028-BBM-B для бігу та туризму унісекс, світло-сіра</name_ua>
     <vendorCode>FR-26028-BBM-B-05</vendorCode>
-    <quantity_in_stock>15</quantity_in_stock>
+    <quantity_in_stock>5</quantity_in_stock>
   </offer>
 <offer id="149460183" available="true" group_id="760000030">
     <url>https://fandr.prom.ua/p3232863816-shapka-bini-legkaya.html</url>
@@ -6287,7 +6287,7 @@
     <name>Шапка бини легкая 26028-BBM-B для бега и туризма унисекс, светло-серая</name>
     <name_ua>Шапка біні легка 26028-BBM-B для бігу та туризму унісекс, світло-сіра</name_ua>
     <vendorCode>FR-26028-BBM-B-05</vendorCode>
-    <quantity_in_stock>15</quantity_in_stock>
+    <quantity_in_stock>5</quantity_in_stock>
   </offer>
 <offer id="3232863817" available="true" group_id="700000069">
     <url>https://fandr.prom.ua/p3232863817-detskie-krossovki-dlya.html</url>
@@ -11128,7 +11128,7 @@
     <name>Балаклава флисовая зимняя DM-AA для рыбалки и отдыха One Size кофейная</name>
     <name_ua>Балаклава флісова зимова DM-AA для риболовлі та відпочинку One Size кавова</name_ua>
     <vendorCode>FR-DMAA-06</vendorCode>
-    <quantity_in_stock>25</quantity_in_stock>
+    <quantity_in_stock>9</quantity_in_stock>
   </offer>
 <offer id="149414222" available="true" group_id="750000002">
     <url>https://fandr.prom.ua/p3232864558-balaklava-flisovaya-zimnyaya.html</url>
@@ -11139,7 +11139,7 @@
     <name>Балаклава флисовая зимняя DM-AA для рыбалки и отдыха One Size кофейная</name>
     <name_ua>Балаклава флісова зимова DM-AA для риболовлі та відпочинку One Size кавова</name_ua>
     <vendorCode>FR-DMAA-06</vendorCode>
-    <quantity_in_stock>25</quantity_in_stock>
+    <quantity_in_stock>9</quantity_in_stock>
   </offer>
 <offer id="3232864559" available="true" group_id="700000009">
     <url>https://fandr.prom.ua/p3232864559-sportivnyj-velyurovyj-kostyum.html</url>
@@ -31689,7 +31689,7 @@
     <name>Волейбольный мяч Mikasa V330W из микрофибры, водостойкий</name>
     <name_ua>Волейбольний м’яч Mikasa V330W з мікрофібри, водостійкий</name_ua>
     <vendor>Mikasa</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>3</quantity_in_stock>
   </offer>
 <offer id="114512000" available="true">
     <url>https://fandr.prom.ua/p3260306630-volejbolnyj-myach-mikasa.html</url>
@@ -31701,7 +31701,7 @@
     <name>Волейбольный мяч Mikasa V330W из микрофибры, водостойкий</name>
     <name_ua>Волейбольний м’яч Mikasa V330W з мікрофібри, водостійкий</name_ua>
     <vendor>Mikasa</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>3</quantity_in_stock>
   </offer>
 <offer id="3260306631" available="true">
     <url>https://fandr.prom.ua/p3260306631-volejbolnij-myach-mikasa.html</url>
@@ -58459,7 +58459,7 @@
     <vendorCode>HS-LX-FL</vendorCode>
     <quantity_in_stock>3</quantity_in_stock>
   </offer>
-<offer id="3284852337" available="false">
+<offer id="3284852337" available="true">
     <url>https://fandr.prom.ua/p3284852337-raketka-dlya-nastolnogo.html</url>
     <price>700</price>
     <currencyId>UAH</currencyId>
@@ -58469,9 +58469,9 @@
     <name_ua>Ракетка для настільного тенісу HUIESON 3 Star HS-3X FL з чохлом</name_ua>
     <vendor>Huieson</vendor>
     <vendorCode>HS-3X-FL</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="154927535" available="false">
+<offer id="154927535" available="true">
     <url>https://fandr.prom.ua/p3284852337-raketka-dlya-nastolnogo.html</url>
     <price>700</price>
     <currencyId>UAH</currencyId>
@@ -58481,7 +58481,7 @@
     <name_ua>Ракетка для настільного тенісу HUIESON 3 Star HS-3X FL з чохлом</name_ua>
     <vendor>Huieson</vendor>
     <vendorCode>HS-3X-FL</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="3284852720" available="true" group_id="820000002">
     <url>https://fandr.prom.ua/p3284852720-chehol-dlya-generatora.html</url>
