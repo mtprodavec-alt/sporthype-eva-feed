@@ -13419,7 +13419,7 @@ PC
 <offer id="3257872372" available="true" group_id="80000000801">
 <price>690</price>
 <price_old>1675</price_old>
-<stock_quantity>25</stock_quantity>
+<stock_quantity>98</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>115811</categoryId>
 <picture>https://images.prom.ua/7850479780_gornolyzhnaya-maska-sixun.jpg</picture>
@@ -13715,7 +13715,7 @@ PC
 <offer id="3257872385" available="true" group_id="80000001001">
 <price>1360</price>
 <price_old>4500</price_old>
-<stock_quantity>10</stock_quantity>
+<stock_quantity>20</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>115811</categoryId>
 <picture>https://images.prom.ua/7850483339_gornolyzhnaya-maska-sposune.jpg</picture>
