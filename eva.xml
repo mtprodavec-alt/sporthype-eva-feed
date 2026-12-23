@@ -14263,10 +14263,10 @@ PC
 <param name="Колір лінз" paramid="104303">Сріблястий</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3257872406" available="true" group_id="80000001602">
+<offer id="3257872406" available="false" group_id="80000001602">
 <price>990</price>
 <price_old>2200</price_old>
-<stock_quantity>10</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>115811</categoryId>
 <picture>https://images.prom.ua/7850485105_gornolyzhnaya-maska-f-and-r.jpg</picture>
