@@ -9199,7 +9199,7 @@
     <vendor>Hard Touch</vendor>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3232864123" available="true" group_id="700000042">
+<offer id="3232864123" available="false" group_id="700000042">
     <url>https://fandr.prom.ua/p3232864123-sportivnyj-kostyum-dlya.html</url>
     <oldprice>1950</oldprice>
     <price>1120</price>
@@ -9209,9 +9209,9 @@
     <name>Спортивный костюм для девочки Q65-7 с капюшоном 80% хлопка светло-серый с бордовым (размер 120 см.)</name>
     <name_ua>Спортивний костюм для дівчинки Q65-7 з капюшоном 80% бавовни світло-сірий з бордовим (розмір 120 см.)</name_ua>
     <vendor>FRE</vendor>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="146080801" available="true" group_id="700000042">
+<offer id="146080801" available="false" group_id="700000042">
     <url>https://fandr.prom.ua/p3232864123-sportivnyj-kostyum-dlya.html</url>
     <oldprice>1950</oldprice>
     <price>1120</price>
@@ -9221,7 +9221,7 @@
     <name>Спортивный костюм для девочки Q65-7 с капюшоном 80% хлопка светло-серый с бордовым (размер 120 см.)</name>
     <name_ua>Спортивний костюм для дівчинки Q65-7 з капюшоном 80% бавовни світло-сірий з бордовим (розмір 120 см.)</name_ua>
     <vendor>FRE</vendor>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3232864124" available="true" group_id="760000015">
     <url>https://fandr.prom.ua/p3232864124-meshok-dlya-vyraschivaniya.html</url>
