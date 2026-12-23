@@ -18190,7 +18190,7 @@ Everlast
 <offer id="3257875422" available="true" group_id="73000000402">
 <price>280</price>
 <price_old>650</price_old>
-<stock_quantity>24</stock_quantity>
+<stock_quantity>6</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>100349</categoryId>
 <picture>https://images.prom.ua/7850529359_lizhni-termogolfi-z.jpg</picture>
@@ -77803,10 +77803,10 @@ XXL122109.5
 <param name="Особливості" paramid="100090">Регульовані</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3284852330" available="true" group_id="820000001">
+<offer id="3284852330" available="false" group_id="820000001">
 <price>339</price>
 <price_old>800</price_old>
-<stock_quantity>1</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>121880</categoryId>
 <picture>https://images.prom.ua/7910778836_setka-dlya-nastolnogo.jpg</picture>
