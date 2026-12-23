@@ -1823,7 +1823,7 @@
     <vendorCode>QBD1200MAX</vendorCode>
     <quantity_in_stock>5</quantity_in_stock>
   </offer>
-<offer id="3232863139" available="true" group_id="760000026">
+<offer id="3232863139" available="false" group_id="760000026">
     <url>https://fandr.prom.ua/p3232863139-chehol-dlya-kvadrotsikla.html</url>
     <oldprice>1899</oldprice>
     <price>1599</price>
@@ -1834,9 +1834,9 @@
     <name_ua>Чохол для квадроцикла Oxford 210D водонепроникний чорно-сріблястий 250×110×120 см</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>ATV-BK-250X110X120</vendorCode>
-    <quantity_in_stock>5</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="ATV-BK-250X110X120" available="true" group_id="760000026">
+<offer id="ATV-BK-250X110X120" available="false" group_id="760000026">
     <url>https://fandr.prom.ua/p3232863139-chehol-dlya-kvadrotsikla.html</url>
     <oldprice>1899</oldprice>
     <price>1599</price>
@@ -1847,7 +1847,7 @@
     <name_ua>Чохол для квадроцикла Oxford 210D водонепроникний чорно-сріблястий 250×110×120 см</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>ATV-BK-250X110X120</vendorCode>
-    <quantity_in_stock>5</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3232863140" available="true" group_id="700000037">
     <url>https://fandr.prom.ua/p3232863140-bokserski-binti-velo.html</url>
