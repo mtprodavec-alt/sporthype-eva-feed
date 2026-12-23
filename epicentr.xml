@@ -27088,7 +27088,7 @@
     <picture>https://images.prom.ua/7850525462_lyzhnye-noski-vysokie.jpg</picture>
     <name>Лыжные носки высокие с махровой стопой 33–39 черно-фиолетовые</name>
     <name_ua>Лижні шкарпетки високі з махровою стопою 33–39 чорно-фіолетові</name_ua>
-    <quantity_in_stock>25</quantity_in_stock>
+    <quantity_in_stock>71</quantity_in_stock>
   </offer>
 <offer id="122465448" available="true" group_id="720000004">
     <url>https://fandr.prom.ua/p3257875397-lyzhnye-noski-vysokie.html</url>
@@ -27099,7 +27099,7 @@
     <picture>https://images.prom.ua/7850525462_lyzhnye-noski-vysokie.jpg</picture>
     <name>Лыжные носки высокие с махровой стопой 33–39 черно-фиолетовые</name>
     <name_ua>Лижні шкарпетки високі з махровою стопою 33–39 чорно-фіолетові</name_ua>
-    <quantity_in_stock>25</quantity_in_stock>
+    <quantity_in_stock>71</quantity_in_stock>
   </offer>
 <offer id="3257875398" available="true" group_id="740000001">
     <url>https://fandr.prom.ua/p3257875398-lyzhnye-noski-vysokie.html</url>
@@ -27681,7 +27681,7 @@
     <name>Лижні термогольфи з мериносовою вовною RONYUESS 8213, біло-рожеві, 39–44</name>
     <name_ua>Лижні термогольфи з мериносовою вовною RONYUESS 8213, біло-рожеві, 39–44</name_ua>
     <vendorCode>RY-SKI-8213-PINK-L</vendorCode>
-    <quantity_in_stock>24</quantity_in_stock>
+    <quantity_in_stock>6</quantity_in_stock>
   </offer>
 <offer id="152545615" available="true" group_id="730000004">
     <url>https://fandr.prom.ua/p3257875422-lizhni-termogolfi-merinosovoyu.html</url>
@@ -27693,7 +27693,7 @@
     <name>Лижні термогольфи з мериносовою вовною RONYUESS 8213, біло-рожеві, 39–44</name>
     <name_ua>Лижні термогольфи з мериносовою вовною RONYUESS 8213, біло-рожеві, 39–44</name_ua>
     <vendorCode>RY-SKI-8213-PINK-L</vendorCode>
-    <quantity_in_stock>24</quantity_in_stock>
+    <quantity_in_stock>6</quantity_in_stock>
   </offer>
 <offer id="3257875423" available="true" group_id="710000000">
     <url>https://fandr.prom.ua/p3257875423-motoochki-100-c74.html</url>
@@ -58279,7 +58279,7 @@
     <vendorCode>TTNET-170-GB</vendorCode>
     <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="3284852330" available="true" group_id="820000001">
+<offer id="3284852330" available="false" group_id="820000001">
     <url>https://fandr.prom.ua/p3284852330-setka-dlya-nastolnogo.html</url>
     <oldprice>800</oldprice>
     <price>339</price>
@@ -58290,9 +58290,9 @@
     <name_ua>Сітка для настільного тенісу розсувна до 170 см із кріпленнями, темно-синя з білим</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>TTNET-170-NW</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="154926864" available="true" group_id="820000001">
+<offer id="154926864" available="false" group_id="820000001">
     <url>https://fandr.prom.ua/p3284852330-setka-dlya-nastolnogo.html</url>
     <oldprice>800</oldprice>
     <price>339</price>
@@ -58303,7 +58303,7 @@
     <name_ua>Сітка для настільного тенісу розсувна до 170 см із кріпленнями, темно-синя з білим</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>TTNET-170-NW</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3284852331" available="true" group_id="820000001">
     <url>https://fandr.prom.ua/p3284852331-setka-dlya-nastolnogo.html</url>
