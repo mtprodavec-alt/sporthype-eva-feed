@@ -59420,7 +59420,7 @@
     <name_ua>Дитяча футбольна форма збірної Португалії Ronaldo №7 2026/2027 червоно-зелена (футболка + шорти) 2-в-1 Portugal Кріштіану</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR2627-06-28</vendorCode>
-    <quantity_in_stock>12</quantity_in_stock>
+    <quantity_in_stock>20</quantity_in_stock>
   </offer>
 <offer id="FR2627-06-28" available="true" group_id="820000013">
     <url>https://fandr.prom.ua/p3284853544-detskaya-futbolnaya-forma.html</url>
@@ -59433,7 +59433,7 @@
     <name_ua>Дитяча футбольна форма збірної Португалії Ronaldo №7 2026/2027 червоно-зелена (футболка + шорти) 2-в-1 Portugal Кріштіану</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR2627-06-28</vendorCode>
-    <quantity_in_stock>12</quantity_in_stock>
+    <quantity_in_stock>20</quantity_in_stock>
   </offer>
 <offer id="3284853550" available="true" group_id="820000011">
     <url>https://fandr.prom.ua/p3284853550-detskaya-futbolnaya-forma.html</url>
@@ -59577,7 +59577,7 @@
     <vendorCode>FR2627-04-18</vendorCode>
     <quantity_in_stock>2</quantity_in_stock>
   </offer>
-<offer id="3284853533" available="false" group_id="820000016">
+<offer id="3284853533" available="true" group_id="820000016">
     <url>https://fandr.prom.ua/p3284853533-detskaya-futbolnaya-forma.html</url>
     <price>1000</price>
     <currencyId>UAH</currencyId>
@@ -59589,9 +59589,9 @@
 ,</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR2627-04-22</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="FR2627-04-22" available="false" group_id="820000016">
+<offer id="FR2627-04-22" available="true" group_id="820000016">
     <url>https://fandr.prom.ua/p3284853533-detskaya-futbolnaya-forma.html</url>
     <price>1000</price>
     <currencyId>UAH</currencyId>
@@ -59603,7 +59603,7 @@
 ,</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR2627-04-22</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="3284853547" available="false" group_id="820000016">
     <url>https://fandr.prom.ua/p3284853547-detskaya-futbolnaya-forma.html</url>
@@ -59960,7 +59960,7 @@
 ,</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR2627-04-20</vendorCode>
-    <quantity_in_stock>5</quantity_in_stock>
+    <quantity_in_stock>4</quantity_in_stock>
   </offer>
 <offer id="FR2627-04-20" available="true" group_id="820000016">
     <url>https://fandr.prom.ua/p3284853560-detskaya-futbolnaya-forma.html</url>
@@ -59975,7 +59975,7 @@
 ,</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR2627-04-20</vendorCode>
-    <quantity_in_stock>5</quantity_in_stock>
+    <quantity_in_stock>4</quantity_in_stock>
   </offer>
 <offer id="3284853561" available="true" group_id="820000015">
     <url>https://fandr.prom.ua/p3284853561-detskaya-futbolnaya-forma.html</url>
