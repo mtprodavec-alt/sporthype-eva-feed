@@ -3718,7 +3718,7 @@
     <name>Шапка зимняя флисовая 310-AT с ушками и завязками для лыжного отдыха 56–63 см черная</name>
     <name_ua>Шапка зимова флісова 310-AT з вушками та зав’язками для лижного відпочинку 56–63 см чорна</name_ua>
     <vendorCode>FR-310AT-01</vendorCode>
-    <quantity_in_stock>20</quantity_in_stock>
+    <quantity_in_stock>2</quantity_in_stock>
   </offer>
 <offer id="149410488" available="true" group_id="750000001">
     <url>https://fandr.prom.ua/p3232863448-shapka-zimnyaya-flisovaya.html</url>
@@ -3729,7 +3729,7 @@
     <name>Шапка зимняя флисовая 310-AT с ушками и завязками для лыжного отдыха 56–63 см черная</name>
     <name_ua>Шапка зимова флісова 310-AT з вушками та зав’язками для лижного відпочинку 56–63 см чорна</name_ua>
     <vendorCode>FR-310AT-01</vendorCode>
-    <quantity_in_stock>20</quantity_in_stock>
+    <quantity_in_stock>2</quantity_in_stock>
   </offer>
 <offer id="3232863449" available="false" group_id="9900051">
     <url>https://fandr.prom.ua/p3232863449-razogrevochnye-sapozhki-dlya.html</url>
@@ -8524,7 +8524,7 @@
     <name>Балаклава флисовая зимняя DM-AA для лыжного отдыха One Size темно-синяя</name>
     <name_ua>Балаклава флісова зимова DM-AA для лижного відпочинку One Size темно-синя</name_ua>
     <vendorCode>FR-DMAA-03</vendorCode>
-    <quantity_in_stock>20</quantity_in_stock>
+    <quantity_in_stock>4</quantity_in_stock>
   </offer>
 <offer id="149413874" available="true" group_id="750000002">
     <url>https://fandr.prom.ua/p3232864094-balaklava-flisovaya-zimnyaya.html</url>
@@ -8535,7 +8535,7 @@
     <name>Балаклава флисовая зимняя DM-AA для лыжного отдыха One Size темно-синяя</name>
     <name_ua>Балаклава флісова зимова DM-AA для лижного відпочинку One Size темно-синя</name_ua>
     <vendorCode>FR-DMAA-03</vendorCode>
-    <quantity_in_stock>20</quantity_in_stock>
+    <quantity_in_stock>4</quantity_in_stock>
   </offer>
 <offer id="3232864095" available="true" group_id="700000038">
     <url>https://fandr.prom.ua/p3232864095-krossovki-detskie-demisezonnye.html</url>
@@ -19843,7 +19843,7 @@
     <vendorCode>FR-KSG-C3</vendorCode>
     <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="3257872350" available="true" group_id="800000002">
+<offer id="3257872350" available="false" group_id="800000002">
     <url>https://fandr.prom.ua/p3257872350-detskaya-gornolyzhnaya-maska.html</url>
     <oldprice>1700</oldprice>
     <price>690</price>
@@ -19854,9 +19854,9 @@
     <name_ua>Дитяча гірськолижна маска F&amp;R KSG-C4 фотохромна Anti-Fog, чорна / червоно-золота</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-KSG-C4</vendorCode>
-    <quantity_in_stock>5</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="152589345" available="true" group_id="800000002">
+<offer id="152589345" available="false" group_id="800000002">
     <url>https://fandr.prom.ua/p3257872350-detskaya-gornolyzhnaya-maska.html</url>
     <oldprice>1700</oldprice>
     <price>690</price>
@@ -19867,7 +19867,7 @@
     <name_ua>Дитяча гірськолижна маска F&amp;R KSG-C4 фотохромна Anti-Fog, чорна / червоно-золота</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-KSG-C4</vendorCode>
-    <quantity_in_stock>5</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3257872351" available="true" group_id="800000002">
     <url>https://fandr.prom.ua/p3257872351-detskaya-gornolyzhnaya-maska.html</url>
@@ -27633,7 +27633,7 @@
     <name>Лижні термогольфи з мериносовою вовною RONYUESS 8213, бузково-фіолетові, 39–44</name>
     <name_ua>Лижні термогольфи з мериносовою вовною RONYUESS 8213, бузково-фіолетові, 39–44</name_ua>
     <vendorCode>RY-SKI-8213-PURPLE-L</vendorCode>
-    <quantity_in_stock>24</quantity_in_stock>
+    <quantity_in_stock>14</quantity_in_stock>
   </offer>
 <offer id="152545607" available="true" group_id="730000004">
     <url>https://fandr.prom.ua/p3257875420-lizhni-termogolfi-merinosovoyu.html</url>
@@ -27645,7 +27645,7 @@
     <name>Лижні термогольфи з мериносовою вовною RONYUESS 8213, бузково-фіолетові, 39–44</name>
     <name_ua>Лижні термогольфи з мериносовою вовною RONYUESS 8213, бузково-фіолетові, 39–44</name_ua>
     <vendorCode>RY-SKI-8213-PURPLE-L</vendorCode>
-    <quantity_in_stock>24</quantity_in_stock>
+    <quantity_in_stock>14</quantity_in_stock>
   </offer>
 <offer id="3257875421" available="false" group_id="730000004">
     <url>https://fandr.prom.ua/p3257875421-lizhni-termogolfi-merinosovoyu.html</url>
@@ -29559,7 +29559,7 @@
     <name>Рукавички лижні дитячі зимові Ski Gloves для сноуборду та прогулянок, чорні, 19 см</name>
     <name_ua>Рукавички лижні дитячі зимові Ski Gloves для сноуборду та прогулянок, чорні, 19 см</name_ua>
     <vendorCode>KIDS-SKI-GLOVE-BLACK-19</vendorCode>
-    <quantity_in_stock>24</quantity_in_stock>
+    <quantity_in_stock>16</quantity_in_stock>
   </offer>
 <offer id="152911373" available="true" group_id="700000141">
     <url>https://fandr.prom.ua/p3257875503-rukavichki-lizhni-dityachi.html</url>
@@ -29571,7 +29571,7 @@
     <name>Рукавички лижні дитячі зимові Ski Gloves для сноуборду та прогулянок, чорні, 19 см</name>
     <name_ua>Рукавички лижні дитячі зимові Ski Gloves для сноуборду та прогулянок, чорні, 19 см</name_ua>
     <vendorCode>KIDS-SKI-GLOVE-BLACK-19</vendorCode>
-    <quantity_in_stock>24</quantity_in_stock>
+    <quantity_in_stock>16</quantity_in_stock>
   </offer>
 <offer id="3257875504" available="true" group_id="700000141">
     <url>https://fandr.prom.ua/p3257875504-rukavichki-lizhni-dityachi.html</url>
@@ -29727,7 +29727,7 @@
     <name>Рукавички лижні дитячі зимові Ski Gloves для сноуборду та прогулянок, фіолетові, 22 см</name>
     <name_ua>Рукавички лижні дитячі зимові Ski Gloves для сноуборду та прогулянок, фіолетові, 22 см</name_ua>
     <vendorCode>KIDS-SKI-GLOVE-PURPLE-22</vendorCode>
-    <quantity_in_stock>24</quantity_in_stock>
+    <quantity_in_stock>10</quantity_in_stock>
   </offer>
 <offer id="152938617" available="true" group_id="700000141">
     <url>https://fandr.prom.ua/p3257875510-rukavichki-lizhni-dityachi.html</url>
@@ -29739,7 +29739,7 @@
     <name>Рукавички лижні дитячі зимові Ski Gloves для сноуборду та прогулянок, фіолетові, 22 см</name>
     <name_ua>Рукавички лижні дитячі зимові Ski Gloves для сноуборду та прогулянок, фіолетові, 22 см</name_ua>
     <vendorCode>KIDS-SKI-GLOVE-PURPLE-22</vendorCode>
-    <quantity_in_stock>24</quantity_in_stock>
+    <quantity_in_stock>10</quantity_in_stock>
   </offer>
 <offer id="3257875511" available="true" group_id="700000141">
     <url>https://fandr.prom.ua/p3257875511-rukavichki-lizhni-dityachi.html</url>
@@ -56365,7 +56365,7 @@
     <name_ua>Дитячі зимові рукавиці 4–8 років рожеві, утеплені, з липучкою</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>KIDS-MITTENS-PINK-48</vendorCode>
-    <quantity_in_stock>12</quantity_in_stock>
+    <quantity_in_stock>6</quantity_in_stock>
   </offer>
 <offer id="154076275" available="true" group_id="810000149">
     <url>https://fandr.prom.ua/p3277385877-dityachi-zimovi-rukavitsi.html</url>
@@ -56377,7 +56377,7 @@
     <name_ua>Дитячі зимові рукавиці 4–8 років рожеві, утеплені, з липучкою</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>KIDS-MITTENS-PINK-48</vendorCode>
-    <quantity_in_stock>12</quantity_in_stock>
+    <quantity_in_stock>6</quantity_in_stock>
   </offer>
 <offer id="3277385879" available="true" group_id="810000149">
     <url>https://fandr.prom.ua/p3277385879-dityachi-zimovi-rukavitsi.html</url>
@@ -58544,7 +58544,7 @@
     <name_ua>Чохол для генератора Oxford 210D сріблясто-сірий 96×76×71 см</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>GCO-SG-96X76X71</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>4</quantity_in_stock>
   </offer>
 <offer id="154933507" available="true" group_id="820000002">
     <url>https://fandr.prom.ua/p3284852722-chehol-dlya-generatora.html</url>
@@ -58557,7 +58557,7 @@
     <name_ua>Чохол для генератора Oxford 210D сріблясто-сірий 96×76×71 см</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>GCO-SG-96X76X71</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>4</quantity_in_stock>
   </offer>
 <offer id="3284853493" available="true" group_id="820000003">
     <url>https://fandr.prom.ua/p3284853493-detskaya-futbolnaya-forma.html</url>
@@ -60566,7 +60566,7 @@
 ,</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR2627-03-20</vendorCode>
-    <quantity_in_stock>11</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="FR2627-03-20" available="true" group_id="820000012">
     <url>https://fandr.prom.ua/p3284853525-detskaya-futbolnaya-forma.html</url>
@@ -60581,7 +60581,7 @@
 ,</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR2627-03-20</vendorCode>
-    <quantity_in_stock>11</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="3284853534" available="false" group_id="820000012">
     <url>https://fandr.prom.ua/p3284853534-detskaya-futbolnaya-forma.html</url>
@@ -60624,7 +60624,7 @@
 ,</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR2627-03-30</vendorCode>
-    <quantity_in_stock></quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="FR2627-03-30" available="false" group_id="820000012">
     <url>https://fandr.prom.ua/p3284853543-detskaya-futbolnaya-forma.html</url>
@@ -60639,7 +60639,7 @@
 ,</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR2627-03-30</vendorCode>
-    <quantity_in_stock></quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3284853546" available="false" group_id="820000012">
     <url>https://fandr.prom.ua/p3284853546-detskaya-futbolnaya-forma.html</url>
@@ -60942,7 +60942,7 @@
     <name_ua>Чохол для ракетки настільного тенісу KOKUTAKU з кишенею для 3 м’ячів чорний</name_ua>
     <vendor>Kokutaku</vendor>
     <vendorCode>KOKUTAKU-CASE-BLACK</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>9</quantity_in_stock>
   </offer>
 <offer id="154927594" available="true">
     <url>https://fandr.prom.ua/p3284853579-chehol-dlya-raketki.html</url>
@@ -60955,7 +60955,7 @@
     <name_ua>Чохол для ракетки настільного тенісу KOKUTAKU з кишенею для 3 м’ячів чорний</name_ua>
     <vendor>Kokutaku</vendor>
     <vendorCode>KOKUTAKU-CASE-BLACK</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>9</quantity_in_stock>
   </offer>
 <offer id="3284857072" available="true" group_id="820000018">
     <url>https://fandr.prom.ua/p3284857072-vorota-futbolnye-detskie.html</url>
