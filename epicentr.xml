@@ -11815,7 +11815,7 @@
     <vendorCode>FGB-BK-10-H</vendorCode>
     <quantity_in_stock>20</quantity_in_stock>
   </offer>
-<offer id="3232864588" available="false" group_id="750000008">
+<offer id="3232864588" available="true" group_id="750000008">
     <url>https://fandr.prom.ua/p3232864588-ledostupy-dlya-obuvi.html</url>
     <price>490</price>
     <currencyId>UAH</currencyId>
@@ -11825,9 +11825,9 @@
     <name_ua>Льодоступи для взуття з 8 металевими шипами L (41–46), чорні, 1 пара</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SH-ICE-8-L-BK</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>2</quantity_in_stock>
   </offer>
-<offer id="150297301" available="false" group_id="750000008">
+<offer id="150297301" available="true" group_id="750000008">
     <url>https://fandr.prom.ua/p3232864588-ledostupy-dlya-obuvi.html</url>
     <price>490</price>
     <currencyId>UAH</currencyId>
@@ -11837,7 +11837,7 @@
     <name_ua>Льодоступи для взуття з 8 металевими шипами L (41–46), чорні, 1 пара</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SH-ICE-8-L-BK</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>2</quantity_in_stock>
   </offer>
 <offer id="3232864589" available="true" group_id="760000028">
     <url>https://fandr.prom.ua/p3232864589-povyazka-golovu-zimnyaya.html</url>
