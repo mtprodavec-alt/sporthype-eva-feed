@@ -31703,7 +31703,7 @@
     <vendor>Mikasa</vendor>
     <quantity_in_stock>2</quantity_in_stock>
   </offer>
-<offer id="3260306631" available="true">
+<offer id="3260306631" available="false">
     <url>https://fandr.prom.ua/p3260306631-volejbolnij-myach-mikasa.html</url>
     <oldprice>990</oldprice>
     <price>820</price>
@@ -31713,9 +31713,9 @@
     <name>Волейбольний м'яч Mikasa професійний термосклеєний (ТВВ) PU Microfiber 18 панелей</name>
     <name_ua>Волейбольный мяч Mikasa профессиональный термосклеенный (ТВВ) PU Microfiber 18 панелей</name_ua>
     <vendor>Mikasa</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="124622566" available="true">
+<offer id="124622566" available="false">
     <url>https://fandr.prom.ua/p3260306631-volejbolnij-myach-mikasa.html</url>
     <oldprice>990</oldprice>
     <price>820</price>
@@ -31725,7 +31725,7 @@
     <name>Волейбольний м'яч Mikasa професійний термосклеєний (ТВВ) PU Microfiber 18 панелей</name>
     <name_ua>Волейбольный мяч Mikasa профессиональный термосклеенный (ТВВ) PU Microfiber 18 панелей</name_ua>
     <vendor>Mikasa</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3265471208" available="true">
     <url>https://fandr.prom.ua/p3265471208-myach-volejbolnyj-mikasa.html</url>
