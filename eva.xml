@@ -20950,10 +20950,10 @@ V330W
 <param name="Матеріал" paramid="100041">Мікрофібра</param>
 <param name="Країна виробництва">Таиланд</param>
 </offer>
-<offer id="3260306631" available="true">
+<offer id="3260306631" available="false">
 <price>820</price>
 <price_old>990</price_old>
-<stock_quantity>10</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>121881</categoryId>
 <picture>https://raw.githubusercontent.com/mtprodavec-alt/sporthype-eva-feed/main/img/7855345913_volejbolnij-myach-mikasa.jpg</picture>
