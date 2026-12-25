@@ -77979,9 +77979,9 @@ XXL122109.5
 <param name="Вид" paramid="100039">Ракетки</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3284852337" available="true">
+<offer id="3284852337" available="false">
 <price>700</price>
-<stock_quantity>1</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>121874</categoryId>
 <picture>https://images.prom.ua/7910780274_raketka-dlya-nastolnogo.jpg</picture>
