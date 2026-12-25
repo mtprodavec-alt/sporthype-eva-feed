@@ -58459,7 +58459,7 @@
     <vendorCode>HS-LX-FL</vendorCode>
     <quantity_in_stock>3</quantity_in_stock>
   </offer>
-<offer id="3284852337" available="true">
+<offer id="3284852337" available="false">
     <url>https://fandr.prom.ua/p3284852337-raketka-dlya-nastolnogo.html</url>
     <price>700</price>
     <currencyId>UAH</currencyId>
@@ -58469,9 +58469,9 @@
     <name_ua>Ракетка для настільного тенісу HUIESON 3 Star HS-3X FL з чохлом</name_ua>
     <vendor>Huieson</vendor>
     <vendorCode>HS-3X-FL</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="154927535" available="true">
+<offer id="154927535" available="false">
     <url>https://fandr.prom.ua/p3284852337-raketka-dlya-nastolnogo.html</url>
     <price>700</price>
     <currencyId>UAH</currencyId>
@@ -58481,7 +58481,7 @@
     <name_ua>Ракетка для настільного тенісу HUIESON 3 Star HS-3X FL з чохлом</name_ua>
     <vendor>Huieson</vendor>
     <vendorCode>HS-3X-FL</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3284852720" available="true" group_id="820000002">
     <url>https://fandr.prom.ua/p3284852720-chehol-dlya-generatora.html</url>
