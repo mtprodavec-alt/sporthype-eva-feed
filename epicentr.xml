@@ -31587,7 +31587,7 @@
     <vendor>Mikasa</vendor>
     <quantity_in_stock>6</quantity_in_stock>
   </offer>
-<offer id="3260306626" available="true">
+<offer id="3260306626" available="false">
     <url>https://fandr.prom.ua/p3260306626-volejbolnyj-myach-mikasa.html</url>
     <price>4200</price>
     <currencyId>UAH</currencyId>
@@ -31596,9 +31596,9 @@
     <name>Волейбольный мяч Mikasa V200W, размер 5, сертифицирован FIVB</name>
     <name_ua>Волейбольний м’яч Mikasa V200W, розмір 5, сертифікований FIVB</name_ua>
     <vendor>Mikasa</vendor>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="114511023" available="true">
+<offer id="114511023" available="false">
     <url>https://fandr.prom.ua/p3260306626-volejbolnyj-myach-mikasa.html</url>
     <price>4200</price>
     <currencyId>UAH</currencyId>
@@ -31607,7 +31607,7 @@
     <name>Волейбольный мяч Mikasa V200W, размер 5, сертифицирован FIVB</name>
     <name_ua>Волейбольний м’яч Mikasa V200W, розмір 5, сертифікований FIVB</name_ua>
     <vendor>Mikasa</vendor>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3260306627" available="true">
     <url>https://fandr.prom.ua/p3260306627-professionalnyj-volejbolnyj-myach.html</url>
