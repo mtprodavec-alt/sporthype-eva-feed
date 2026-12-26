@@ -11974,7 +11974,7 @@ PC
 <offer id="3257872309" available="true" group_id="720000002">
 <price>189</price>
 <price_old>390</price_old>
-<stock_quantity>30</stock_quantity>
+<stock_quantity>28</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>100349</categoryId>
 <picture>https://images.prom.ua/7850465751_lyzhnye-noski-vysokie.jpg</picture>
@@ -79260,9 +79260,9 @@ XXL122109.5
 <param name="Розмір" paramid="100038">30</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3284853526" available="false" group_id="820000013">
+<offer id="3284853526" available="true" group_id="820000013">
 <price>1000</price>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>10</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>122072</categoryId>
 <picture>https://images.prom.ua/7910783024_detskaya-futbolnaya-forma.jpg</picture>
@@ -79327,9 +79327,9 @@ XXL122109.5
 <param name="Розмір" paramid="100038">18</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3284853529" available="false" group_id="820000013">
+<offer id="3284853529" available="true" group_id="820000013">
 <price>1000</price>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>20</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>122072</categoryId>
 <picture>https://images.prom.ua/7910783024_detskaya-futbolnaya-forma.jpg</picture>
@@ -79394,10 +79394,10 @@ XXL122109.5
 <param name="Розмір" paramid="100038">20</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3284853538" available="false" group_id="820000013">
+<offer id="3284853538" available="true" group_id="820000013">
 <price>650</price>
 <price_old>1000</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>19</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>122072</categoryId>
 <picture>https://images.prom.ua/7910783024_detskaya-futbolnaya-forma.jpg</picture>
@@ -79440,7 +79440,7 @@ XXL122109.5
 <offer id="3284853544" available="true" group_id="820000013">
 <price>650</price>
 <price_old>1000</price_old>
-<stock_quantity>20</stock_quantity>
+<stock_quantity>30</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>122072</categoryId>
 <picture>https://images.prom.ua/7910783024_detskaya-futbolnaya-forma.jpg</picture>
@@ -79483,7 +79483,7 @@ XXL122109.5
 <offer id="3284853550" available="true" group_id="820000011">
 <price>650</price>
 <price_old>1000</price_old>
-<stock_quantity>10</stock_quantity>
+<stock_quantity>3</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>122072</categoryId>
 <picture>https://images.prom.ua/7910783050_detskaya-futbolnaya-forma.jpg</picture>
@@ -79619,7 +79619,7 @@ XXL122109.5
 <offer id="3284853528" available="true" group_id="820000011">
 <price>650</price>
 <price_old>1000</price_old>
-<stock_quantity>10</stock_quantity>
+<stock_quantity>7</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>122072</categoryId>
 <picture>https://images.prom.ua/7910783050_detskaya-futbolnaya-forma.jpg</picture>
@@ -79687,7 +79687,7 @@ XXL122109.5
 <offer id="3284853541" available="true" group_id="820000011">
 <price>650</price>
 <price_old>1000</price_old>
-<stock_quantity>9</stock_quantity>
+<stock_quantity>19</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>122072</categoryId>
 <picture>https://images.prom.ua/7910783050_detskaya-futbolnaya-forma.jpg</picture>
@@ -80022,10 +80022,10 @@ XXL122109.5
 <param name="Розмір" paramid="100038">30</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3284853553" available="false" group_id="820000013">
+<offer id="3284853553" available="true" group_id="820000013">
 <price>650</price>
 <price_old>1000</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>18</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>122072</categoryId>
 <picture>https://images.prom.ua/7910783024_detskaya-futbolnaya-forma.jpg</picture>
@@ -80635,7 +80635,7 @@ XXL122109.5
 <offer id="3284853559" available="true" group_id="820000011">
 <price>650</price>
 <price_old>1000</price_old>
-<stock_quantity>10</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>122072</categoryId>
 <picture>https://images.prom.ua/7910783050_detskaya-futbolnaya-forma.jpg</picture>
@@ -80839,7 +80839,7 @@ XXL122109.5
 <offer id="3284853562" available="true" group_id="820000017">
 <price>650</price>
 <price_old>1000</price_old>
-<stock_quantity>2</stock_quantity>
+<stock_quantity>5</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>122072</categoryId>
 <picture>https://images.prom.ua/7910784600_detskaya-futbolnaya-forma.jpg</picture>
@@ -80904,9 +80904,9 @@ XXL122109.5
 <param name="Розмір" paramid="100038">18</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3284853539" available="false" group_id="820000017">
+<offer id="3284853539" available="true" group_id="820000017">
 <price>1000</price>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>12</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>122072</categoryId>
 <picture>https://images.prom.ua/7910784586_detskaya-futbolnaya-forma.jpg</picture>
@@ -80971,10 +80971,10 @@ XXL122109.5
 <param name="Розмір" paramid="100038">22</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3284853542" available="false" group_id="820000017">
+<offer id="3284853542" available="true" group_id="820000017">
 <price>650</price>
 <price_old>1000</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>9</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>122072</categoryId>
 <picture>https://images.prom.ua/7910784593_detskaya-futbolnaya-forma.jpg</picture>
@@ -81039,10 +81039,10 @@ XXL122109.5
 <param name="Розмір" paramid="100038">30</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3284853548" available="false" group_id="820000017">
+<offer id="3284853548" available="true" group_id="820000017">
 <price>650</price>
 <price_old>1000</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>9</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>122072</categoryId>
 <picture>https://images.prom.ua/7910784600_detskaya-futbolnaya-forma.jpg</picture>
@@ -81107,9 +81107,9 @@ XXL122109.5
 <param name="Розмір" paramid="100038">20</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3284853557" available="false" group_id="820000017">
+<offer id="3284853557" available="true" group_id="820000017">
 <price>1000</price>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>15</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>122072</categoryId>
 <picture>https://images.prom.ua/7910784600_detskaya-futbolnaya-forma.jpg</picture>
@@ -81174,10 +81174,10 @@ XXL122109.5
 <param name="Розмір" paramid="100038">26</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3284853563" available="false" group_id="820000017">
+<offer id="3284853563" available="true" group_id="820000017">
 <price>650</price>
 <price_old>1000</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>11</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>122072</categoryId>
 <picture>https://images.prom.ua/7910784600_detskaya-futbolnaya-forma.jpg</picture>
@@ -81310,9 +81310,9 @@ XXL122109.5
 <param name="Розмір" paramid="100038">30</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3284853566" available="false" group_id="820000017">
+<offer id="3284853566" available="true" group_id="820000017">
 <price>1000</price>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>14</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>122072</categoryId>
 <picture>https://images.prom.ua/7910784600_detskaya-futbolnaya-forma.jpg</picture>
@@ -81447,7 +81447,7 @@ XXL122109.5
 <offer id="3284853571" available="true" group_id="820000014">
 <price>650</price>
 <price_old>1000</price_old>
-<stock_quantity>3</stock_quantity>
+<stock_quantity>2</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>122072</categoryId>
 <picture>https://images.prom.ua/7910783038_detskaya-futbolnaya-forma.jpg</picture>
@@ -81512,10 +81512,10 @@ XXL122109.5
 <param name="Розмір" paramid="100038">18</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3284853527" available="false" group_id="820000014">
+<offer id="3284853527" available="true" group_id="820000014">
 <price>650</price>
 <price_old>1000</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>15</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>122072</categoryId>
 <picture>https://images.prom.ua/7910783038_detskaya-futbolnaya-forma.jpg</picture>
@@ -81580,10 +81580,10 @@ XXL122109.5
 <param name="Розмір" paramid="100038">26</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3284853532" available="false" group_id="820000014">
+<offer id="3284853532" available="true" group_id="820000014">
 <price>650</price>
 <price_old>1000</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>10</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>122072</categoryId>
 <picture>https://images.prom.ua/7910783038_detskaya-futbolnaya-forma.jpg</picture>
@@ -81651,7 +81651,7 @@ XXL122109.5
 <offer id="3284853536" available="true" group_id="820000014">
 <price>650</price>
 <price_old>1000</price_old>
-<stock_quantity>7</stock_quantity>
+<stock_quantity>12</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>122072</categoryId>
 <picture>https://images.prom.ua/7910783038_detskaya-futbolnaya-forma.jpg</picture>
@@ -81784,10 +81784,10 @@ XXL122109.5
 <param name="Розмір" paramid="100038">22</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3284853572" available="false" group_id="820000014">
+<offer id="3284853572" available="true" group_id="820000014">
 <price>650</price>
 <price_old>1000</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>15</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>122072</categoryId>
 <picture>https://images.prom.ua/7910783038_detskaya-futbolnaya-forma.jpg</picture>
@@ -81855,7 +81855,7 @@ XXL122109.5
 <offer id="3284853573" available="true" group_id="820000011">
 <price>650</price>
 <price_old>1000</price_old>
-<stock_quantity>10</stock_quantity>
+<stock_quantity>6</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>122072</categoryId>
 <picture>https://images.prom.ua/7910783050_detskaya-futbolnaya-forma.jpg</picture>
@@ -81923,7 +81923,7 @@ XXL122109.5
 <offer id="3284853574" available="true" group_id="820000014">
 <price>650</price>
 <price_old>1000</price_old>
-<stock_quantity>6</stock_quantity>
+<stock_quantity>10</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>122072</categoryId>
 <picture>https://images.prom.ua/7910783038_detskaya-futbolnaya-forma.jpg</picture>
@@ -81991,7 +81991,7 @@ XXL122109.5
 <offer id="3284853575" available="true" group_id="820000011">
 <price>650</price>
 <price_old>1000</price_old>
-<stock_quantity>10</stock_quantity>
+<stock_quantity>9</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>122072</categoryId>
 <picture>https://images.prom.ua/7910783050_detskaya-futbolnaya-forma.jpg</picture>
