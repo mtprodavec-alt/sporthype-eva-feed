@@ -21739,7 +21739,7 @@
     <vendorCode>FR-SKI-C4-CASE</vendorCode>
     <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="3257872427" available="false" group_id="760000038">
+<offer id="3257872427" available="true" group_id="760000038">
     <url>https://fandr.prom.ua/p3257872427-girskolizhna-maska-and.html</url>
     <oldprice>1900</oldprice>
     <price>1090</price>
@@ -21750,9 +21750,9 @@
     <name_ua>Гірськолижна маска F&amp;R C20 Anti-Fog, рожева з рожево-фіолетовою лінзою, з чохлом</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-SKI-C20-CASE</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="152944231" available="false" group_id="760000038">
+<offer id="152944231" available="true" group_id="760000038">
     <url>https://fandr.prom.ua/p3257872427-girskolizhna-maska-and.html</url>
     <oldprice>1900</oldprice>
     <price>1090</price>
@@ -21763,7 +21763,7 @@
     <name_ua>Гірськолижна маска F&amp;R C20 Anti-Fog, рожева з рожево-фіолетовою лінзою, з чохлом</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-SKI-C20-CASE</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="3257872428" available="true" group_id="760000039">
     <url>https://fandr.prom.ua/p3257872428-girskolizhna-maska-and.html</url>
