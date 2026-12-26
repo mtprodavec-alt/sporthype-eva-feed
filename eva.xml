@@ -14779,10 +14779,10 @@ PC
 <param name="Колір лінз" paramid="104303">Сріблястий</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3257872427" available="false" group_id="76000003802">
+<offer id="3257872427" available="true" group_id="76000003802">
 <price>1090</price>
 <price_old>1900</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>115811</categoryId>
 <picture>https://images.prom.ua/7850488494_girskolizhna-maska-f-and-r.jpg</picture>
@@ -18831,7 +18831,7 @@ Everlast
 <offer id="3257875449" available="true" group_id="71000000302">
 <price>550</price>
 <price_old>1900</price_old>
-<stock_quantity>5</stock_quantity>
+<stock_quantity>6</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>115811</categoryId>
 <picture>https://images.prom.ua/7850472014_motoochki-100-c119.jpg</picture>
