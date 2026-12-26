@@ -47621,7 +47621,7 @@
     <vendorCode>SKMW07-LW-M</vendorCode>
     <quantity_in_stock>12</quantity_in_stock>
   </offer>
-<offer id="3277385438" available="true" group_id="810020800">
+<offer id="3277385438" available="false" group_id="810020800">
     <url>https://fandr.prom.ua/p3277385438-perchatki-lyzhnye-zimnie.html</url>
     <price>390</price>
     <currencyId>UAH</currencyId>
@@ -47631,9 +47631,9 @@
     <name_ua>Рукавички лижні зимові сенсорні SKMW07 M утеплені біло-рожеві</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SKMW07-WP-M</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="154196169" available="true" group_id="810020800">
+<offer id="154196169" available="false" group_id="810020800">
     <url>https://fandr.prom.ua/p3277385438-perchatki-lyzhnye-zimnie.html</url>
     <price>390</price>
     <currencyId>UAH</currencyId>
@@ -47643,7 +47643,7 @@
     <name_ua>Рукавички лижні зимові сенсорні SKMW07 M утеплені біло-рожеві</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SKMW07-WP-M</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3277385439" available="false" group_id="810020800">
     <url>https://fandr.prom.ua/p3277385439-perchatki-lyzhnye-zimnie.html</url>
