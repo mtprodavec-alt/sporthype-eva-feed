@@ -60983,7 +60983,7 @@
     <vendorCode>FG-120-BB</vendorCode>
     <quantity_in_stock>3</quantity_in_stock>
   </offer>
-<offer id="3284857071" available="true" group_id="820000018">
+<offer id="3284857071" available="false" group_id="820000018">
     <url>https://fandr.prom.ua/p3284857071-vorota-futbolnye-detskie.html</url>
     <oldprice>1450</oldprice>
     <price>829</price>
@@ -60994,9 +60994,9 @@
     <name_ua>Ворота футбольні дитячі складані 2 в 1 з мішенню 120×80×80 см чорно-червоні із сумкою</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>FG-120-BR</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="154927018" available="true" group_id="820000018">
+<offer id="154927018" available="false" group_id="820000018">
     <url>https://fandr.prom.ua/p3284857071-vorota-futbolnye-detskie.html</url>
     <oldprice>1450</oldprice>
     <price>829</price>
@@ -61007,7 +61007,7 @@
     <name_ua>Ворота футбольні дитячі складані 2 в 1 з мішенню 120×80×80 см чорно-червоні із сумкою</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>FG-120-BR</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3291995089" available="true" group_id="833634147">
     <url>https://fandr.prom.ua/p3291995089-gornolyzhnyj-shlem-moon.html</url>
