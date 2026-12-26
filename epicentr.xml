@@ -10111,7 +10111,7 @@
     <vendorCode>SH-RUN-SOCKS-3P-BK-L</vendorCode>
     <quantity_in_stock>16</quantity_in_stock>
   </offer>
-<offer id="3232864515" available="true" group_id="750000007">
+<offer id="3232864515" available="false" group_id="750000007">
     <url>https://fandr.prom.ua/p3232864515-ledostupy-dlya-obuvi.html</url>
     <price>790</price>
     <currencyId>UAH</currencyId>
@@ -10121,9 +10121,9 @@
     <name_ua>Льодоступи для взуття з 10 металевими шипами M (34–39), чорні, 1 пара</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SH-ICE-10-M-BK</vendorCode>
-    <quantity_in_stock>3</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="150297592" available="true" group_id="750000007">
+<offer id="150297592" available="false" group_id="750000007">
     <url>https://fandr.prom.ua/p3232864515-ledostupy-dlya-obuvi.html</url>
     <price>790</price>
     <currencyId>UAH</currencyId>
@@ -10133,7 +10133,7 @@
     <name_ua>Льодоступи для взуття з 10 металевими шипами M (34–39), чорні, 1 пара</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SH-ICE-10-M-BK</vendorCode>
-    <quantity_in_stock>3</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3232864516" available="true" group_id="700000038">
     <url>https://fandr.prom.ua/p3232864516-krossovki-detskie-demisezonnye.html</url>
@@ -11010,7 +11010,7 @@
     <name>Балаклава детская флисовая зимняя RT-TT с регулировкой, фиолетовая</name>
     <name_ua>Балаклава дитяча флісова зимова RT-TT з регулюванням, фіолетова</name_ua>
     <vendorCode>FR-RTTT-08</vendorCode>
-    <quantity_in_stock>5</quantity_in_stock>
+    <quantity_in_stock>4</quantity_in_stock>
   </offer>
 <offer id="149408837" available="true" group_id="700000089">
     <url>https://fandr.prom.ua/p3232864553-balaklava-detskaya-flisovaya.html</url>
@@ -11021,7 +11021,7 @@
     <name>Балаклава детская флисовая зимняя RT-TT с регулировкой, фиолетовая</name>
     <name_ua>Балаклава дитяча флісова зимова RT-TT з регулюванням, фіолетова</name_ua>
     <vendorCode>FR-RTTT-08</vendorCode>
-    <quantity_in_stock>5</quantity_in_stock>
+    <quantity_in_stock>4</quantity_in_stock>
   </offer>
 <offer id="3232864554" available="true" group_id="700000005">
     <url>https://fandr.prom.ua/p3232864554-detskie-demisezonnye-krossovki.html</url>
