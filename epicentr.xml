@@ -20125,7 +20125,7 @@
     <vendorCode>SPOSUNE-HX055-WS</vendorCode>
     <quantity_in_stock>15</quantity_in_stock>
   </offer>
-<offer id="3257872361" available="true" group_id="800000004">
+<offer id="3257872361" available="false" group_id="800000004">
     <url>https://fandr.prom.ua/p3257872361-gornolyzhnaya-maska-sposune.html</url>
     <oldprice>4300</oldprice>
     <price>1160</price>
@@ -20135,9 +20135,9 @@
     <name>Горнолыжная маска SPOSUNE HX-055 магнитная Anti-Fog OTG, черная с красно-оранжевой зеркальной линзой</name>
     <name_ua>Гірськолижна маска SPOSUNE HX-055 магнітна Anti-Fog OTG, чорна з червоно-помаранчевою дзеркальною лінзою</name_ua>
     <vendorCode>SPOSUNE-HX055-BR</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="152632916" available="true" group_id="800000004">
+<offer id="152632916" available="false" group_id="800000004">
     <url>https://fandr.prom.ua/p3257872361-gornolyzhnaya-maska-sposune.html</url>
     <oldprice>4300</oldprice>
     <price>1160</price>
@@ -20147,7 +20147,7 @@
     <name>Горнолыжная маска SPOSUNE HX-055 магнитная Anti-Fog OTG, черная с красно-оранжевой зеркальной линзой</name>
     <name_ua>Гірськолижна маска SPOSUNE HX-055 магнітна Anti-Fog OTG, чорна з червоно-помаранчевою дзеркальною лінзою</name_ua>
     <vendorCode>SPOSUNE-HX055-BR</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3257872362" available="true" group_id="800000005">
     <url>https://fandr.prom.ua/p3257872362-gornolyzhnaya-maska-sposune.html</url>
