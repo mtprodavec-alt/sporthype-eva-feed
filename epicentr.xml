@@ -16799,7 +16799,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="3232865247" available="true" group_id="700000007">
+<offer id="3232865247" available="false" group_id="700000007">
     <url>https://fandr.prom.ua/p3232865247-detskie-krossovki-8777.html</url>
     <oldprice>2200</oldprice>
     <price>950</price>
@@ -16809,9 +16809,9 @@
     <name>Детские кроссовки KS-8777 на липучке белые с массивной подошвой размер 37</name>
     <name_ua>Дитячі кросівки KS-8777 на липучці білі з масивною підошвою розмір 37</name_ua>
     <vendor>FRE</vendor>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="146670634" available="true" group_id="700000007">
+<offer id="146670634" available="false" group_id="700000007">
     <url>https://fandr.prom.ua/p3232865247-detskie-krossovki-8777.html</url>
     <oldprice>2200</oldprice>
     <price>950</price>
@@ -16821,7 +16821,7 @@
     <name>Детские кроссовки KS-8777 на липучке белые с массивной подошвой размер 37</name>
     <name_ua>Дитячі кросівки KS-8777 на липучці білі з масивною підошвою розмір 37</name_ua>
     <vendor>FRE</vendor>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3232865248" available="true" group_id="700000022">
     <url>https://fandr.prom.ua/p3232865248-detskie-demisezonnye-krossovki.html</url>
