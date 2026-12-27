@@ -19355,7 +19355,7 @@
     <vendorCode>SH-MFT002-BLACK-76X152</vendorCode>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="3257872330" available="true" group_id="770000001">
+<offer id="3257872330" available="false" group_id="770000001">
     <url>https://fandr.prom.ua/p3257872330-rushnik-sportivnij-dlya.html</url>
     <price>329</price>
     <currencyId>UAH</currencyId>
@@ -19363,9 +19363,9 @@
     <picture>https://images.prom.ua/7850468075_rushnik-sportivnij-dlya.jpg</picture>
     <name>Рушник спортивний для тренажерного залу з кутовою кишенею 42×95 см, мікрофібра, світло-сірий</name>
     <name_ua>Рушник спортивний для тренажерного залу з кутовою кишенею 42×95 см, мікрофібра, світло-сірий</name_ua>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="152591570" available="true" group_id="770000001">
+<offer id="152591570" available="false" group_id="770000001">
     <url>https://fandr.prom.ua/p3257872330-rushnik-sportivnij-dlya.html</url>
     <price>329</price>
     <currencyId>UAH</currencyId>
@@ -19373,7 +19373,7 @@
     <picture>https://images.prom.ua/7850468075_rushnik-sportivnij-dlya.jpg</picture>
     <name>Рушник спортивний для тренажерного залу з кутовою кишенею 42×95 см, мікрофібра, світло-сірий</name>
     <name_ua>Рушник спортивний для тренажерного залу з кутовою кишенею 42×95 см, мікрофібра, світло-сірий</name_ua>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3257872331" available="false" group_id="770000001">
     <url>https://fandr.prom.ua/p3257872331-rushnik-sportivnij-dlya.html</url>
