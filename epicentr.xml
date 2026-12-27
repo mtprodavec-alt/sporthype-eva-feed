@@ -41797,7 +41797,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="3277385171" available="true" group_id="810000081">
+<offer id="3277385171" available="false" group_id="810000081">
     <url>https://fandr.prom.ua/p3277385171-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -41806,9 +41806,9 @@
     <name>Детская футбольная форма Барселона (FC Barcelona) Ламин Ямал №19 (Lamine Yamal 19), черная с красным и синим,</name>
     <name_ua>Дитяча форма Барселона Ламін Ямал №19, чорна з червоним і синім, 2 в 1, 24 (130-140 см)</name_ua>
     <vendor>FRE</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="FCB-Y19-BLK-24" available="true" group_id="810000081">
+<offer id="FCB-Y19-BLK-24" available="false" group_id="810000081">
     <url>https://fandr.prom.ua/p3277385171-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -41817,7 +41817,7 @@
     <name>Детская футбольная форма Барселона (FC Barcelona) Ламин Ямал №19 (Lamine Yamal 19), черная с красным и синим,</name>
     <name_ua>Дитяча форма Барселона Ламін Ямал №19, чорна з червоним і синім, 2 в 1, 24 (130-140 см)</name_ua>
     <vendor>FRE</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3277385172" available="true" group_id="810000078">
     <url>https://fandr.prom.ua/p3277385172-detskaya-futbolnaya-forma.html</url>
