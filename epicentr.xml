@@ -2687,7 +2687,7 @@
     <vendorCode>FR-310AT-02</vendorCode>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="3232863405" available="true" group_id="700000034">
+<offer id="3232863405" available="false" group_id="700000034">
     <url>https://fandr.prom.ua/p3232863405-muzhskie-plavatelnye-shorty.html</url>
     <price>390</price>
     <currencyId>UAH</currencyId>
@@ -2695,9 +2695,9 @@
     <picture>https://images.prom.ua/7788718785_muzhskie-plavatelnye-shorty.jpg</picture>
     <name>Мужские плавательные шорты для бассейна и моря – быстросохнущие спортивные шорты с карманами (р. 3XL (ua -54) цвет черный )</name>
     <name_ua>Чоловічі плавальні шорти для басейну та моря – швидковисихаючі спортивні шорти з кишенями (р. 3XL (ua -54) колір чорний )</name_ua>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="114333496" available="true" group_id="700000034">
+<offer id="114333496" available="false" group_id="700000034">
     <url>https://fandr.prom.ua/p3232863405-muzhskie-plavatelnye-shorty.html</url>
     <price>390</price>
     <currencyId>UAH</currencyId>
@@ -2705,7 +2705,7 @@
     <picture>https://images.prom.ua/7788718785_muzhskie-plavatelnye-shorty.jpg</picture>
     <name>Мужские плавательные шорты для бассейна и моря – быстросохнущие спортивные шорты с карманами (р. 3XL (ua -54) цвет черный )</name>
     <name_ua>Чоловічі плавальні шорти для басейну та моря – швидковисихаючі спортивні шорти з кишенями (р. 3XL (ua -54) колір чорний )</name_ua>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3232863406" available="true" group_id="760000011">
     <url>https://fandr.prom.ua/p3232863406-meshok-dlya-vyraschivaniya.html</url>
