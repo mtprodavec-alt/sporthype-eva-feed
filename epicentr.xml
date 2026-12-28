@@ -19869,7 +19869,7 @@
     <vendorCode>FR-KSG-C4</vendorCode>
     <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="3257872351" available="true" group_id="800000002">
+<offer id="3257872351" available="false" group_id="800000002">
     <url>https://fandr.prom.ua/p3257872351-detskaya-gornolyzhnaya-maska.html</url>
     <oldprice>1700</oldprice>
     <price>690</price>
@@ -19880,9 +19880,9 @@
     <name_ua>Дитяча гірськолижна маска F&amp;R KSG-C5 фотохромна Anti-Fog, біла / прозора-сіра</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-KSG-C5</vendorCode>
-    <quantity_in_stock>5</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="152589346" available="true" group_id="800000002">
+<offer id="152589346" available="false" group_id="800000002">
     <url>https://fandr.prom.ua/p3257872351-detskaya-gornolyzhnaya-maska.html</url>
     <oldprice>1700</oldprice>
     <price>690</price>
@@ -19893,7 +19893,7 @@
     <name_ua>Дитяча гірськолижна маска F&amp;R KSG-C5 фотохромна Anti-Fog, біла / прозора-сіра</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-KSG-C5</vendorCode>
-    <quantity_in_stock>5</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3257872352" available="false" group_id="800000002">
     <url>https://fandr.prom.ua/p3257872352-detskaya-gornolyzhnaya-maska.html</url>
