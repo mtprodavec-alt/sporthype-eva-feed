@@ -23710,7 +23710,7 @@
     <name_ua>Кросівки жіночі New Balance 9060 37.5 бордово-сірі (BCG-144-37.5)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>BCG-144-37.5</vendorCode>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="153300876" available="true" group_id="760000023">
     <url>https://fandr.prom.ua/p3257874301-krossovki-zhenskie-new.html</url>
@@ -23723,7 +23723,7 @@
     <name_ua>Кросівки жіночі New Balance 9060 37.5 бордово-сірі (BCG-144-37.5)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>BCG-144-37.5</vendorCode>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="3257874302" available="true" group_id="700000117">
     <url>https://fandr.prom.ua/p3257874302-krossovki-zhenskie-new.html</url>
@@ -23736,7 +23736,7 @@
     <name_ua>Кросівки жіночі New Balance 9060 38 бордово-сірі (BCG-144-38)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>BCG-144-38</vendorCode>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="153300880" available="true" group_id="700000117">
     <url>https://fandr.prom.ua/p3257874302-krossovki-zhenskie-new.html</url>
@@ -23749,7 +23749,7 @@
     <name_ua>Кросівки жіночі New Balance 9060 38 бордово-сірі (BCG-144-38)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>BCG-144-38</vendorCode>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="3257874303" available="true" group_id="760000023">
     <url>https://fandr.prom.ua/p3257874303-krossovki-zhenskie-new.html</url>
@@ -23918,7 +23918,7 @@
     <name_ua>Кросівки жіночі New Balance 9060 Black White 37 чорно-білі (AAA-2-37)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>AAA-2-37</vendorCode>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="153300920" available="true" group_id="780000118">
     <url>https://fandr.prom.ua/p3257874309-krossovki-zhenskie-new.html</url>
@@ -23931,7 +23931,7 @@
     <name_ua>Кросівки жіночі New Balance 9060 Black White 37 чорно-білі (AAA-2-37)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>AAA-2-37</vendorCode>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="3257874310" available="true" group_id="750000014">
     <url>https://fandr.prom.ua/p3257874310-krossovki-zhenskie-new.html</url>
@@ -23944,7 +23944,7 @@
     <name_ua>Кросівки жіночі New Balance 9060 Black White 37.5 чорно-білі (AAA-2-37.5)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>AAA-2-37.5</vendorCode>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="153300921" available="true" group_id="750000014">
     <url>https://fandr.prom.ua/p3257874310-krossovki-zhenskie-new.html</url>
@@ -23957,7 +23957,7 @@
     <name_ua>Кросівки жіночі New Balance 9060 Black White 37.5 чорно-білі (AAA-2-37.5)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>AAA-2-37.5</vendorCode>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="3257874311" available="true" group_id="780000118">
     <url>https://fandr.prom.ua/p3257874311-krossovki-zhenskie-new.html</url>
@@ -23985,7 +23985,7 @@
     <vendorCode>AAA-2-38</vendorCode>
     <quantity_in_stock>2</quantity_in_stock>
   </offer>
-<offer id="3257874312" available="true" group_id="750000014">
+<offer id="3257874312" available="false" group_id="750000014">
     <url>https://fandr.prom.ua/p3257874312-krossovki-zhenskie-new.html</url>
     <oldprice>4700</oldprice>
     <price>2700</price>
@@ -23996,9 +23996,9 @@
     <name_ua>Кросівки жіночі New Balance 9060 Black White 38.5 чорно-білі (AAA-2-38.5)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>AAA-2-38.5</vendorCode>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="153300923" available="true" group_id="750000014">
+<offer id="153300923" available="false" group_id="750000014">
     <url>https://fandr.prom.ua/p3257874312-krossovki-zhenskie-new.html</url>
     <oldprice>4700</oldprice>
     <price>2700</price>
@@ -24009,7 +24009,7 @@
     <name_ua>Кросівки жіночі New Balance 9060 Black White 38.5 чорно-білі (AAA-2-38.5)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>AAA-2-38.5</vendorCode>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3257874313" available="true" group_id="780000118">
     <url>https://fandr.prom.ua/p3257874313-krossovki-zhenskie-new.html</url>
@@ -24074,7 +24074,7 @@
     <name_ua>Кросівки жіночі New Balance 9060 Black White 40.5 чорно-білі (AAA-2-40.5)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>AAA-2-40.5</vendorCode>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="153300927" available="true" group_id="750000014">
     <url>https://fandr.prom.ua/p3257874315-krossovki-zhenskie-new.html</url>
@@ -24087,9 +24087,9 @@
     <name_ua>Кросівки жіночі New Balance 9060 Black White 40.5 чорно-білі (AAA-2-40.5)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>AAA-2-40.5</vendorCode>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3257874316" available="true" group_id="780000118">
+<offer id="3257874316" available="false" group_id="780000118">
     <url>https://fandr.prom.ua/p3257874316-krossovki-zhenskie-new.html</url>
     <oldprice>4700</oldprice>
     <price>2700</price>
@@ -24100,9 +24100,9 @@
     <name_ua>Кросівки жіночі New Balance 9060 Black White 41 чорно-білі (AAA-2-41)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>AAA-2-41</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="153300928" available="true" group_id="780000118">
+<offer id="153300928" available="false" group_id="780000118">
     <url>https://fandr.prom.ua/p3257874316-krossovki-zhenskie-new.html</url>
     <oldprice>4700</oldprice>
     <price>2700</price>
@@ -24113,7 +24113,7 @@
     <name_ua>Кросівки жіночі New Balance 9060 Black White 41 чорно-білі (AAA-2-41)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>AAA-2-41</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3257874317" available="true" group_id="780000119">
     <url>https://fandr.prom.ua/p3257874317-krossovki-zhenskie-new.html</url>
@@ -25319,7 +25319,7 @@
     <vendorCode>SNA-114-37</vendorCode>
     <quantity_in_stock>2</quantity_in_stock>
   </offer>
-<offer id="3257874364" available="true" group_id="750000020">
+<offer id="3257874364" available="false" group_id="750000020">
     <url>https://fandr.prom.ua/p3257874364-krossovki-zhenskie-new.html</url>
     <oldprice>4700</oldprice>
     <price>2700</price>
@@ -25330,9 +25330,9 @@
     <name_ua>Кросівки жіночі New Balance 9060 SNA 37.5 сіро-білі (SNA-114-37.5)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>SNA-114-37.5</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="153303255" available="true" group_id="750000020">
+<offer id="153303255" available="false" group_id="750000020">
     <url>https://fandr.prom.ua/p3257874364-krossovki-zhenskie-new.html</url>
     <oldprice>4700</oldprice>
     <price>2700</price>
@@ -25343,9 +25343,9 @@
     <name_ua>Кросівки жіночі New Balance 9060 SNA 37.5 сіро-білі (SNA-114-37.5)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>SNA-114-37.5</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="3257874365" available="true" group_id="780000124">
+<offer id="3257874365" available="false" group_id="780000124">
     <url>https://fandr.prom.ua/p3257874365-krossovki-zhenskie-new.html</url>
     <oldprice>4700</oldprice>
     <price>2700</price>
@@ -25356,9 +25356,9 @@
     <name_ua>Кросівки жіночі New Balance 9060 SNA 38 сіро-білі (SNA-114-38)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>SNA-114-38</vendorCode>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="153303257" available="true" group_id="780000124">
+<offer id="153303257" available="false" group_id="780000124">
     <url>https://fandr.prom.ua/p3257874365-krossovki-zhenskie-new.html</url>
     <oldprice>4700</oldprice>
     <price>2700</price>
@@ -25369,7 +25369,7 @@
     <name_ua>Кросівки жіночі New Balance 9060 SNA 38 сіро-білі (SNA-114-38)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>SNA-114-38</vendorCode>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3257874366" available="true" group_id="750000020">
     <url>https://fandr.prom.ua/p3257874366-krossovki-zhenskie-new.html</url>
@@ -25382,7 +25382,7 @@
     <name_ua>Кросівки жіночі New Balance 9060 SNA 38.5 сіро-білі (SNA-114-38.5)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>SNA-114-38.5</vendorCode>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="153303258" available="true" group_id="750000020">
     <url>https://fandr.prom.ua/p3257874366-krossovki-zhenskie-new.html</url>
@@ -25395,7 +25395,7 @@
     <name_ua>Кросівки жіночі New Balance 9060 SNA 38.5 сіро-білі (SNA-114-38.5)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>SNA-114-38.5</vendorCode>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="3257874367" available="true" group_id="780000124">
     <url>https://fandr.prom.ua/p3257874367-krossovki-zhenskie-new.html</url>
@@ -25408,7 +25408,7 @@
     <name_ua>Кросівки жіночі New Balance 9060 SNA 39 сіро-білі (SNA-114-39)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>SNA-114-39</vendorCode>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="153303261" available="true" group_id="780000124">
     <url>https://fandr.prom.ua/p3257874367-krossovki-zhenskie-new.html</url>
@@ -25421,7 +25421,7 @@
     <name_ua>Кросівки жіночі New Balance 9060 SNA 39 сіро-білі (SNA-114-39)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>SNA-114-39</vendorCode>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="3257874368" available="true" group_id="780000124">
     <url>https://fandr.prom.ua/p3257874368-krossovki-zhenskie-new.html</url>
@@ -26110,7 +26110,7 @@
     <name_ua>Кросівки чоловічі New Balance 9060 GRY 43 світло-сірі (GRY-1-43)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>GRY-1-43</vendorCode>
-    <quantity_in_stock>3</quantity_in_stock>
+    <quantity_in_stock>2</quantity_in_stock>
   </offer>
 <offer id="153303208" available="true" group_id="780000128">
     <url>https://fandr.prom.ua/p3257874854-krossovki-muzhskie-new.html</url>
@@ -26123,7 +26123,7 @@
     <name_ua>Кросівки чоловічі New Balance 9060 GRY 43 світло-сірі (GRY-1-43)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>GRY-1-43</vendorCode>
-    <quantity_in_stock>3</quantity_in_stock>
+    <quantity_in_stock>2</quantity_in_stock>
   </offer>
 <offer id="3257874855" available="true" group_id="780000128">
     <url>https://fandr.prom.ua/p3257874855-krossovki-muzhskie-new.html</url>
@@ -26136,7 +26136,7 @@
     <name_ua>Кросівки чоловічі New Balance 9060 GRY 44 світло-сірі (GRY-1-44)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>GRY-1-44</vendorCode>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="153303211" available="true" group_id="780000128">
     <url>https://fandr.prom.ua/p3257874855-krossovki-muzhskie-new.html</url>
@@ -26149,9 +26149,9 @@
     <name_ua>Кросівки чоловічі New Balance 9060 GRY 44 світло-сірі (GRY-1-44)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>GRY-1-44</vendorCode>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3257874856" available="true" group_id="780000128">
+<offer id="3257874856" available="false" group_id="780000128">
     <url>https://fandr.prom.ua/p3257874856-krossovki-muzhskie-new.html</url>
     <oldprice>4700</oldprice>
     <price>2700</price>
@@ -26162,9 +26162,9 @@
     <name_ua>Кросівки чоловічі New Balance 9060 GRY 45 світло-сірі (GRY-1-45)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>GRY-1-45</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="153303215" available="true" group_id="780000128">
+<offer id="153303215" available="false" group_id="780000128">
     <url>https://fandr.prom.ua/p3257874856-krossovki-muzhskie-new.html</url>
     <oldprice>4700</oldprice>
     <price>2700</price>
@@ -26175,7 +26175,7 @@
     <name_ua>Кросівки чоловічі New Balance 9060 GRY 45 світло-сірі (GRY-1-45)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>GRY-1-45</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3257874857" available="true" group_id="780000129">
     <url>https://fandr.prom.ua/p3257874857-krossovki-muzhskie-new.html</url>
