@@ -19745,7 +19745,7 @@
     <vendorCode>FR-SG2-WP</vendorCode>
     <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="3257872346" available="true" group_id="800000001">
+<offer id="3257872346" available="false" group_id="800000001">
     <url>https://fandr.prom.ua/p3257872346-gornolyzhnaya-maska-and.html</url>
     <price>2000</price>
     <currencyId>UAH</currencyId>
@@ -19755,9 +19755,9 @@
     <name_ua>Гірськолижна маска F&amp;R SG2-BM Anti-Fog UV400 OTG, чорна зі сріблястою лінзою</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-SG2-BM</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="152586057" available="true" group_id="800000001">
+<offer id="152586057" available="false" group_id="800000001">
     <url>https://fandr.prom.ua/p3257872346-gornolyzhnaya-maska-and.html</url>
     <price>2000</price>
     <currencyId>UAH</currencyId>
@@ -19767,7 +19767,7 @@
     <name_ua>Гірськолижна маска F&amp;R SG2-BM Anti-Fog UV400 OTG, чорна зі сріблястою лінзою</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-SG2-BM</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3257872347" available="false" group_id="800000002">
     <url>https://fandr.prom.ua/p3257872347-detskaya-gornolyzhnaya-maska.html</url>
