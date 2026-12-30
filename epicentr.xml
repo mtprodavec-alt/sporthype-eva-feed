@@ -59717,7 +59717,7 @@
     <vendorCode>FR2627-04-28</vendorCode>
     <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="3284853556" available="true" group_id="820000015">
+<offer id="3284853556" available="false" group_id="820000015">
     <url>https://fandr.prom.ua/p3284853556-detskaya-futbolnaya-forma.html</url>
     <oldprice>1000</oldprice>
     <price>650</price>
@@ -59728,9 +59728,9 @@
     <name_ua>Дитяча футбольна форма Al-Nassr Ronaldo №7 2026/2027 жовто-синя (футболка + шорти) 2-в-1 Аль-Наср Кріштіану Роналду, розмір 18</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR2627-05-18</vendorCode>
-    <quantity_in_stock>3</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="FR2627-05-18" available="true" group_id="820000015">
+<offer id="FR2627-05-18" available="false" group_id="820000015">
     <url>https://fandr.prom.ua/p3284853556-detskaya-futbolnaya-forma.html</url>
     <oldprice>1000</oldprice>
     <price>650</price>
@@ -59741,7 +59741,7 @@
     <name_ua>Дитяча футбольна форма Al-Nassr Ronaldo №7 2026/2027 жовто-синя (футболка + шорти) 2-в-1 Аль-Наср Кріштіану Роналду, розмір 18</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR2627-05-18</vendorCode>
-    <quantity_in_stock>3</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3284853531" available="true" group_id="820000015">
     <url>https://fandr.prom.ua/p3284853531-detskaya-futbolnaya-forma.html</url>
