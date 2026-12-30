@@ -20866,10 +20866,10 @@ FIVB Official Supplier
 <param name="Колір" paramid="103453">Білий</param>
 <param name="Країна виробництва">Таиланд</param>
 </offer>
-<offer id="3260306630" available="true">
+<offer id="3260306630" available="false">
 <price>650</price>
 <price_old>1200</price_old>
-<stock_quantity>1</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>121881</categoryId>
 <picture>https://raw.githubusercontent.com/mtprodavec-alt/sporthype-eva-feed/main/img/7855345529_volejbolnyj-myach-mikasa.jpg</picture>
