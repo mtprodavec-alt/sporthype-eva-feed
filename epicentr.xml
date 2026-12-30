@@ -13725,7 +13725,7 @@
     <name>Капа для бокса и ММА Predator трёхслойная с гелевым слоем, усиленная защита челюсти, канал для дыхания, футляр в комплекте,</name>
     <name_ua>Капа для боксу та ММА Predator тришарова з гелевим шаром, посилений захист щелепи, канал для дихання, футляр у комплекті,</name_ua>
     <vendor>Venum</vendor>
-    <quantity_in_stock>50</quantity_in_stock>
+    <quantity_in_stock>51</quantity_in_stock>
   </offer>
 <offer id="126335097" available="true" group_id="770000043">
     <url>https://fandr.prom.ua/p3232864784-kapa-dlya-boksa.html</url>
@@ -13737,7 +13737,7 @@
     <name>Капа для бокса и ММА Predator трёхслойная с гелевым слоем, усиленная защита челюсти, канал для дыхания, футляр в комплекте,</name>
     <name_ua>Капа для боксу та ММА Predator тришарова з гелевим шаром, посилений захист щелепи, канал для дихання, футляр у комплекті,</name_ua>
     <vendor>Venum</vendor>
-    <quantity_in_stock>50</quantity_in_stock>
+    <quantity_in_stock>51</quantity_in_stock>
   </offer>
 <offer id="3232864785" available="true" group_id="700000087">
     <url>https://fandr.prom.ua/p3232864785-detskie-ochki-maska.html</url>
@@ -18557,7 +18557,7 @@
     <name>Капа для бокса и ММА Predator трёхслойная с гелевым слоем, усиленная защита челюсти, канал для дыхания, футляр в комплекте,</name>
     <name_ua>Капа для боксу та ММА Predator тришарова з гелевим шаром, посилений захист щелепи, канал для дихання, футляр у комплекті,</name_ua>
     <vendor>Venum</vendor>
-    <quantity_in_stock>54</quantity_in_stock>
+    <quantity_in_stock>55</quantity_in_stock>
   </offer>
 <offer id="126335088" available="true" group_id="770000043">
     <url>https://fandr.prom.ua/p3232865548-kapa-dlya-boksa.html</url>
@@ -18569,7 +18569,7 @@
     <name>Капа для бокса и ММА Predator трёхслойная с гелевым слоем, усиленная защита челюсти, канал для дыхания, футляр в комплекте,</name>
     <name_ua>Капа для боксу та ММА Predator тришарова з гелевим шаром, посилений захист щелепи, канал для дихання, футляр у комплекті,</name_ua>
     <vendor>Venum</vendor>
-    <quantity_in_stock>54</quantity_in_stock>
+    <quantity_in_stock>55</quantity_in_stock>
   </offer>
 <offer id="3232865549" available="true" group_id="720000001">
     <url>https://fandr.prom.ua/p3232865549-noski-basketbolnye-sportivnye.html</url>
@@ -18867,7 +18867,7 @@
     <vendorCode>FGB-GY-12-H</vendorCode>
     <quantity_in_stock>20</quantity_in_stock>
   </offer>
-<offer id="3257872308" available="false" group_id="720000002">
+<offer id="3257872308" available="true" group_id="720000002">
     <url>https://fandr.prom.ua/p3257872308-lyzhnye-noski-vysokie.html</url>
     <oldprice>390</oldprice>
     <price>189</price>
@@ -18877,9 +18877,9 @@
     <name>Лыжные носки высокие с махровой стопой 39–45 черно-серые</name>
     <name_ua>Лижні шкарпетки високі з махровою стопою 39–45 чорно-сірі</name_ua>
     <vendor>FRE</vendor>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="122449554" available="false" group_id="720000002">
+<offer id="122449554" available="true" group_id="720000002">
     <url>https://fandr.prom.ua/p3257872308-lyzhnye-noski-vysokie.html</url>
     <oldprice>390</oldprice>
     <price>189</price>
@@ -18889,7 +18889,7 @@
     <name>Лыжные носки высокие с махровой стопой 39–45 черно-серые</name>
     <name_ua>Лижні шкарпетки високі з махровою стопою 39–45 чорно-сірі</name_ua>
     <vendor>FRE</vendor>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="3257872309" available="true" group_id="720000002">
     <url>https://fandr.prom.ua/p3257872309-lyzhnye-noski-vysokie.html</url>
@@ -31679,7 +31679,7 @@
     <vendor>Molten</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="3260306630" available="false">
+<offer id="3260306630" available="true">
     <url>https://fandr.prom.ua/p3260306630-volejbolnyj-myach-mikasa.html</url>
     <oldprice>1200</oldprice>
     <price>650</price>
@@ -31689,9 +31689,9 @@
     <name>Волейбольный мяч Mikasa V330W из микрофибры, водостойкий</name>
     <name_ua>Волейбольний м’яч Mikasa V330W з мікрофібри, водостійкий</name_ua>
     <vendor>Mikasa</vendor>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="114512000" available="false">
+<offer id="114512000" available="true">
     <url>https://fandr.prom.ua/p3260306630-volejbolnyj-myach-mikasa.html</url>
     <oldprice>1200</oldprice>
     <price>650</price>
@@ -31701,7 +31701,7 @@
     <name>Волейбольный мяч Mikasa V330W из микрофибры, водостойкий</name>
     <name_ua>Волейбольний м’яч Mikasa V330W з мікрофібри, водостійкий</name_ua>
     <vendor>Mikasa</vendor>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="3260306631" available="false">
     <url>https://fandr.prom.ua/p3260306631-volejbolnij-myach-mikasa.html</url>
