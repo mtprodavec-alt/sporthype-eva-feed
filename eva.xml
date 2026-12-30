@@ -11940,10 +11940,10 @@ PC
 <param name="Матеріал" paramid="100041">Текстиль</param>
 <param name="Країна виробництва">Китай</param>
 </offer>
-<offer id="3257872308" available="false" group_id="720000002">
+<offer id="3257872308" available="true" group_id="720000002">
 <price>189</price>
 <price_old>390</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>100349</categoryId>
 <picture>https://images.prom.ua/7850465744_lyzhnye-noski-vysokie.jpg</picture>
@@ -20866,10 +20866,10 @@ FIVB Official Supplier
 <param name="Колір" paramid="103453">Білий</param>
 <param name="Країна виробництва">Таиланд</param>
 </offer>
-<offer id="3260306630" available="false">
+<offer id="3260306630" available="true">
 <price>650</price>
 <price_old>1200</price_old>
-<stock_quantity>0</stock_quantity>
+<stock_quantity>1</stock_quantity>
 <currencyId>UAH</currencyId>
 <categoryId>121881</categoryId>
 <picture>https://raw.githubusercontent.com/mtprodavec-alt/sporthype-eva-feed/main/img/7855345529_volejbolnyj-myach-mikasa.jpg</picture>
