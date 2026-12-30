@@ -3967,7 +3967,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3232863459" available="false" group_id="750000007">
+<offer id="3232863459" available="true" group_id="750000007">
     <url>https://fandr.prom.ua/p3232863459-ledostupy-dlya-obuvi.html</url>
     <price>790</price>
     <currencyId>UAH</currencyId>
@@ -3977,9 +3977,9 @@
     <name_ua>Льодоступи для взуття з 10 металевими шипами XL (44–47), чорні, 1 пара</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SH-ICE-10-XL-BK</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="150297895" available="false" group_id="750000007">
+<offer id="150297895" available="true" group_id="750000007">
     <url>https://fandr.prom.ua/p3232863459-ledostupy-dlya-obuvi.html</url>
     <price>790</price>
     <currencyId>UAH</currencyId>
@@ -3989,7 +3989,7 @@
     <name_ua>Льодоступи для взуття з 10 металевими шипами XL (44–47), чорні, 1 пара</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SH-ICE-10-XL-BK</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="3232863460" available="false" group_id="760000029">
     <url>https://fandr.prom.ua/p3232863460-balaklava-zimnyaya-flisovaya.html</url>
@@ -16688,7 +16688,7 @@
     <name_ua>Льодоступи для взуття з 10 металевими шипами S (30–35), чорні, 1 пара</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SH-ICE-10-S-BK</vendorCode>
-    <quantity_in_stock>46</quantity_in_stock>
+    <quantity_in_stock>47</quantity_in_stock>
   </offer>
 <offer id="150297541" available="true" group_id="750000007">
     <url>https://fandr.prom.ua/p3232865242-ledostupy-dlya-obuvi.html</url>
@@ -16701,7 +16701,7 @@
     <name_ua>Льодоступи для взуття з 10 металевими шипами S (30–35), чорні, 1 пара</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SH-ICE-10-S-BK</vendorCode>
-    <quantity_in_stock>46</quantity_in_stock>
+    <quantity_in_stock>47</quantity_in_stock>
   </offer>
 <offer id="3232865243" available="true" group_id="760000026">
     <url>https://fandr.prom.ua/p3232865243-chehol-dlya-kvadrotsikla.html</url>
@@ -19869,7 +19869,7 @@
     <vendorCode>FR-KSG-C4</vendorCode>
     <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="3257872351" available="false" group_id="800000002">
+<offer id="3257872351" available="true" group_id="800000002">
     <url>https://fandr.prom.ua/p3257872351-detskaya-gornolyzhnaya-maska.html</url>
     <oldprice>1700</oldprice>
     <price>690</price>
@@ -19880,9 +19880,9 @@
     <name_ua>Дитяча гірськолижна маска F&amp;R KSG-C5 фотохромна Anti-Fog, біла / прозора-сіра</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-KSG-C5</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="152589346" available="false" group_id="800000002">
+<offer id="152589346" available="true" group_id="800000002">
     <url>https://fandr.prom.ua/p3257872351-detskaya-gornolyzhnaya-maska.html</url>
     <oldprice>1700</oldprice>
     <price>690</price>
@@ -19893,7 +19893,7 @@
     <name_ua>Дитяча гірськолижна маска F&amp;R KSG-C5 фотохромна Anti-Fog, біла / прозора-сіра</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-KSG-C5</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="3257872352" available="false" group_id="800000002">
     <url>https://fandr.prom.ua/p3257872352-detskaya-gornolyzhnaya-maska.html</url>
@@ -21461,7 +21461,7 @@
     <vendorCode>FR-KSG2-C6-CASE</vendorCode>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="3257872416" available="false" group_id="800000018">
+<offer id="3257872416" available="true" group_id="800000018">
     <url>https://fandr.prom.ua/p3257872416-detskaya-gornolyzhnaya-maska.html</url>
     <oldprice>1900</oldprice>
     <price>890</price>
@@ -21472,9 +21472,9 @@
     <name_ua>Дитяча гірськолижна маска F&amp;R KSG-C1 фотохромна Anti-Fog, чорна / срібляста, з кейсом</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-KSG-C1-CASE</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="152942471" available="false" group_id="800000018">
+<offer id="152942471" available="true" group_id="800000018">
     <url>https://fandr.prom.ua/p3257872416-detskaya-gornolyzhnaya-maska.html</url>
     <oldprice>1900</oldprice>
     <price>890</price>
@@ -21485,7 +21485,7 @@
     <name_ua>Дитяча гірськолижна маска F&amp;R KSG-C1 фотохромна Anti-Fog, чорна / срібляста, з кейсом</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-KSG-C1-CASE</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="3257872417" available="false" group_id="800000018">
     <url>https://fandr.prom.ua/p3257872417-detskaya-gornolyzhnaya-maska.html</url>
