@@ -41577,7 +41577,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="3277385141" available="true" group_id="810000078">
+<offer id="3277385141" available="false" group_id="810000078">
     <url>https://fandr.prom.ua/p3277385141-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -41586,9 +41586,9 @@
     <name>Детская футбольная форма Интер Майами (Inter Miami) Месси №10 (Messi 10), черно-розовая, комплект 2 в 1 (футбо</name>
     <name_ua>Дитяча форма Інтер Маямі Мессі №10, чорно-рожева, 2 в 1, 28 (150-160 см)</name_ua>
     <vendor>FRE</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="IM-M10-BLK-28" available="true" group_id="810000078">
+<offer id="IM-M10-BLK-28" available="false" group_id="810000078">
     <url>https://fandr.prom.ua/p3277385141-detskaya-futbolnaya-forma.html</url>
     <price>650</price>
     <currencyId>UAH</currencyId>
@@ -41597,7 +41597,7 @@
     <name>Детская футбольная форма Интер Майами (Inter Miami) Месси №10 (Messi 10), черно-розовая, комплект 2 в 1 (футбо</name>
     <name_ua>Дитяча форма Інтер Маямі Мессі №10, чорно-рожева, 2 в 1, 28 (150-160 см)</name_ua>
     <vendor>FRE</vendor>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3277385157" available="true" group_id="810000078">
     <url>https://fandr.prom.ua/p3277385157-detskaya-futbolnaya-forma.html</url>
@@ -59756,7 +59756,7 @@
 , розмір 24</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR2627-05-24</vendorCode>
-    <quantity_in_stock>15</quantity_in_stock>
+    <quantity_in_stock>5</quantity_in_stock>
   </offer>
 <offer id="FR2627-05-24" available="true" group_id="820000015">
     <url>https://fandr.prom.ua/p3284853531-detskaya-futbolnaya-forma.html</url>
@@ -59771,7 +59771,7 @@
 , розмір 24</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR2627-05-24</vendorCode>
-    <quantity_in_stock>15</quantity_in_stock>
+    <quantity_in_stock>5</quantity_in_stock>
   </offer>
 <offer id="3284853535" available="true" group_id="820000015">
     <url>https://fandr.prom.ua/p3284853535-detskaya-futbolnaya-forma.html</url>
@@ -59786,7 +59786,7 @@
 , розмір 22</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR2627-05-22</vendorCode>
-    <quantity_in_stock>12</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="FR2627-05-22" available="true" group_id="820000015">
     <url>https://fandr.prom.ua/p3284853535-detskaya-futbolnaya-forma.html</url>
@@ -59801,7 +59801,7 @@
 , розмір 22</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR2627-05-22</vendorCode>
-    <quantity_in_stock>12</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="3284853537" available="true" group_id="820000015">
     <url>https://fandr.prom.ua/p3284853537-detskaya-futbolnaya-forma.html</url>
@@ -59990,7 +59990,7 @@
 , розмір 20</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR2627-05-20</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>8</quantity_in_stock>
   </offer>
 <offer id="FR2627-05-20" available="true" group_id="820000015">
     <url>https://fandr.prom.ua/p3284853561-detskaya-futbolnaya-forma.html</url>
@@ -60005,7 +60005,7 @@
 , розмір 20</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR2627-05-20</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>8</quantity_in_stock>
   </offer>
 <offer id="3284853562" available="true" group_id="820000017">
     <url>https://fandr.prom.ua/p3284853562-detskaya-futbolnaya-forma.html</url>
