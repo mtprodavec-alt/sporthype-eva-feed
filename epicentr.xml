@@ -4421,7 +4421,7 @@
     <name>Разогревочные сапожки для танцев и балета Tiejian L (41–43) утепленные черные</name>
     <name_ua>Розігрівальні чобітки для танців і балету Tiejian L (41–43) утеплені чорні</name_ua>
     <vendorCode>DB-TJ-BK-L</vendorCode>
-    <quantity_in_stock>19</quantity_in_stock>
+    <quantity_in_stock>20</quantity_in_stock>
   </offer>
 <offer id="148674804" available="true" group_id="9900051">
     <url>https://fandr.prom.ua/p3232863478-razogrevochnye-sapozhki-dlya.html</url>
@@ -4433,7 +4433,7 @@
     <name>Разогревочные сапожки для танцев и балета Tiejian L (41–43) утепленные черные</name>
     <name_ua>Розігрівальні чобітки для танців і балету Tiejian L (41–43) утеплені чорні</name_ua>
     <vendorCode>DB-TJ-BK-L</vendorCode>
-    <quantity_in_stock>19</quantity_in_stock>
+    <quantity_in_stock>20</quantity_in_stock>
   </offer>
 <offer id="3232863479" available="true" group_id="750000004">
     <url>https://fandr.prom.ua/p3232863479-balaklava-uteplennaya-nachesom.html</url>
@@ -4885,7 +4885,7 @@
     <name>Разогревочные сапожки для танцев и балета Tiejian XL (44–45) утепленные черные</name>
     <name_ua>Розігрівальні чобітки для танців і балету Tiejian XL (44–45) утеплені чорні</name_ua>
     <vendorCode>DB-TJ-BK-XL</vendorCode>
-    <quantity_in_stock>15</quantity_in_stock>
+    <quantity_in_stock>11</quantity_in_stock>
   </offer>
 <offer id="148674819" available="true" group_id="9900051">
     <url>https://fandr.prom.ua/p3232863756-razogrevochnye-sapozhki-dlya.html</url>
@@ -4897,7 +4897,7 @@
     <name>Разогревочные сапожки для танцев и балета Tiejian XL (44–45) утепленные черные</name>
     <name_ua>Розігрівальні чобітки для танців і балету Tiejian XL (44–45) утеплені чорні</name_ua>
     <vendorCode>DB-TJ-BK-XL</vendorCode>
-    <quantity_in_stock>15</quantity_in_stock>
+    <quantity_in_stock>11</quantity_in_stock>
   </offer>
 <offer id="3232863757" available="true" group_id="700000020">
     <url>https://fandr.prom.ua/p3232863757-detskie-krossovki-dlya.html</url>
@@ -10815,7 +10815,7 @@
     <name_ua>Кросівки дитячі демісезонні для хлопчика чорні на масивній підошві, розмір 34</name_ua>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3232864545" available="true" group_id="9900051">
+<offer id="3232864545" available="false" group_id="9900051">
     <url>https://fandr.prom.ua/p3232864545-razogrevochnye-sapozhki-dlya.html</url>
     <oldprice>1900</oldprice>
     <price>1100</price>
@@ -10825,9 +10825,9 @@
     <name>Разогревочные сапожки для танцев и балета Tiejian M (39–40) утепленные акварельные</name>
     <name_ua>Розігрівальні чобітки для танців і балету Tiejian M (39–40) утеплені акварельні</name_ua>
     <vendorCode>DB-TJ-WC-M</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="148675154" available="true" group_id="9900051">
+<offer id="148675154" available="false" group_id="9900051">
     <url>https://fandr.prom.ua/p3232864545-razogrevochnye-sapozhki-dlya.html</url>
     <oldprice>1900</oldprice>
     <price>1100</price>
@@ -10837,7 +10837,7 @@
     <name>Разогревочные сапожки для танцев и балета Tiejian M (39–40) утепленные акварельные</name>
     <name_ua>Розігрівальні чобітки для танців і балету Tiejian M (39–40) утеплені акварельні</name_ua>
     <vendorCode>DB-TJ-WC-M</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3232864546" available="true" group_id="750000002">
     <url>https://fandr.prom.ua/p3232864546-balaklava-flisovaya-zimnyaya.html</url>
@@ -14955,7 +14955,7 @@
     <name_ua>Чоловічі плавальні шорти для басейну та моря – швидковисихаючі спортивні шорти з кишенями (р. 4XL (ua -56) колір синій)</name_ua>
     <quantity_in_stock>10</quantity_in_stock>
   </offer>
-<offer id="3232865168" available="false" group_id="9900051">
+<offer id="3232865168" available="true" group_id="9900051">
     <url>https://fandr.prom.ua/p3232865168-razogrevochnye-sapozhki-dlya.html</url>
     <oldprice>1900</oldprice>
     <price>1100</price>
@@ -14965,9 +14965,9 @@
     <name>Разогревочные сапожки для танцев и балета Tiejian S (36–38) утепленные черные</name>
     <name_ua>Розігрівальні чобітки для танців і балету Tiejian S (36–38) утеплені чорні</name_ua>
     <vendorCode>DB-TJ-BK-S</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="148674756" available="false" group_id="9900051">
+<offer id="148674756" available="true" group_id="9900051">
     <url>https://fandr.prom.ua/p3232865168-razogrevochnye-sapozhki-dlya.html</url>
     <oldprice>1900</oldprice>
     <price>1100</price>
@@ -14977,7 +14977,7 @@
     <name>Разогревочные сапожки для танцев и балета Tiejian S (36–38) утепленные черные</name>
     <name_ua>Розігрівальні чобітки для танців і балету Tiejian S (36–38) утеплені чорні</name_ua>
     <vendorCode>DB-TJ-BK-S</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="3232865169" available="true" group_id="700000035">
     <url>https://fandr.prom.ua/p3232865169-krossovki-detskie-demisezonnye.html</url>
@@ -15243,7 +15243,7 @@
     <name>Разогревочные сапожки для танцев и балета Tiejian L (41–43) утепленные акварельные</name>
     <name_ua>Розігрівальні чобітки для танців і балету Tiejian L (41–43) утеплені акварельні</name_ua>
     <vendorCode>DB-TJ-WC-L</vendorCode>
-    <quantity_in_stock>5</quantity_in_stock>
+    <quantity_in_stock>10</quantity_in_stock>
   </offer>
 <offer id="148675162" available="true" group_id="9900051">
     <url>https://fandr.prom.ua/p3232865180-razogrevochnye-sapozhki-dlya.html</url>
@@ -15255,7 +15255,7 @@
     <name>Разогревочные сапожки для танцев и балета Tiejian L (41–43) утепленные акварельные</name>
     <name_ua>Розігрівальні чобітки для танців і балету Tiejian L (41–43) утеплені акварельні</name_ua>
     <vendorCode>DB-TJ-WC-L</vendorCode>
-    <quantity_in_stock>5</quantity_in_stock>
+    <quantity_in_stock>10</quantity_in_stock>
   </offer>
 <offer id="3232865181" available="true" group_id="700000087">
     <url>https://fandr.prom.ua/p3232865181-detskie-ochki-maska.html</url>
@@ -17825,7 +17825,7 @@
     <vendorCode>FGB-GR-30-H</vendorCode>
     <quantity_in_stock>20</quantity_in_stock>
   </offer>
-<offer id="3232865517" available="false" group_id="9900051">
+<offer id="3232865517" available="true" group_id="9900051">
     <url>https://fandr.prom.ua/p3232865517-razogrevochnye-sapozhki-dlya.html</url>
     <oldprice>1900</oldprice>
     <price>1100</price>
@@ -17835,9 +17835,9 @@
     <name>Разогревочные сапожки для танцев и балета Tiejian S (36–38) утепленные акварельные</name>
     <name_ua>Розігрівальні чобітки для танців і балету Tiejian S (36–38) утеплені акварельні</name_ua>
     <vendorCode>DB-TJ-WC-S</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="148675140" available="false" group_id="9900051">
+<offer id="148675140" available="true" group_id="9900051">
     <url>https://fandr.prom.ua/p3232865517-razogrevochnye-sapozhki-dlya.html</url>
     <oldprice>1900</oldprice>
     <price>1100</price>
@@ -17847,7 +17847,7 @@
     <name>Разогревочные сапожки для танцев и балета Tiejian S (36–38) утепленные акварельные</name>
     <name_ua>Розігрівальні чобітки для танців і балету Tiejian S (36–38) утеплені акварельні</name_ua>
     <vendorCode>DB-TJ-WC-S</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="3232865518" available="true" group_id="700000006">
     <url>https://fandr.prom.ua/p3232865518-uggi-dityachi-zimovi.html</url>
@@ -24810,7 +24810,7 @@
     <name_ua>Кросівки жіночі New Balance 9060 622 36 темно-коричневі (622-171-36)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>622-171-36</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>2</quantity_in_stock>
   </offer>
 <offer id="153302804" available="true" group_id="780000122">
     <url>https://fandr.prom.ua/p3257874344-krossovki-zhenskie-new.html</url>
@@ -24823,7 +24823,7 @@
     <name_ua>Кросівки жіночі New Balance 9060 622 36 темно-коричневі (622-171-36)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>622-171-36</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>2</quantity_in_stock>
   </offer>
 <offer id="3257874345" available="true" group_id="780000122">
     <url>https://fandr.prom.ua/p3257874345-krossovki-zhenskie-new.html</url>
@@ -24851,7 +24851,7 @@
     <vendorCode>622-171-37</vendorCode>
     <quantity_in_stock>2</quantity_in_stock>
   </offer>
-<offer id="3257874346" available="true" group_id="750000018">
+<offer id="3257874346" available="false" group_id="750000018">
     <url>https://fandr.prom.ua/p3257874346-krossovki-zhenskie-new.html</url>
     <oldprice>4700</oldprice>
     <price>2700</price>
@@ -24862,9 +24862,9 @@
     <name_ua>Кросівки жіночі New Balance 9060 622 37.5 темно-коричневі (622-171-37.5)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>622-171-37.5</vendorCode>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="153302860" available="true" group_id="750000018">
+<offer id="153302860" available="false" group_id="750000018">
     <url>https://fandr.prom.ua/p3257874346-krossovki-zhenskie-new.html</url>
     <oldprice>4700</oldprice>
     <price>2700</price>
@@ -24875,9 +24875,9 @@
     <name_ua>Кросівки жіночі New Balance 9060 622 37.5 темно-коричневі (622-171-37.5)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>622-171-37.5</vendorCode>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="3257874347" available="true" group_id="780000122">
+<offer id="3257874347" available="false" group_id="780000122">
     <url>https://fandr.prom.ua/p3257874347-krossovki-zhenskie-new.html</url>
     <oldprice>4700</oldprice>
     <price>2700</price>
@@ -24888,9 +24888,9 @@
     <name_ua>Кросівки жіночі New Balance 9060 622 38 темно-коричневі (622-171-38)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>622-171-38</vendorCode>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="153302862" available="true" group_id="780000122">
+<offer id="153302862" available="false" group_id="780000122">
     <url>https://fandr.prom.ua/p3257874347-krossovki-zhenskie-new.html</url>
     <oldprice>4700</oldprice>
     <price>2700</price>
@@ -24901,7 +24901,7 @@
     <name_ua>Кросівки жіночі New Balance 9060 622 38 темно-коричневі (622-171-38)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>622-171-38</vendorCode>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3257874348" available="true" group_id="750000018">
     <url>https://fandr.prom.ua/p3257874348-krossovki-zhenskie-new.html</url>
@@ -24914,7 +24914,7 @@
     <name_ua>Кросівки жіночі New Balance 9060 622 38.5 темно-коричневі (622-171-38.5)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>622-171-38.5</vendorCode>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="153302866" available="true" group_id="750000018">
     <url>https://fandr.prom.ua/p3257874348-krossovki-zhenskie-new.html</url>
@@ -24927,7 +24927,7 @@
     <name_ua>Кросівки жіночі New Balance 9060 622 38.5 темно-коричневі (622-171-38.5)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>622-171-38.5</vendorCode>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="3257874349" available="true" group_id="780000122">
     <url>https://fandr.prom.ua/p3257874349-krossovki-zhenskie-new.html</url>
@@ -24940,7 +24940,7 @@
     <name_ua>Кросівки жіночі New Balance 9060 622 39 темно-коричневі (622-171-39)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>622-171-39</vendorCode>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="153302869" available="true" group_id="780000122">
     <url>https://fandr.prom.ua/p3257874349-krossovki-zhenskie-new.html</url>
@@ -24953,7 +24953,7 @@
     <name_ua>Кросівки жіночі New Balance 9060 622 39 темно-коричневі (622-171-39)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>622-171-39</vendorCode>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="3257874350" available="true" group_id="780000122">
     <url>https://fandr.prom.ua/p3257874350-krossovki-zhenskie-new.html</url>
@@ -24981,7 +24981,7 @@
     <vendorCode>622-171-40</vendorCode>
     <quantity_in_stock>2</quantity_in_stock>
   </offer>
-<offer id="3257874351" available="true" group_id="750000018">
+<offer id="3257874351" available="false" group_id="750000018">
     <url>https://fandr.prom.ua/p3257874351-krossovki-zhenskie-new.html</url>
     <oldprice>4700</oldprice>
     <price>2700</price>
@@ -24992,9 +24992,9 @@
     <name_ua>Кросівки жіночі New Balance 9060 622 40.5 темно-коричневі (622-171-40.5)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>622-171-40.5</vendorCode>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="153302883" available="true" group_id="750000018">
+<offer id="153302883" available="false" group_id="750000018">
     <url>https://fandr.prom.ua/p3257874351-krossovki-zhenskie-new.html</url>
     <oldprice>4700</oldprice>
     <price>2700</price>
@@ -25005,9 +25005,9 @@
     <name_ua>Кросівки жіночі New Balance 9060 622 40.5 темно-коричневі (622-171-40.5)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>622-171-40.5</vendorCode>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="3257874352" available="true" group_id="780000122">
+<offer id="3257874352" available="false" group_id="780000122">
     <url>https://fandr.prom.ua/p3257874352-krossovki-zhenskie-new.html</url>
     <oldprice>4700</oldprice>
     <price>2700</price>
@@ -25018,9 +25018,9 @@
     <name_ua>Кросівки жіночі New Balance 9060 622 41 темно-коричневі (622-171-41)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>622-171-41</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="153302886" available="true" group_id="780000122">
+<offer id="153302886" available="false" group_id="780000122">
     <url>https://fandr.prom.ua/p3257874352-krossovki-zhenskie-new.html</url>
     <oldprice>4700</oldprice>
     <price>2700</price>
@@ -25031,7 +25031,7 @@
     <name_ua>Кросівки жіночі New Balance 9060 622 41 темно-коричневі (622-171-41)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>622-171-41</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3257874353" available="true" group_id="780000123">
     <url>https://fandr.prom.ua/p3257874353-krossovki-zhenskie-new.html</url>
@@ -25969,7 +25969,7 @@
     <vendorCode>NB9060-HSA14-41</vendorCode>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3257874849" available="true" group_id="760000021">
+<offer id="3257874849" available="false" group_id="760000021">
     <url>https://fandr.prom.ua/p3257874849-krossovki-zhenskie-new.html</url>
     <oldprice>4700</oldprice>
     <price>2700</price>
@@ -25980,9 +25980,9 @@
     <name_ua>Кросівки жіночі New Balance 9060 CCC-142 36 Коричневі (NB9060-CCC142-36)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>NB9060-CCC142-36</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="153304804" available="true" group_id="760000021">
+<offer id="153304804" available="false" group_id="760000021">
     <url>https://fandr.prom.ua/p3257874849-krossovki-zhenskie-new.html</url>
     <oldprice>4700</oldprice>
     <price>2700</price>
@@ -25993,9 +25993,9 @@
     <name_ua>Кросівки жіночі New Balance 9060 CCC-142 36 Коричневі (NB9060-CCC142-36)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>NB9060-CCC142-36</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="3257874850" available="true" group_id="760000021">
+<offer id="3257874850" available="false" group_id="760000021">
     <url>https://fandr.prom.ua/p3257874850-krossovki-zhenskie-new.html</url>
     <oldprice>4700</oldprice>
     <price>2700</price>
@@ -26006,9 +26006,9 @@
     <name_ua>Кросівки жіночі New Balance 9060 CCC-142 37 Коричневі (NB9060-CCC142-37)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>NB9060-CCC142-37</vendorCode>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="153325329" available="true" group_id="760000021">
+<offer id="153325329" available="false" group_id="760000021">
     <url>https://fandr.prom.ua/p3257874850-krossovki-zhenskie-new.html</url>
     <oldprice>4700</oldprice>
     <price>2700</price>
@@ -26019,9 +26019,9 @@
     <name_ua>Кросівки жіночі New Balance 9060 CCC-142 37 Коричневі (NB9060-CCC142-37)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>NB9060-CCC142-37</vendorCode>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="3257874851" available="true" group_id="760000022">
+<offer id="3257874851" available="false" group_id="760000022">
     <url>https://fandr.prom.ua/p3257874851-krossovki-zhenskie-new.html</url>
     <oldprice>4700</oldprice>
     <price>2700</price>
@@ -26032,9 +26032,9 @@
     <name_ua>Кросівки жіночі New Balance 9060 CCC-142 37.5 Коричневі (NB9060-CCC142-37.5)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>NB9060-CCC142-37.5</vendorCode>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="153325332" available="true" group_id="760000022">
+<offer id="153325332" available="false" group_id="760000022">
     <url>https://fandr.prom.ua/p3257874851-krossovki-zhenskie-new.html</url>
     <oldprice>4700</oldprice>
     <price>2700</price>
@@ -26045,7 +26045,7 @@
     <name_ua>Кросівки жіночі New Balance 9060 CCC-142 37.5 Коричневі (NB9060-CCC142-37.5)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>NB9060-CCC142-37.5</vendorCode>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3257874852" available="true" group_id="780000128">
     <url>https://fandr.prom.ua/p3257874852-krossovki-muzhskie-new.html</url>
@@ -29929,7 +29929,7 @@
     <name_ua>Рушник спортивний для тренажерного залу з кутовою кишенею 42×95 см, мікрофібра, темно-сірий</name_ua>
     <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="3258462906" available="true" group_id="760000021">
+<offer id="3258462906" available="false" group_id="760000021">
     <url>https://fandr.prom.ua/p3258462906-krossovki-zhenskie-new.html</url>
     <oldprice>4700</oldprice>
     <price>2700</price>
@@ -29940,9 +29940,9 @@
     <name_ua>Кросівки жіночі New Balance 9060 CCC-142 38 Коричневі (NB9060-CCC142-38)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>NB9060-CCC142-38</vendorCode>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="153325335" available="true" group_id="760000021">
+<offer id="153325335" available="false" group_id="760000021">
     <url>https://fandr.prom.ua/p3258462906-krossovki-zhenskie-new.html</url>
     <oldprice>4700</oldprice>
     <price>2700</price>
@@ -29953,7 +29953,7 @@
     <name_ua>Кросівки жіночі New Balance 9060 CCC-142 38 Коричневі (NB9060-CCC142-38)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>NB9060-CCC142-38</vendorCode>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3258462907" available="true" group_id="760000022">
     <url>https://fandr.prom.ua/p3258462907-krossovki-zhenskie-new.html</url>
@@ -48595,7 +48595,7 @@
     <name>Разогревочные сапожки для танцев и балета Tiejian XXS (28–31) утепленные черные</name>
     <name_ua>Розігрівальні чобітки для танців і балету Tiejian XXS (28–31) утеплені чорні</name_ua>
     <vendorCode>DB-TJ-BK-XXS</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>7</quantity_in_stock>
   </offer>
 <offer id="148674830" available="true" group_id="810000116">
     <url>https://fandr.prom.ua/p3277385481-razogrevochnye-sapozhki-dlya.html</url>
@@ -48607,9 +48607,9 @@
     <name>Разогревочные сапожки для танцев и балета Tiejian XXS (28–31) утепленные черные</name>
     <name_ua>Розігрівальні чобітки для танців і балету Tiejian XXS (28–31) утеплені чорні</name_ua>
     <vendorCode>DB-TJ-BK-XXS</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>7</quantity_in_stock>
   </offer>
-<offer id="3277385483" available="true" group_id="810000116">
+<offer id="3277385483" available="false" group_id="810000116">
     <url>https://fandr.prom.ua/p3277385483-razogrevochnye-sapozhki-dlya.html</url>
     <oldprice>1900</oldprice>
     <price>1100</price>
@@ -48619,9 +48619,9 @@
     <name>Разогревочные сапожки для танцев и балета Tiejian XXS (28–31) утепленные акварельные</name>
     <name_ua>Розігрівальні чобітки для танців і балету Tiejian XXS (28–31) утеплені акварельні</name_ua>
     <vendorCode>DB-TJ-WC-XXS</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="148675167" available="true" group_id="810000116">
+<offer id="148675167" available="false" group_id="810000116">
     <url>https://fandr.prom.ua/p3277385483-razogrevochnye-sapozhki-dlya.html</url>
     <oldprice>1900</oldprice>
     <price>1100</price>
@@ -48631,7 +48631,7 @@
     <name>Разогревочные сапожки для танцев и балета Tiejian XXS (28–31) утепленные акварельные</name>
     <name_ua>Розігрівальні чобітки для танців і балету Tiejian XXS (28–31) утеплені акварельні</name_ua>
     <vendorCode>DB-TJ-WC-XXS</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3277385484" available="false" group_id="810000117">
     <url>https://fandr.prom.ua/p3277385484-plavki-boksery-detskie.html</url>
