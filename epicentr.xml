@@ -4791,7 +4791,7 @@
     <name>Капа для бокса и ММА Predator трёхслойная с гелевым слоем, усиленная защита челюсти, канал для дыхания, футляр в комплекте,</name>
     <name_ua>Капа для боксу та ММА Predator тришарова з гелевим шаром, посилений захист щелепи, канал для дихання, футляр у комплекті,</name_ua>
     <vendor>Venum</vendor>
-    <quantity_in_stock>64</quantity_in_stock>
+    <quantity_in_stock>63</quantity_in_stock>
   </offer>
 <offer id="126335102" available="true" group_id="770000043">
     <url>https://fandr.prom.ua/p3232863494-kapa-dlya-boksa.html</url>
@@ -4803,7 +4803,7 @@
     <name>Капа для бокса и ММА Predator трёхслойная с гелевым слоем, усиленная защита челюсти, канал для дыхания, футляр в комплекте,</name>
     <name_ua>Капа для боксу та ММА Predator тришарова з гелевим шаром, посилений захист щелепи, канал для дихання, футляр у комплекті,</name_ua>
     <vendor>Venum</vendor>
-    <quantity_in_stock>64</quantity_in_stock>
+    <quantity_in_stock>63</quantity_in_stock>
   </offer>
 <offer id="3232863753" available="true" group_id="700000007">
     <url>https://fandr.prom.ua/p3232863753-detskie-krossovki-8777.html</url>
@@ -24654,7 +24654,7 @@
     <name_ua>Кросівки жіночі New Balance 9060 APP 38 рожево-бузкові (APP-63-38)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>APP-63-38</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>2</quantity_in_stock>
   </offer>
 <offer id="153301935" available="true" group_id="780000121">
     <url>https://fandr.prom.ua/p3257874338-krossovki-zhenskie-new.html</url>
@@ -24667,7 +24667,7 @@
     <name_ua>Кросівки жіночі New Balance 9060 APP 38 рожево-бузкові (APP-63-38)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>APP-63-38</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>2</quantity_in_stock>
   </offer>
 <offer id="3257874339" available="true" group_id="750000017">
     <url>https://fandr.prom.ua/p3257874339-krossovki-zhenskie-new.html</url>
@@ -30111,7 +30111,7 @@
     <vendorCode>AJ1-HIGH-HR-36</vendorCode>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3258462913" available="true" group_id="760000000">
+<offer id="3258462913" available="false" group_id="760000000">
     <url>https://fandr.prom.ua/p3258462913-krossovki-zhenskie-air.html</url>
     <oldprice>4700</oldprice>
     <price>1800</price>
@@ -30122,9 +30122,9 @@
     <name_ua>Кросівки жіночі Air Jordan 1 High Hyper Royal біло-блакитні 37</name_ua>
     <vendor>Jordan</vendor>
     <vendorCode>AJ1-HIGH-HR-37</vendorCode>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="153339608" available="true" group_id="760000000">
+<offer id="153339608" available="false" group_id="760000000">
     <url>https://fandr.prom.ua/p3258462913-krossovki-zhenskie-air.html</url>
     <oldprice>4700</oldprice>
     <price>1800</price>
@@ -30135,7 +30135,7 @@
     <name_ua>Кросівки жіночі Air Jordan 1 High Hyper Royal біло-блакитні 37</name_ua>
     <vendor>Jordan</vendor>
     <vendorCode>AJ1-HIGH-HR-37</vendorCode>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3258462914" available="true" group_id="760000000">
     <url>https://fandr.prom.ua/p3258462914-krossovki-zhenskie-air.html</url>
@@ -30226,7 +30226,7 @@
     <name_ua>Кросівки жіночі Air Jordan 1 High Hyper Royal біло-блакитні 39</name_ua>
     <vendor>Jordan</vendor>
     <vendorCode>AJ1-HIGH-HR-39</vendorCode>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="153339615" available="true" group_id="760000000">
     <url>https://fandr.prom.ua/p3258462917-krossovki-zhenskie-air.html</url>
@@ -30239,7 +30239,7 @@
     <name_ua>Кросівки жіночі Air Jordan 1 High Hyper Royal біло-блакитні 39</name_ua>
     <vendor>Jordan</vendor>
     <vendorCode>AJ1-HIGH-HR-39</vendorCode>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="3258462918" available="true" group_id="760000000">
     <url>https://fandr.prom.ua/p3258462918-krossovki-zhenskie-air.html</url>
@@ -30772,7 +30772,7 @@
     <name_ua>Кросівки Air Jordan 1 High Black White чорно-білі 42</name_ua>
     <vendor>Jordan</vendor>
     <vendorCode>AJ1-HIGH-BW-42</vendorCode>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="153332205" available="true" group_id="760000001">
     <url>https://fandr.prom.ua/p3258462938-krossovki-air-jordan.html</url>
@@ -30785,7 +30785,7 @@
     <name_ua>Кросівки Air Jordan 1 High Black White чорно-білі 42</name_ua>
     <vendor>Jordan</vendor>
     <vendorCode>AJ1-HIGH-BW-42</vendorCode>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="3258462939" available="true" group_id="760000001">
     <url>https://fandr.prom.ua/p3258462939-krossovki-air-jordan.html</url>
@@ -30850,7 +30850,7 @@
     <name_ua>Кросівки Air Jordan 1 High Black White чорно-білі 44</name_ua>
     <vendor>Jordan</vendor>
     <vendorCode>AJ1-HIGH-BW-44</vendorCode>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="153332238" available="true" group_id="760000001">
     <url>https://fandr.prom.ua/p3258462941-krossovki-air-jordan.html</url>
@@ -30863,7 +30863,7 @@
     <name_ua>Кросівки Air Jordan 1 High Black White чорно-білі 44</name_ua>
     <vendor>Jordan</vendor>
     <vendorCode>AJ1-HIGH-BW-44</vendorCode>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="3258462942" available="false" group_id="760000001">
     <url>https://fandr.prom.ua/p3258462942-krossovki-air-jordan.html</url>
@@ -31073,7 +31073,7 @@
     <vendorCode>AJ1-HIGH-BW-40.5</vendorCode>
     <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="3258462950" available="true" group_id="760000001">
+<offer id="3258462950" available="false" group_id="760000001">
     <url>https://fandr.prom.ua/p3258462950-krossovki-air-jordan.html</url>
     <oldprice>4700</oldprice>
     <price>1800</price>
@@ -31084,9 +31084,9 @@
     <name_ua>Кросівки Air Jordan 1 High Black White чорно-білі 41</name_ua>
     <vendor>Jordan</vendor>
     <vendorCode>AJ1-HIGH-BW-41</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="153335177" available="true" group_id="760000001">
+<offer id="153335177" available="false" group_id="760000001">
     <url>https://fandr.prom.ua/p3258462950-krossovki-air-jordan.html</url>
     <oldprice>4700</oldprice>
     <price>1800</price>
@@ -31097,7 +31097,7 @@
     <name_ua>Кросівки Air Jordan 1 High Black White чорно-білі 41</name_ua>
     <vendor>Jordan</vendor>
     <vendorCode>AJ1-HIGH-BW-41</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3258462951" available="false" group_id="760000001">
     <url>https://fandr.prom.ua/p3258462951-krossovki-air-jordan.html</url>
@@ -31188,7 +31188,7 @@
     <name_ua>Кросівки чоловічі Air Jordan 1 High Black Brown чорно-коричневі 43</name_ua>
     <vendor>Jordan</vendor>
     <vendorCode>AJ1-HIGH-BR-43</vendorCode>
-    <quantity_in_stock>3</quantity_in_stock>
+    <quantity_in_stock>2</quantity_in_stock>
   </offer>
 <offer id="153339789" available="true" group_id="760000002">
     <url>https://fandr.prom.ua/p3258462954-krossovki-muzhskie-air.html</url>
@@ -31201,7 +31201,7 @@
     <name_ua>Кросівки чоловічі Air Jordan 1 High Black Brown чорно-коричневі 43</name_ua>
     <vendor>Jordan</vendor>
     <vendorCode>AJ1-HIGH-BR-43</vendorCode>
-    <quantity_in_stock>3</quantity_in_stock>
+    <quantity_in_stock>2</quantity_in_stock>
   </offer>
 <offer id="3258462955" available="true" group_id="760000002">
     <url>https://fandr.prom.ua/p3258462955-krossovki-muzhskie-air.html</url>
@@ -31214,7 +31214,7 @@
     <name_ua>Кросівки чоловічі Air Jordan 1 High Black Brown чорно-коричневі 44</name_ua>
     <vendor>Jordan</vendor>
     <vendorCode>AJ1-HIGH-BR-44</vendorCode>
-    <quantity_in_stock>3</quantity_in_stock>
+    <quantity_in_stock>2</quantity_in_stock>
   </offer>
 <offer id="153339792" available="true" group_id="760000002">
     <url>https://fandr.prom.ua/p3258462955-krossovki-muzhskie-air.html</url>
@@ -31227,7 +31227,7 @@
     <name_ua>Кросівки чоловічі Air Jordan 1 High Black Brown чорно-коричневі 44</name_ua>
     <vendor>Jordan</vendor>
     <vendorCode>AJ1-HIGH-BR-44</vendorCode>
-    <quantity_in_stock>3</quantity_in_stock>
+    <quantity_in_stock>2</quantity_in_stock>
   </offer>
 <offer id="3258462956" available="true" group_id="760000002">
     <url>https://fandr.prom.ua/p3258462956-krossovki-muzhskie-air.html</url>
@@ -31255,7 +31255,7 @@
     <vendorCode>AJ1-HIGH-BR-45</vendorCode>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3258462957" available="true" group_id="760000002">
+<offer id="3258462957" available="false" group_id="760000002">
     <url>https://fandr.prom.ua/p3258462957-krossovki-muzhskie-air.html</url>
     <oldprice>4700</oldprice>
     <price>1800</price>
@@ -31266,9 +31266,9 @@
     <name_ua>Кросівки чоловічі Air Jordan 1 High Black Brown чорно-коричневі 46</name_ua>
     <vendor>Jordan</vendor>
     <vendorCode>AJ1-HIGH-BR-46</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="153339795" available="true" group_id="760000002">
+<offer id="153339795" available="false" group_id="760000002">
     <url>https://fandr.prom.ua/p3258462957-krossovki-muzhskie-air.html</url>
     <oldprice>4700</oldprice>
     <price>1800</price>
@@ -31279,7 +31279,7 @@
     <name_ua>Кросівки чоловічі Air Jordan 1 High Black Brown чорно-коричневі 46</name_ua>
     <vendor>Jordan</vendor>
     <vendorCode>AJ1-HIGH-BR-46</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3258462958" available="true" group_id="760000006">
     <url>https://fandr.prom.ua/p3258462958-krossovki-muzhskie-new.html</url>
