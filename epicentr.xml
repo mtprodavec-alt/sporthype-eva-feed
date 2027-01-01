@@ -19569,7 +19569,7 @@
     <vendorCode>FR-SKI-C1</vendorCode>
     <quantity_in_stock>5</quantity_in_stock>
   </offer>
-<offer id="3257872339" available="true" group_id="760000037">
+<offer id="3257872339" available="false" group_id="760000037">
     <url>https://fandr.prom.ua/p3257872339-girskolizhna-maska-and.html</url>
     <price>1700</price>
     <currencyId>UAH</currencyId>
@@ -19579,9 +19579,9 @@
     <name_ua>Гірськолижна маска F&amp;R C4 Anti-Fog, чорна зі сріблястою лінзою</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-SKI-C4</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="152519459" available="true" group_id="760000037">
+<offer id="152519459" available="false" group_id="760000037">
     <url>https://fandr.prom.ua/p3257872339-girskolizhna-maska-and.html</url>
     <price>1700</price>
     <currencyId>UAH</currencyId>
@@ -19591,7 +19591,7 @@
     <name_ua>Гірськолижна маска F&amp;R C4 Anti-Fog, чорна зі сріблястою лінзою</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR-SKI-C4</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3257872340" available="true" group_id="760000038">
     <url>https://fandr.prom.ua/p3257872340-girskolizhna-maska-and.html</url>
