@@ -25553,7 +25553,7 @@
     <vendorCode>ZWD-138-37</vendorCode>
     <quantity_in_stock>2</quantity_in_stock>
   </offer>
-<offer id="3257874833" available="false" group_id="750000021">
+<offer id="3257874833" available="true" group_id="750000021">
     <url>https://fandr.prom.ua/p3257874833-krossovki-zhenskie-new.html</url>
     <oldprice>4700</oldprice>
     <price>2700</price>
@@ -25564,9 +25564,9 @@
     <name_ua>Кросівки жіночі New Balance 9060 ZWD 37.5 темно-коричневі (ZWD-138-37.5)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>ZWD-138-37.5</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="153303611" available="false" group_id="750000021">
+<offer id="153303611" available="true" group_id="750000021">
     <url>https://fandr.prom.ua/p3257874833-krossovki-zhenskie-new.html</url>
     <oldprice>4700</oldprice>
     <price>2700</price>
@@ -25577,7 +25577,7 @@
     <name_ua>Кросівки жіночі New Balance 9060 ZWD 37.5 темно-коричневі (ZWD-138-37.5)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>ZWD-138-37.5</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="3257874834" available="false" group_id="780000125">
     <url>https://fandr.prom.ua/p3257874834-krossovki-zhenskie-new.html</url>
@@ -26411,7 +26411,7 @@
     <vendorCode>ZWD-138-44</vendorCode>
     <quantity_in_stock>2</quantity_in_stock>
   </offer>
-<offer id="3257874866" available="false" group_id="780000130">
+<offer id="3257874866" available="true" group_id="780000130">
     <url>https://fandr.prom.ua/p3257874866-krossovki-muzhskie-new.html</url>
     <price>4700</price>
     <currencyId>UAH</currencyId>
@@ -26421,9 +26421,9 @@
     <name_ua>Кросівки чоловічі New Balance 9060 ZWD 45 темно-коричневі (ZWD-138-45)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>ZWD-138-45</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="153303663" available="false" group_id="780000130">
+<offer id="153303663" available="true" group_id="780000130">
     <url>https://fandr.prom.ua/p3257874866-krossovki-muzhskie-new.html</url>
     <price>4700</price>
     <currencyId>UAH</currencyId>
@@ -26433,7 +26433,7 @@
     <name_ua>Кросівки чоловічі New Balance 9060 ZWD 45 темно-коричневі (ZWD-138-45)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>ZWD-138-45</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="3257874867" available="true" group_id="780000131">
     <url>https://fandr.prom.ua/p3257874867-krossovki-muzhskie-new.html</url>
