@@ -26927,7 +26927,7 @@
     <vendorCode>SG-82-42</vendorCode>
     <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="3257874886" available="false">
+<offer id="3257874886" available="true">
     <url>https://fandr.prom.ua/p3257874886-krossovki-muzhskie-new.html</url>
     <oldprice>4700</oldprice>
     <price>2700</price>
@@ -26938,9 +26938,9 @@
     <name_ua>Кросівки чоловічі New Balance 9060 SG 42.5 темно-сірі (SG-82-42.5)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>SG-82-42.5</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="153304770" available="false">
+<offer id="153304770" available="true">
     <url>https://fandr.prom.ua/p3257874886-krossovki-muzhskie-new.html</url>
     <oldprice>4700</oldprice>
     <price>2700</price>
@@ -26951,7 +26951,7 @@
     <name_ua>Кросівки чоловічі New Balance 9060 SG 42.5 темно-сірі (SG-82-42.5)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>SG-82-42.5</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="3257874887" available="true" group_id="780000134">
     <url>https://fandr.prom.ua/p3257874887-krossovki-muzhskie-new.html</url>
