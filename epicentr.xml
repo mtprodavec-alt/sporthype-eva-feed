@@ -30293,7 +30293,7 @@
     <vendorCode>AJ1-HIGH-HR-40.5</vendorCode>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3258462920" available="false" group_id="760000003">
+<offer id="3258462920" available="true" group_id="760000003">
     <url>https://fandr.prom.ua/p3258462920-krossovki-muzhskie-asics.html</url>
     <oldprice>4700</oldprice>
     <price>2700</price>
@@ -30304,9 +30304,9 @@
     <name_ua>Кросівки чоловічі ASICS GEL-NYC Black/Black 1203A739-001 42 Чорні</name_ua>
     <vendor>ASICS</vendor>
     <vendorCode>ASICS-NYC-24-42</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="153325900" available="false" group_id="760000003">
+<offer id="153325900" available="true" group_id="760000003">
     <url>https://fandr.prom.ua/p3258462920-krossovki-muzhskie-asics.html</url>
     <oldprice>4700</oldprice>
     <price>2700</price>
@@ -30317,7 +30317,7 @@
     <name_ua>Кросівки чоловічі ASICS GEL-NYC Black/Black 1203A739-001 42 Чорні</name_ua>
     <vendor>ASICS</vendor>
     <vendorCode>ASICS-NYC-24-42</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="3258462921" available="false" group_id="760000003">
     <url>https://fandr.prom.ua/p3258462921-krossovki-muzhskie-asics.html</url>
