@@ -23372,7 +23372,7 @@
     <name_ua>Кросівки жіночі New Balance 9060 Pink Burgundy 39 рожево-бордові (EP-137-39)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>EP-137-39</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>2</quantity_in_stock>
   </offer>
 <offer id="153289864" available="true" group_id="780000115">
     <url>https://fandr.prom.ua/p3257874288-krossovki-zhenskie-new.html</url>
@@ -23385,7 +23385,7 @@
     <name_ua>Кросівки жіночі New Balance 9060 Pink Burgundy 39 рожево-бордові (EP-137-39)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>EP-137-39</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>2</quantity_in_stock>
   </offer>
 <offer id="3257874289" available="true" group_id="780000115">
     <url>https://fandr.prom.ua/p3257874289-krossovki-zhenskie-new.html</url>
@@ -25137,7 +25137,7 @@
     <vendorCode>GRY-1-38</vendorCode>
     <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="3257874357" available="false" group_id="750000019">
+<offer id="3257874357" available="true" group_id="750000019">
     <url>https://fandr.prom.ua/p3257874357-krossovki-zhenskie-new.html</url>
     <oldprice>4700</oldprice>
     <price>2700</price>
@@ -25148,9 +25148,9 @@
     <name_ua>Кросівки жіночі New Balance 9060 GRY 38.5 світло-сірі (GRY-1-38.5)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>GRY-1-38.5</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="153303036" available="false" group_id="750000019">
+<offer id="153303036" available="true" group_id="750000019">
     <url>https://fandr.prom.ua/p3257874357-krossovki-zhenskie-new.html</url>
     <oldprice>4700</oldprice>
     <price>2700</price>
@@ -25161,7 +25161,7 @@
     <name_ua>Кросівки жіночі New Balance 9060 GRY 38.5 світло-сірі (GRY-1-38.5)</name_ua>
     <vendor>New Balance</vendor>
     <vendorCode>GRY-1-38.5</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="3257874358" available="true" group_id="780000123">
     <url>https://fandr.prom.ua/p3257874358-krossovki-zhenskie-new.html</url>
