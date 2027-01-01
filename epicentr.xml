@@ -6322,7 +6322,7 @@
     <name>Балаклава флисовая зимняя DM-AA для велосипеда и туризма One Size темно-серая</name>
     <name_ua>Балаклава флісова зимова DM-AA для велосипеда та туризму One Size темно-сіра</name_ua>
     <vendorCode>FR-DMAA-02</vendorCode>
-    <quantity_in_stock>20</quantity_in_stock>
+    <quantity_in_stock>42</quantity_in_stock>
   </offer>
 <offer id="149413637" available="true" group_id="750000002">
     <url>https://fandr.prom.ua/p3232863818-balaklava-flisovaya-zimnyaya.html</url>
@@ -6333,7 +6333,7 @@
     <name>Балаклава флисовая зимняя DM-AA для велосипеда и туризма One Size темно-серая</name>
     <name_ua>Балаклава флісова зимова DM-AA для велосипеда та туризму One Size темно-сіра</name_ua>
     <vendorCode>FR-DMAA-02</vendorCode>
-    <quantity_in_stock>20</quantity_in_stock>
+    <quantity_in_stock>42</quantity_in_stock>
   </offer>
 <offer id="3232863819" available="true" group_id="760000025">
     <url>https://fandr.prom.ua/p3232863819-chehol-dlya-gazonokosilki.html</url>
@@ -7101,7 +7101,7 @@
     <name_ua>Кросівки дитячі демісезонні для хлопчика сіро-блакитні на масивній підошві, розмір 27</name_ua>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3232863852" available="true" group_id="750000002">
+<offer id="3232863852" available="false" group_id="750000002">
     <url>https://fandr.prom.ua/p3232863852-balaklava-flisovaya-zimnyaya.html</url>
     <price>201</price>
     <currencyId>UAH</currencyId>
@@ -7110,9 +7110,9 @@
     <name>Балаклава флисовая зимняя DM-AA для полевых выходов и отдыха One Size разноцветный камуфляж</name>
     <name_ua>Балаклава флісова зимова DM-AA для польових виходів та відпочинку One Size різнокольоровий камуфляж</name_ua>
     <vendorCode>FR-DMAA-19</vendorCode>
-    <quantity_in_stock>25</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="149414304" available="true" group_id="750000002">
+<offer id="149414304" available="false" group_id="750000002">
     <url>https://fandr.prom.ua/p3232863852-balaklava-flisovaya-zimnyaya.html</url>
     <price>201</price>
     <currencyId>UAH</currencyId>
@@ -7121,7 +7121,7 @@
     <name>Балаклава флисовая зимняя DM-AA для полевых выходов и отдыха One Size разноцветный камуфляж</name>
     <name_ua>Балаклава флісова зимова DM-AA для польових виходів та відпочинку One Size різнокольоровий камуфляж</name_ua>
     <vendorCode>FR-DMAA-19</vendorCode>
-    <quantity_in_stock>25</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3232863853" available="true" group_id="760000018">
     <url>https://fandr.prom.ua/p3232863853-meshok-dlya-vyraschivaniya.html</url>
@@ -10848,7 +10848,7 @@
     <name>Балаклава флисовая зимняя DM-AA для велоспорта и туризма One Size неоновая зеленая</name>
     <name_ua>Балаклава флісова зимова DM-AA для велоспорту та туризму One Size неонова зелена</name_ua>
     <vendorCode>FR-DMAA-12</vendorCode>
-    <quantity_in_stock>25</quantity_in_stock>
+    <quantity_in_stock>22</quantity_in_stock>
   </offer>
 <offer id="149414247" available="true" group_id="750000002">
     <url>https://fandr.prom.ua/p3232864546-balaklava-flisovaya-zimnyaya.html</url>
@@ -10859,7 +10859,7 @@
     <name>Балаклава флисовая зимняя DM-AA для велоспорта и туризма One Size неоновая зеленая</name>
     <name_ua>Балаклава флісова зимова DM-AA для велоспорту та туризму One Size неонова зелена</name_ua>
     <vendorCode>FR-DMAA-12</vendorCode>
-    <quantity_in_stock>25</quantity_in_stock>
+    <quantity_in_stock>22</quantity_in_stock>
   </offer>
 <offer id="3232864547" available="true">
     <url>https://fandr.prom.ua/p3232864547-bokserski-binti-everlast.html</url>
@@ -13457,7 +13457,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3232864773" available="false" group_id="750000002">
+<offer id="3232864773" available="true" group_id="750000002">
     <url>https://fandr.prom.ua/p3232864773-balaklava-flisovaya-zimnyaya.html</url>
     <price>201</price>
     <currencyId>UAH</currencyId>
@@ -13466,9 +13466,9 @@
     <name>Балаклава флисовая зимняя DM-AA для полевых выходов и туризма One Size оливковая</name>
     <name_ua>Балаклава флісова зимова DM-AA для польових виходів і туризму One Size оливкова</name_ua>
     <vendorCode>FR-DMAA-04</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>5</quantity_in_stock>
   </offer>
-<offer id="149414095" available="false" group_id="750000002">
+<offer id="149414095" available="true" group_id="750000002">
     <url>https://fandr.prom.ua/p3232864773-balaklava-flisovaya-zimnyaya.html</url>
     <price>201</price>
     <currencyId>UAH</currencyId>
@@ -13477,7 +13477,7 @@
     <name>Балаклава флисовая зимняя DM-AA для полевых выходов и туризма One Size оливковая</name>
     <name_ua>Балаклава флісова зимова DM-AA для польових виходів і туризму One Size оливкова</name_ua>
     <vendorCode>FR-DMAA-04</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>5</quantity_in_stock>
   </offer>
 <offer id="3232864774" available="true" group_id="700000018">
     <url>https://fandr.prom.ua/p3232864774-detskie-demisezonnye-krossovki.html</url>
@@ -14238,7 +14238,7 @@
     <name>Балаклава флисовая зимняя DM-AA для туризма и прогулок One Size бежевая</name>
     <name_ua>Балаклава флісова зимова DM-AA для туризму та прогулянок One Size бежева</name_ua>
     <vendorCode>FR-DMAA-14</vendorCode>
-    <quantity_in_stock>50</quantity_in_stock>
+    <quantity_in_stock>42</quantity_in_stock>
   </offer>
 <offer id="149414265" available="true" group_id="750000002">
     <url>https://fandr.prom.ua/p3232864806-balaklava-flisovaya-zimnyaya.html</url>
@@ -14249,7 +14249,7 @@
     <name>Балаклава флисовая зимняя DM-AA для туризма и прогулок One Size бежевая</name>
     <name_ua>Балаклава флісова зимова DM-AA для туризму та прогулянок One Size бежева</name_ua>
     <vendorCode>FR-DMAA-14</vendorCode>
-    <quantity_in_stock>50</quantity_in_stock>
+    <quantity_in_stock>42</quantity_in_stock>
   </offer>
 <offer id="3232864807" available="true" group_id="700000002">
     <url>https://fandr.prom.ua/p3232864807-detskie-demisezonnye-krossovki.html</url>
@@ -16515,7 +16515,7 @@
     <vendorCode>GB1822100</vendorCode>
     <quantity_in_stock>20</quantity_in_stock>
   </offer>
-<offer id="3232865235" available="true" group_id="750000002">
+<offer id="3232865235" available="false" group_id="750000002">
     <url>https://fandr.prom.ua/p3232865235-balaklava-flisovaya-zimnyaya.html</url>
     <price>201</price>
     <currencyId>UAH</currencyId>
@@ -16524,9 +16524,9 @@
     <name>Балаклава флисовая зимняя DM-AA для зимней рыбалки One Size зимний камуфляж</name>
     <name_ua>Балаклава флісова зимова DM-AA для зимової риболовлі One Size зимовий камуфляж</name_ua>
     <vendorCode>FR-DMAA-18</vendorCode>
-    <quantity_in_stock>25</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="149414297" available="true" group_id="750000002">
+<offer id="149414297" available="false" group_id="750000002">
     <url>https://fandr.prom.ua/p3232865235-balaklava-flisovaya-zimnyaya.html</url>
     <price>201</price>
     <currencyId>UAH</currencyId>
@@ -16535,7 +16535,7 @@
     <name>Балаклава флисовая зимняя DM-AA для зимней рыбалки One Size зимний камуфляж</name>
     <name_ua>Балаклава флісова зимова DM-AA для зимової риболовлі One Size зимовий камуфляж</name_ua>
     <vendorCode>FR-DMAA-18</vendorCode>
-    <quantity_in_stock>25</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3232865236" available="true" group_id="760000018">
     <url>https://fandr.prom.ua/p3232865236-meshok-dlya-vyraschivaniya.html</url>
@@ -16762,7 +16762,7 @@
     <name>Балаклава флисовая зимняя DM-AA для велосипеда и активного отдыха One Size оранжевая</name>
     <name_ua>Балаклава флісова зимова DM-AA для велосипеда й активного відпочинку One Size помаранчева</name_ua>
     <vendorCode>FR-DMAA-09</vendorCode>
-    <quantity_in_stock>25</quantity_in_stock>
+    <quantity_in_stock>18</quantity_in_stock>
   </offer>
 <offer id="149414243" available="true" group_id="750000002">
     <url>https://fandr.prom.ua/p3232865245-balaklava-flisovaya-zimnyaya.html</url>
@@ -16773,7 +16773,7 @@
     <name>Балаклава флисовая зимняя DM-AA для велосипеда и активного отдыха One Size оранжевая</name>
     <name_ua>Балаклава флісова зимова DM-AA для велосипеда й активного відпочинку One Size помаранчева</name_ua>
     <vendorCode>FR-DMAA-09</vendorCode>
-    <quantity_in_stock>25</quantity_in_stock>
+    <quantity_in_stock>18</quantity_in_stock>
   </offer>
 <offer id="3232865246" available="true" group_id="700000021">
     <url>https://fandr.prom.ua/p3232865246-muzhskie-shorty-dlya.html</url>
@@ -17552,7 +17552,7 @@
     <name>Балаклава флисовая зимняя DM-AA для лыж и сноуборда One Size желтая</name>
     <name_ua>Балаклава флісова зимова DM-AA для лиж і сноуборда One Size жовта</name_ua>
     <vendorCode>FR-DMAA-13</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>4</quantity_in_stock>
   </offer>
 <offer id="149414261" available="true" group_id="750000002">
     <url>https://fandr.prom.ua/p3232865505-balaklava-flisovaya-zimnyaya.html</url>
@@ -17563,7 +17563,7 @@
     <name>Балаклава флисовая зимняя DM-AA для лыж и сноуборда One Size желтая</name>
     <name_ua>Балаклава флісова зимова DM-AA для лиж і сноуборда One Size жовта</name_ua>
     <vendorCode>FR-DMAA-13</vendorCode>
-    <quantity_in_stock>10</quantity_in_stock>
+    <quantity_in_stock>4</quantity_in_stock>
   </offer>
 <offer id="3232865506" available="true" group_id="700000008">
     <url>https://fandr.prom.ua/p3232865506-shvidki-bokserski-binti.html</url>
@@ -18643,7 +18643,7 @@
     <vendorCode>FGB-KH-34-H</vendorCode>
     <quantity_in_stock>20</quantity_in_stock>
   </offer>
-<offer id="3232865552" available="true" group_id="750000002">
+<offer id="3232865552" available="false" group_id="750000002">
     <url>https://fandr.prom.ua/p3232865552-balaklava-flisovaya-zimnyaya.html</url>
     <price>201</price>
     <currencyId>UAH</currencyId>
@@ -18652,9 +18652,9 @@
     <name>Балаклава флисовая зимняя DM-AA для полевых выходов и туризма One Size лесной камуфляж</name>
     <name_ua>Балаклава флісова зимова DM-AA для польових виходів і туризму One Size лісовий камуфляж</name_ua>
     <vendorCode>FR-DMAA-17</vendorCode>
-    <quantity_in_stock>25</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="149414276" available="true" group_id="750000002">
+<offer id="149414276" available="false" group_id="750000002">
     <url>https://fandr.prom.ua/p3232865552-balaklava-flisovaya-zimnyaya.html</url>
     <price>201</price>
     <currencyId>UAH</currencyId>
@@ -18663,7 +18663,7 @@
     <name>Балаклава флисовая зимняя DM-AA для полевых выходов и туризма One Size лесной камуфляж</name>
     <name_ua>Балаклава флісова зимова DM-AA для польових виходів і туризму One Size лісовий камуфляж</name_ua>
     <vendorCode>FR-DMAA-17</vendorCode>
-    <quantity_in_stock>25</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3232865553" available="true" group_id="700000009">
     <url>https://fandr.prom.ua/p3232865553-sportivnyj-velyurovyj-kostyum.html</url>
@@ -47463,7 +47463,7 @@
     <name_ua>Рукавички лижні зимові сенсорні SKMW07 M утеплені синій меланж</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SKMW07-BL-M</vendorCode>
-    <quantity_in_stock>12</quantity_in_stock>
+    <quantity_in_stock>8</quantity_in_stock>
   </offer>
 <offer id="154194633" available="true" group_id="810000106">
     <url>https://fandr.prom.ua/p3277385433-perchatki-lyzhnye-zimnie.html</url>
@@ -47475,7 +47475,7 @@
     <name_ua>Рукавички лижні зимові сенсорні SKMW07 M утеплені синій меланж</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SKMW07-BL-M</vendorCode>
-    <quantity_in_stock>12</quantity_in_stock>
+    <quantity_in_stock>8</quantity_in_stock>
   </offer>
 <offer id="3277385429" available="true" group_id="810000106">
     <url>https://fandr.prom.ua/p3277385429-perchatki-lyzhnye-zimnie.html</url>
@@ -47487,7 +47487,7 @@
     <name_ua>Рукавички лижні зимові сенсорні SKMW07 M утеплені сірий меланж</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SKMW07-GY-M</vendorCode>
-    <quantity_in_stock>12</quantity_in_stock>
+    <quantity_in_stock>4</quantity_in_stock>
   </offer>
 <offer id="154193580" available="true" group_id="810000106">
     <url>https://fandr.prom.ua/p3277385429-perchatki-lyzhnye-zimnie.html</url>
@@ -47499,7 +47499,7 @@
     <name_ua>Рукавички лижні зимові сенсорні SKMW07 M утеплені сірий меланж</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SKMW07-GY-M</vendorCode>
-    <quantity_in_stock>12</quantity_in_stock>
+    <quantity_in_stock>4</quantity_in_stock>
   </offer>
 <offer id="3277385434" available="true" group_id="810000107">
     <url>https://fandr.prom.ua/p3277385434-perchatki-lyzhnye-zimnie.html</url>
@@ -47607,7 +47607,7 @@
     <name_ua>Рукавички лижні зимові сенсорні SKMW07 M утеплені лілово-білі</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SKMW07-LW-M</vendorCode>
-    <quantity_in_stock>12</quantity_in_stock>
+    <quantity_in_stock>8</quantity_in_stock>
   </offer>
 <offer id="154196159" available="true">
     <url>https://fandr.prom.ua/p3277385437-perchatki-lyzhnye-zimnie.html</url>
@@ -47619,7 +47619,7 @@
     <name_ua>Рукавички лижні зимові сенсорні SKMW07 M утеплені лілово-білі</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SKMW07-LW-M</vendorCode>
-    <quantity_in_stock>12</quantity_in_stock>
+    <quantity_in_stock>8</quantity_in_stock>
   </offer>
 <offer id="3277385438" available="false" group_id="810020800">
     <url>https://fandr.prom.ua/p3277385438-perchatki-lyzhnye-zimnie.html</url>
