@@ -2279,7 +2279,7 @@
     <name>Капа для бокса и ММА Predator трёхслойная с гелевым слоем, усиленная защита челюсти, канал для дыхания, футляр в комплекте,</name>
     <name_ua>Капа для боксу та ММА Predator тришарова з гелевим шаром, посилений захист щелепи, канал для дихання, футляр у комплекті,</name_ua>
     <vendor>Venum</vendor>
-    <quantity_in_stock>73</quantity_in_stock>
+    <quantity_in_stock>74</quantity_in_stock>
   </offer>
 <offer id="141716561" available="true" group_id="770000043">
     <url>https://fandr.prom.ua/p3232863158-kapa-dlya-boksa.html</url>
@@ -2291,7 +2291,7 @@
     <name>Капа для бокса и ММА Predator трёхслойная с гелевым слоем, усиленная защита челюсти, канал для дыхания, футляр в комплекте,</name>
     <name_ua>Капа для боксу та ММА Predator тришарова з гелевим шаром, посилений захист щелепи, канал для дихання, футляр у комплекті,</name_ua>
     <vendor>Venum</vendor>
-    <quantity_in_stock>73</quantity_in_stock>
+    <quantity_in_stock>74</quantity_in_stock>
   </offer>
 <offer id="3232863159" available="true" group_id="700000004">
     <url>https://fandr.prom.ua/p3232863159-sportivnyj-kostyum-uteplennyj.html</url>
@@ -4791,7 +4791,7 @@
     <name>Капа для бокса и ММА Predator трёхслойная с гелевым слоем, усиленная защита челюсти, канал для дыхания, футляр в комплекте,</name>
     <name_ua>Капа для боксу та ММА Predator тришарова з гелевим шаром, посилений захист щелепи, канал для дихання, футляр у комплекті,</name_ua>
     <vendor>Venum</vendor>
-    <quantity_in_stock>63</quantity_in_stock>
+    <quantity_in_stock>64</quantity_in_stock>
   </offer>
 <offer id="126335102" available="true" group_id="770000043">
     <url>https://fandr.prom.ua/p3232863494-kapa-dlya-boksa.html</url>
@@ -4803,7 +4803,7 @@
     <name>Капа для бокса и ММА Predator трёхслойная с гелевым слоем, усиленная защита челюсти, канал для дыхания, футляр в комплекте,</name>
     <name_ua>Капа для боксу та ММА Predator тришарова з гелевим шаром, посилений захист щелепи, канал для дихання, футляр у комплекті,</name_ua>
     <vendor>Venum</vendor>
-    <quantity_in_stock>63</quantity_in_stock>
+    <quantity_in_stock>64</quantity_in_stock>
   </offer>
 <offer id="3232863753" available="true" group_id="700000007">
     <url>https://fandr.prom.ua/p3232863753-detskie-krossovki-8777.html</url>
@@ -11492,7 +11492,7 @@
     <name_ua>Льодоступи для взуття з 5 металевими шипами L, чорні, 1 пара</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SH-ICE-5-L-BK</vendorCode>
-    <quantity_in_stock>6</quantity_in_stock>
+    <quantity_in_stock>8</quantity_in_stock>
   </offer>
 <offer id="150296337" available="true" group_id="700000091">
     <url>https://fandr.prom.ua/p3232864574-ledostupy-dlya-obuvi.html</url>
@@ -11505,7 +11505,7 @@
     <name_ua>Льодоступи для взуття з 5 металевими шипами L, чорні, 1 пара</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SH-ICE-5-L-BK</vendorCode>
-    <quantity_in_stock>6</quantity_in_stock>
+    <quantity_in_stock>8</quantity_in_stock>
   </offer>
 <offer id="3232864575" available="true" group_id="700000018">
     <url>https://fandr.prom.ua/p3232864575-detskie-demisezonnye-krossovki.html</url>
@@ -58383,7 +58383,7 @@
     <vendorCode>LOKI-K3000-FL</vendorCode>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3284852334" available="false">
+<offer id="3284852334" available="true">
     <url>https://fandr.prom.ua/p3284852334-nabor-dlya-nastolnogo.html</url>
     <price>1100</price>
     <currencyId>UAH</currencyId>
@@ -58393,9 +58393,9 @@
     <name_ua>Набір для настільного тенісу HUIESON X3 3 Star 2 ракетки FL 3 м’ячі та чохол</name_ua>
     <vendor>Huieson</vendor>
     <vendorCode>HUI-X3-FL-SET</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="154927074" available="false">
+<offer id="154927074" available="true">
     <url>https://fandr.prom.ua/p3284852334-nabor-dlya-nastolnogo.html</url>
     <price>1100</price>
     <currencyId>UAH</currencyId>
@@ -58405,7 +58405,7 @@
     <name_ua>Набір для настільного тенісу HUIESON X3 3 Star 2 ракетки FL 3 м’ячі та чохол</name_ua>
     <vendor>Huieson</vendor>
     <vendorCode>HUI-X3-FL-SET</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="3284852335" available="false">
     <url>https://fandr.prom.ua/p3284852335-raketka-dlya-nastolnogo.html</url>
