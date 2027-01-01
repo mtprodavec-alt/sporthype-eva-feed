@@ -47645,7 +47645,7 @@
     <vendorCode>SKMW07-WP-M</vendorCode>
     <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="3277385439" available="false" group_id="810020800">
+<offer id="3277385439" available="true" group_id="810020800">
     <url>https://fandr.prom.ua/p3277385439-perchatki-lyzhnye-zimnie.html</url>
     <price>390</price>
     <currencyId>UAH</currencyId>
@@ -47655,9 +47655,9 @@
     <name_ua>Рукавички лижні зимові сенсорні SKMW07 M утеплені рожеві</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SKMW07-PK-M</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="154196172" available="false" group_id="810020800">
+<offer id="154196172" available="true" group_id="810020800">
     <url>https://fandr.prom.ua/p3277385439-perchatki-lyzhnye-zimnie.html</url>
     <price>390</price>
     <currencyId>UAH</currencyId>
@@ -47667,9 +47667,9 @@
     <name_ua>Рукавички лижні зимові сенсорні SKMW07 M утеплені рожеві</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SKMW07-PK-M</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3277385440" available="false">
+<offer id="3277385440" available="true">
     <url>https://fandr.prom.ua/p3277385440-perchatki-lyzhnye-zimnie.html</url>
     <price>390</price>
     <currencyId>UAH</currencyId>
@@ -47679,9 +47679,9 @@
     <name_ua>Рукавички лижні зимові сенсорні SKMW07 M утеплені чорно-рожеві</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SKMW07-BP-M</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="154196180" available="false">
+<offer id="154196180" available="true">
     <url>https://fandr.prom.ua/p3277385440-perchatki-lyzhnye-zimnie.html</url>
     <price>390</price>
     <currencyId>UAH</currencyId>
@@ -47691,7 +47691,7 @@
     <name_ua>Рукавички лижні зимові сенсорні SKMW07 M утеплені чорно-рожеві</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>SKMW07-BP-M</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="3277385442" available="false" group_id="810000109">
     <url>https://fandr.prom.ua/p3277385442-zhenskij-gorodskoj-ryukzak.html</url>
@@ -59394,7 +59394,7 @@
     <name_ua>Дитяча футбольна форма збірної Португалії Ronaldo №7 2026/2027 червоно-зелена (футболка + шорти) 2-в-1 Portugal Кріштіану</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR2627-06-26</vendorCode>
-    <quantity_in_stock>15</quantity_in_stock>
+    <quantity_in_stock>16</quantity_in_stock>
   </offer>
 <offer id="FR2627-06-26" available="true" group_id="820000013">
     <url>https://fandr.prom.ua/p3284853538-detskaya-futbolnaya-forma.html</url>
@@ -59407,7 +59407,7 @@
     <name_ua>Дитяча футбольна форма збірної Португалії Ronaldo №7 2026/2027 червоно-зелена (футболка + шорти) 2-в-1 Portugal Кріштіану</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR2627-06-26</vendorCode>
-    <quantity_in_stock>15</quantity_in_stock>
+    <quantity_in_stock>16</quantity_in_stock>
   </offer>
 <offer id="3284853544" available="true" group_id="820000013">
     <url>https://fandr.prom.ua/p3284853544-detskaya-futbolnaya-forma.html</url>
