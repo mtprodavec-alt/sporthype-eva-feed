@@ -7827,7 +7827,7 @@
     <vendorCode>FR-MXHR-02</vendorCode>
     <quantity_in_stock>25</quantity_in_stock>
   </offer>
-<offer id="3232864063" available="true" group_id="760000030">
+<offer id="3232864063" available="false" group_id="760000030">
     <url>https://fandr.prom.ua/p3232864063-shapka-bini-legkaya.html</url>
     <price>239</price>
     <currencyId>UAH</currencyId>
@@ -7836,9 +7836,9 @@
     <name>Шапка бини легкая 26028-BBM-B для бега и туризма унисекс, серая</name>
     <name_ua>Шапка біні легка 26028-BBM-B для бігу та туризму унісекс, сіра</name_ua>
     <vendorCode>FR-26028-BBM-B-04</vendorCode>
-    <quantity_in_stock>15</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="149460128" available="true" group_id="760000030">
+<offer id="149460128" available="false" group_id="760000030">
     <url>https://fandr.prom.ua/p3232864063-shapka-bini-legkaya.html</url>
     <price>239</price>
     <currencyId>UAH</currencyId>
@@ -7847,7 +7847,7 @@
     <name>Шапка бини легкая 26028-BBM-B для бега и туризма унисекс, серая</name>
     <name_ua>Шапка біні легка 26028-BBM-B для бігу та туризму унісекс, сіра</name_ua>
     <vendorCode>FR-26028-BBM-B-04</vendorCode>
-    <quantity_in_stock>15</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3232864064" available="true" group_id="700000082">
     <url>https://fandr.prom.ua/p3232864064-bokserski-binti-zelart.html</url>
