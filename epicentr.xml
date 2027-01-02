@@ -30761,7 +30761,7 @@
     <vendorCode>ASICS-NYC-9-46</vendorCode>
     <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="3258462938" available="true" group_id="760000001">
+<offer id="3258462938" available="false" group_id="760000001">
     <url>https://fandr.prom.ua/p3258462938-krossovki-air-jordan.html</url>
     <oldprice>4700</oldprice>
     <price>1800</price>
@@ -30772,9 +30772,9 @@
     <name_ua>Кросівки Air Jordan 1 High Black White чорно-білі 42</name_ua>
     <vendor>Jordan</vendor>
     <vendorCode>AJ1-HIGH-BW-42</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="153332205" available="true" group_id="760000001">
+<offer id="153332205" available="false" group_id="760000001">
     <url>https://fandr.prom.ua/p3258462938-krossovki-air-jordan.html</url>
     <oldprice>4700</oldprice>
     <price>1800</price>
@@ -30785,7 +30785,7 @@
     <name_ua>Кросівки Air Jordan 1 High Black White чорно-білі 42</name_ua>
     <vendor>Jordan</vendor>
     <vendorCode>AJ1-HIGH-BW-42</vendorCode>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>0</quantity_in_stock>
   </offer>
 <offer id="3258462939" available="true" group_id="760000001">
     <url>https://fandr.prom.ua/p3258462939-krossovki-air-jordan.html</url>
@@ -60018,7 +60018,7 @@
     <name_ua>Дитяча футбольна форма FC Barcelona Lamine Yamal №10 2026/2027 синьо-червона (футболка + шорти) 2-в-1 Барселона Ламін Ямаль,</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR2627-02-18</vendorCode>
-    <quantity_in_stock>4</quantity_in_stock>
+    <quantity_in_stock>3</quantity_in_stock>
   </offer>
 <offer id="FR2627-02-18" available="true" group_id="820000017">
     <url>https://fandr.prom.ua/p3284853562-detskaya-futbolnaya-forma.html</url>
@@ -60031,7 +60031,7 @@
     <name_ua>Дитяча футбольна форма FC Barcelona Lamine Yamal №10 2026/2027 синьо-червона (футболка + шорти) 2-в-1 Барселона Ламін Ямаль,</name_ua>
     <vendor>FRE</vendor>
     <vendorCode>FR2627-02-18</vendorCode>
-    <quantity_in_stock>4</quantity_in_stock>
+    <quantity_in_stock>3</quantity_in_stock>
   </offer>
 <offer id="3284853539" available="true" group_id="820000017">
     <url>https://fandr.prom.ua/p3284853539-detskaya-futbolnaya-forma.html</url>
