@@ -58279,7 +58279,7 @@
     <vendorCode>TTNET-170-GB</vendorCode>
     <quantity_in_stock>0</quantity_in_stock>
   </offer>
-<offer id="3284852330" available="false" group_id="820000001">
+<offer id="3284852330" available="true" group_id="820000001">
     <url>https://fandr.prom.ua/p3284852330-setka-dlya-nastolnogo.html</url>
     <oldprice>800</oldprice>
     <price>339</price>
@@ -58290,9 +58290,9 @@
     <name_ua>Сітка для настільного тенісу розсувна до 170 см із кріпленнями, темно-синя з білим</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>TTNET-170-NW</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="154926864" available="false" group_id="820000001">
+<offer id="154926864" available="true" group_id="820000001">
     <url>https://fandr.prom.ua/p3284852330-setka-dlya-nastolnogo.html</url>
     <oldprice>800</oldprice>
     <price>339</price>
@@ -58303,7 +58303,7 @@
     <name_ua>Сітка для настільного тенісу розсувна до 170 см із кріпленнями, темно-синя з білим</name_ua>
     <vendor>Без бренда</vendor>
     <vendorCode>TTNET-170-NW</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="3284852331" available="false" group_id="820000001">
     <url>https://fandr.prom.ua/p3284852331-setka-dlya-nastolnogo.html</url>
