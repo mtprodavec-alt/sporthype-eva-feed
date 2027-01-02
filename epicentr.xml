@@ -6681,7 +6681,7 @@
     <vendor>FRE</vendor>
     <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="3232863834" available="false" group_id="9900051">
+<offer id="3232863834" available="true" group_id="9900051">
     <url>https://fandr.prom.ua/p3232863834-razogrevochnye-sapozhki-dlya.html</url>
     <oldprice>1900</oldprice>
     <price>1100</price>
@@ -6691,9 +6691,9 @@
     <name>Разогревочные сапожки для танцев и балета Tiejian XS (32–35) утепленные черные</name>
     <name_ua>Розігрівальні чобітки для танців і балету Tiejian XS (32–35) утеплені чорні</name_ua>
     <vendorCode>DB-TJ-BK-XS</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
-<offer id="148674848" available="false" group_id="9900051">
+<offer id="148674848" available="true" group_id="9900051">
     <url>https://fandr.prom.ua/p3232863834-razogrevochnye-sapozhki-dlya.html</url>
     <oldprice>1900</oldprice>
     <price>1100</price>
@@ -6703,7 +6703,7 @@
     <name>Разогревочные сапожки для танцев и балета Tiejian XS (32–35) утепленные черные</name>
     <name_ua>Розігрівальні чобітки для танців і балету Tiejian XS (32–35) утеплені чорні</name_ua>
     <vendorCode>DB-TJ-BK-XS</vendorCode>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
   </offer>
 <offer id="3232863835" available="true" group_id="700000070">
     <url>https://fandr.prom.ua/p3232863835-bokserski-binti-twn.html</url>
